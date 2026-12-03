@@ -1,0 +1,74 @@
+name: Fetch Macro Data & Deploy GitHub Pages
+
+on:
+  schedule:
+    # 工作日 07:30 北京时间（美股收盘后）
+    - cron: "30 23 * * 0-4"
+    # 工作日 16:30 北京时间（A股/港股收盘后）
+    - cron: "30 8 * * 1-5"
+    # 工作日 22:30 北京时间（欧盘/美盘初）
+    - cron: "30 14 * * 1-5"
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  fetch-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch verified macro hard data
+        run: python3 scripts/fetch_macro_data.py
+
+      - name: Commit updated snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json data/history/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update verified macro snapshot"
+            git push
+          else
+            echo "No data changes to commit."
+          fi
+
+      - name: Stage static site artifact
+        run: |
+          mkdir -p _site
+          cp index.html styles.css app.js _site/
+          cp -R data _site/data
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: fetch-and-build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

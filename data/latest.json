@@ -1,0 +1,1082 @@
+{
+  "schema_version": "1.0",
+  "generated_at_bjt": "2026-12-03 21:09:18 GMT+8",
+  "generated_at_utc": "2026-12-03T13:09:18Z",
+  "duration_sec": 2.32,
+  "audit": {
+    "total_metrics": 27,
+    "tier_counts": {
+      "official": 6,
+      "cross_checked": 7,
+      "single_source": 13,
+      "conflict": 1,
+      "unavailable": 0
+    },
+    "pipeline": "deterministic_script_only_no_ai",
+    "color_convention": "red_up_green_down"
+  },
+  "metrics": [
+    {
+      "id": "sh000001",
+      "name": "上证指数",
+      "category": "equities",
+      "unit": "点",
+      "decimals": 2,
+      "value": 3664.02,
+      "change": -3.74,
+      "pct": -0.1,
+      "as_of": "2026-12-03 16:14",
+      "sparkline": null,
+      "tier": "cross_checked",
+      "tier_label": "多源一致",
+      "sources": [
+        {
+          "name": "腾讯财经行情",
+          "url": "https://gu.qq.com/sh000001",
+          "value": 3664.02,
+          "as_of": "2026-12-03 16:14"
+        },
+        {
+          "name": "新浪 A 股行情",
+          "url": "https://finance.sina.com.cn/realstock/company/sh000001/nc.shtml",
+          "value": 3664.0214,
+          "as_of": "2026-12-03 15:35:57"
+        }
+      ],
+      "cross_check": {
+        "status": "matched",
+        "diff_pct": 0.0,
+        "tolerance_pct": 0.2,
+        "detail": "双源偏差 0.00%（阈值 ≤ 0.2%）"
+      },
+      "note": "腾讯 + 新浪双源交叉验证"
+    },
+    {
+      "id": "sh000300",
+      "name": "沪深300",
+      "category": "equities",
+      "unit": "点",
+      "decimals": 2,
+      "value": 4059.93,
+      "change": -16.16,
+      "pct": -0.4,
+      "as_of": "2026-12-03 16:14",
+      "sparkline": null,
+      "tier": "cross_checked",
+      "tier_label": "多源一致",
+      "sources": [
+        {
+          "name": "腾讯财经行情",
+          "url": "https://gu.qq.com/sh000300",
+          "value": 4059.93,
+          "as_of": "2026-12-03 16:14"
+        },
+        {
+          "name": "新浪 A 股行情",
+          "url": "https://finance.sina.com.cn/realstock/company/sh000300/nc.shtml",
+          "value": 4059.9323,
+          "as_of": "2026-12-03 15:35:39"
+        }
+      ],
+      "cross_check": {
+        "status": "matched",
+        "diff_pct": 0.0,
+        "tolerance_pct": 0.2,
+        "detail": "双源偏差 0.00%（阈值 ≤ 0.2%）"
+      },
+      "note": "腾讯 + 新浪双源交叉验证"
+    },
+    {
+      "id": "hkHSI",
+      "name": "恒生指数",
+      "category": "equities",
+      "unit": "点",
+      "decimals": 2,
+      "value": 22536.62,
+      "change": -126.73,
+      "pct": -0.56,
+      "as_of": "2026-12-03 18:31:19",
+      "sparkline": null,
+      "tier": "cross_checked",
+      "tier_label": "多源一致",
+      "sources": [
+        {
+          "name": "腾讯财经行情",
+          "url": "https://gu.qq.com/hkHSI",
+          "value": 22536.62,
+          "as_of": "2026-12-03 18:31:19"
+        },
+        {
+          "name": "新浪港股行情",
+          "url": "https://stock.finance.sina.com.cn/hkstock/quotes/HSI.html",
+          "value": 22536.621,
+          "as_of": "2026-12-03 16:08:44"
+        }
+      ],
+      "cross_check": {
+        "status": "matched",
+        "diff_pct": 0.0,
+        "tolerance_pct": 0.2,
+        "detail": "双源偏差 0.00%（阈值 ≤ 0.2%）"
+      },
+      "note": "腾讯 + 新浪双源交叉验证"
+    },
+    {
+      "id": "hkHSTECH",
+      "name": "恒生科技",
+      "category": "equities",
+      "unit": "点",
+      "decimals": 2,
+      "value": 3517.81,
+      "change": -22.54,
+      "pct": -0.64,
+      "as_of": "2026-12-03 16:08:44",
+      "sparkline": null,
+      "tier": "single_source",
+      "tier_label": "单源待核实",
+      "sources": [
+        {
+          "name": "腾讯财经行情",
+          "url": "https://gu.qq.com/hkHSTECH",
+          "value": 3517.81,
+          "as_of": "2026-12-03 16:08:44"
+        }
+      ],
+      "cross_check": {
+        "status": "single_source",
+        "detail": "单一来源"
+      },
+      "note": "中概/科技风险偏好"
+    },
+    {
+      "id": "usSP500",
+      "name": "标普500",
+      "category": "equities",
+      "unit": "点",
+      "decimals": 2,
+      "value": 7401.26,
+      "change": -2.94,
+      "pct": -0.04,
+      "as_of": "2026-12-02 16:29:45",
+      "sparkline": null,
+      "tier": "cross_checked",
+      "tier_label": "多源一致",
+      "sources": [
+        {
+          "name": "腾讯财经行情",
+          "url": "https://gu.qq.com/usINX",
+          "value": 7401.26,
+          "as_of": "2026-12-02 16:29:45"
+        },
+        {
+          "name": "新浪美股行情",
+          "url": "https://finance.sina.com.cn/stock/usstock/",
+          "value": 7401.2598,
+          "as_of": "2026-12-03 05:30:06"
+        }
+      ],
+      "cross_check": {
+        "status": "matched",
+        "diff_pct": 0.0,
+        "tolerance_pct": 0.5,
+        "detail": "双源偏差 0.00%（阈值 ≤ 0.5%）"
+      },
+      "note": "腾讯 + 新浪双源交叉验证"
+    },
+    {
+      "id": "usIXIC",
+      "name": "纳斯达克综合",
+      "category": "equities",
+      "unit": "点",
+      "decimals": 2,
+      "value": 24689.01,
+      "change": -111.04,
+      "pct": -0.45,
+      "as_of": "2026-12-02 17:15:59",
+      "sparkline": null,
+      "tier": "cross_checked",
+      "tier_label": "多源一致",
+      "sources": [
+        {
+          "name": "腾讯财经行情",
+          "url": "https://gu.qq.com/usIXIC",
+          "value": 24689.01,
+          "as_of": "2026-12-02 17:15:59"
+        },
+        {
+          "name": "新浪美股行情",
+          "url": "https://finance.sina.com.cn/stock/usstock/",
+          "value": 24689.0124,
+          "as_of": "2026-12-03 09:17:42"
+        }
+      ],
+      "cross_check": {
+        "status": "matched",
+        "diff_pct": 0.0,
+        "tolerance_pct": 0.5,
+        "detail": "双源偏差 0.00%（阈值 ≤ 0.5%）"
+      },
+      "note": "腾讯 + 新浪双源交叉验证"
+    },
+    {
+      "id": "vix",
+      "name": "VIX 波动率指数",
+      "category": "equities",
+      "unit": "",
+      "decimals": 2,
+      "value": 19.26,
+      "change": -2.7,
+      "pct": -12.3,
+      "as_of": "2026-12-01",
+      "sparkline": [
+        16.61,
+        28.18,
+        25.64,
+        19.92,
+        19.46,
+        17.49,
+        18.7,
+        19.3,
+        22.91,
+        25.46,
+        24.56,
+        28.44,
+        35.89,
+        26.62,
+        26.36,
+        28.29,
+        26.8,
+        23.81,
+        21.96,
+        19.26
+      ],
+      "tier": "official",
+      "tier_label": "官方一手",
+      "sources": [
+        {
+          "name": "FRED (美联储圣路易斯分行)",
+          "url": "https://fred.stlouisfed.org/series/VIXCLS",
+          "value": 19.26,
+          "as_of": "2026-12-01"
+        }
+      ],
+      "cross_check": {
+        "status": "official",
+        "detail": "官方直连数据源"
+      },
+      "note": "CBOE 恐慌指数（FRED 官方收盘）"
+    },
+    {
+      "id": "usdcnh",
+      "name": "离岸人民币 USDCNH",
+      "category": "fx",
+      "unit": "",
+      "decimals": 4,
+      "value": 6.6595,
+      "change": -0.0037,
+      "pct": -0.06,
+      "as_of": "2026-12-03 21:09:11",
+      "sparkline": null,
+      "tier": "single_source",
+      "tier_label": "单源待核实",
+      "sources": [
+        {
+          "name": "新浪外汇行情",
+          "url": "https://finance.sina.com.cn/forex/",
+          "value": 6.6595,
+          "as_of": "2026-12-03 21:09:11"
+        }
+      ],
+      "cross_check": {
+        "status": "single_source",
+        "detail": "单一来源"
+      },
+      "note": "中美贸易摩擦与资本流动敏感指标"
+    },
+    {
+      "id": "dxy",
+      "name": "美元指数 DXY",
+      "category": "fx",
+      "unit": "",
+      "decimals": 2,
+      "value": 104.9112,
+      "change": 0.0673,
+      "pct": 0.06,
+      "as_of": "2026-12-03 21:09:13",
+      "sparkline": null,
+      "tier": "single_source",
+      "tier_label": "单源待核实",
+      "sources": [
+        {
+          "name": "新浪外汇行情",
+          "url": "https://finance.sina.com.cn/forex/",
+          "value": 104.9112,
+          "as_of": "2026-12-03 21:09:13"
+        }
+      ],
+      "cross_check": {
+        "status": "single_source",
+        "detail": "单一来源"
+      },
+      "note": "美元对一篮子主要货币"
+    },
+    {
+      "id": "xau",
+      "name": "伦敦现货黄金 XAU",
+      "category": "commodities",
+      "unit": "美元/盎司",
+      "decimals": 2,
+      "value": 3767.54,
+      "change": 106.96,
+      "pct": 2.92,
+      "as_of": "2026-12-03 21:09:00",
+      "sparkline": null,
+      "tier": "single_source",
+      "tier_label": "单源待核实",
+      "sources": [
+        {
+          "name": "新浪财经外盘",
+          "url": "https://finance.sina.com.cn/futures/quotes/",
+          "value": 3767.54,
+          "as_of": "2026-12-03 21:09:00"
+        }
+      ],
+      "cross_check": {
+        "status": "single_source",
+        "detail": "单一来源"
+      },
+      "note": "国际现货金价"
+    },
+    {
+      "id": "gc",
+      "name": "COMEX 黄金期货",
+      "category": "commodities",
+      "unit": "美元/盎司",
+      "decimals": 2,
+      "value": 3792.68,
+      "change": 113.18,
+      "pct": 3.08,
+      "as_of": "2026-12-03 21:09:16",
+      "sparkline": null,
+      "tier": "single_source",
+      "tier_label": "单源待核实",
+      "sources": [
+        {
+          "name": "新浪财经外盘",
+          "url": "https://finance.sina.com.cn/futures/quotes/",
+          "value": 3792.68,
+          "as_of": "2026-12-03 21:09:16"
+        }
+      ],
+      "cross_check": {
+        "status": "single_source",
+        "detail": "单一来源"
+      },
+      "note": "纽约期金主力"
+    },
+    {
+      "id": "wti",
+      "name": "WTI 原油",
+      "category": "commodities",
+      "unit": "美元/桶",
+      "decimals": 2,
+      "value": 85.164,
+      "change": -1.826,
+      "pct": -2.1,
+      "as_of": "2026-12-03 21:09:12",
+      "sparkline": [
+        99.64,
+        91.73,
+        94.05,
+        94.37,
+        90.4,
+        89.62,
+        89.62,
+        92.3,
+        91.96,
+        89.24,
+        89.53,
+        86.81,
+        86.78,
+        87.59,
+        81.42,
+        82.24,
+        84.02,
+        83.44,
+        82.77,
+        86.72
+      ],
+      "tier": "cross_checked",
+      "tier_label": "多源一致",
+      "sources": [
+        {
+          "name": "新浪财经外盘",
+          "url": "https://finance.sina.com.cn/futures/quotes/",
+          "value": 85.164,
+          "as_of": "2026-12-03 21:09:12"
+        },
+        {
+          "name": "FRED (美联储圣路易斯分行)",
+          "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+          "value": 86.72,
+          "as_of": "2026-12-01"
+        }
+      ],
+      "cross_check": {
+        "status": "matched",
+        "diff_pct": 1.827,
+        "tolerance_pct": 4.0,
+        "detail": "双源偏差 1.83%（阈值 ≤ 4.0%）"
+      },
+      "note": "新浪实时期货 vs FRED 官方现货收盘对照（容差 4%）"
+    },
+    {
+      "id": "brent",
+      "name": "布伦特原油",
+      "category": "commodities",
+      "unit": "美元/桶",
+      "decimals": 2,
+      "value": 93.524,
+      "change": -1.806,
+      "pct": -1.89,
+      "as_of": "2026-12-03 21:09:15",
+      "sparkline": [
+        91.84,
+        97.96,
+        97.83,
+        91.03,
+        90.16,
+        92.14,
+        95.42,
+        95.17,
+        92.9,
+        92.94,
+        92.88,
+        95.17,
+        92.76,
+        91.2,
+        91.8,
+        96.11,
+        98.14,
+        99.91,
+        99.13,
+        98.28
+      ],
+      "tier": "conflict",
+      "tier_label": "数据冲突",
+      "sources": [
+        {
+          "name": "新浪财经外盘",
+          "url": "https://finance.sina.com.cn/futures/quotes/",
+          "value": 93.524,
+          "as_of": "2026-12-03 21:09:15"
+        },
+        {
+          "name": "FRED (美联储圣路易斯分行)",
+          "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+          "value": 98.28,
+          "as_of": "2026-12-01"
+        }
+      ],
+      "cross_check": {
+        "status": "conflict",
+        "diff_pct": 5.085,
+        "tolerance_pct": 4.0,
+        "detail": "双源偏差 5.09% 超出阈值 4.0%（可能因收盘/结算时点不同）"
+      },
+      "note": "新浪实时期货 vs FRED 官方现货收盘对照（容差 4%）"
+    },
+    {
+      "id": "copper",
+      "name": "COMEX 铜",
+      "category": "commodities",
+      "unit": "美分/磅",
+      "decimals": 2,
+      "value": 564.053,
+      "change": -2.997,
+      "pct": -0.53,
+      "as_of": "2026-12-03 21:09:14",
+      "sparkline": null,
+      "tier": "single_source",
+      "tier_label": "单源待核实",
+      "sources": [
+        {
+          "name": "新浪财经外盘",
+          "url": "https://finance.sina.com.cn/futures/quotes/",
+          "value": 564.053,
+          "as_of": "2026-12-03 21:09:14"
+        }
+      ],
+      "cross_check": {
+        "status": "single_source",
+        "detail": "单一来源"
+      },
+      "note": "全球工业需求晴雨表"
+    },
+    {
+      "id": "btc",
+      "name": "比特币 BTC/USD",
+      "category": "commodities",
+      "unit": "美元",
+      "decimals": 0,
+      "value": 51537.0,
+      "change": -7328.9,
+      "pct": -12.45,
+      "as_of": "2026-12-03 21:09",
+      "sparkline": null,
+      "tier": "cross_checked",
+      "tier_label": "多源一致",
+      "sources": [
+        {
+          "name": "Kraken 现货交易所",
+          "url": "https://www.kraken.com/prices/bitcoin",
+          "value": 51537.0,
+          "as_of": "2026-12-03 21:09"
+        },
+        {
+          "name": "CoinGecko 聚合行情",
+          "url": "https://www.coingecko.com/en/coins/bitcoin",
+          "value": 51680.0,
+          "as_of": "2026-12-03 21:09"
+        }
+      ],
+      "cross_check": {
+        "status": "matched",
+        "diff_pct": 0.277,
+        "tolerance_pct": 1.5,
+        "detail": "双源偏差 0.28%（阈值 ≤ 1.5%）"
+      },
+      "note": "Kraken 交易所 + CoinGecko 双源交叉验证"
+    },
+    {
+      "id": "us10y",
+      "name": "美国 10Y 国债收益率",
+      "category": "rates",
+      "unit": "%",
+      "decimals": 2,
+      "value": 5.06,
+      "change": 0.13,
+      "pct": 2.64,
+      "as_of": "2026-12-01",
+      "sparkline": [
+        4.91,
+        4.95,
+        4.9,
+        4.84,
+        4.86,
+        4.88,
+        4.98,
+        5.1,
+        5.15,
+        5.12,
+        5.1,
+        5.07,
+        5.04,
+        4.92,
+        4.92,
+        4.91,
+        4.85,
+        4.94,
+        4.93,
+        5.06
+      ],
+      "tier": "official",
+      "tier_label": "官方一手",
+      "sources": [
+        {
+          "name": "FRED (美联储圣路易斯分行)",
+          "url": "https://fred.stlouisfed.org/series/DGS10",
+          "value": 5.06,
+          "as_of": "2026-12-01"
+        }
+      ],
+      "cross_check": {
+        "status": "official",
+        "detail": "官方直连数据源"
+      },
+      "note": "全球资产定价之锚（FRED 官方）"
+    },
+    {
+      "id": "us2y",
+      "name": "美国 2Y 国债收益率",
+      "category": "rates",
+      "unit": "%",
+      "decimals": 2,
+      "value": 4.84,
+      "change": 0.1,
+      "pct": 2.11,
+      "as_of": "2026-12-01",
+      "sparkline": [
+        4.59,
+        4.61,
+        4.58,
+        4.46,
+        4.51,
+        4.56,
+        4.73,
+        4.86,
+        4.88,
+        4.83,
+        4.8,
+        4.8,
+        4.76,
+        4.63,
+        4.63,
+        4.63,
+        4.61,
+        4.69,
+        4.74,
+        4.84
+      ],
+      "tier": "official",
+      "tier_label": "官方一手",
+      "sources": [
+        {
+          "name": "FRED (美联储圣路易斯分行)",
+          "url": "https://fred.stlouisfed.org/series/DGS2",
+          "value": 4.84,
+          "as_of": "2026-12-01"
+        }
+      ],
+      "cross_check": {
+        "status": "official",
+        "detail": "官方直连数据源"
+      },
+      "note": "对美联储利率路径最敏感（FRED 官方）"
+    },
+    {
+      "id": "tips10y",
+      "name": "美国 10Y TIPS 实际利率",
+      "category": "rates",
+      "unit": "%",
+      "decimals": 2,
+      "value": 2.88,
+      "change": 0.1,
+      "pct": 3.6,
+      "as_of": "2026-12-01",
+      "sparkline": [
+        2.62,
+        2.65,
+        2.64,
+        2.6,
+        2.63,
+        2.66,
+        2.78,
+        2.86,
+        2.91,
+        2.92,
+        2.89,
+        2.88,
+        2.88,
+        2.77,
+        2.79,
+        2.79,
+        2.73,
+        2.79,
+        2.78,
+        2.88
+      ],
+      "tier": "official",
+      "tier_label": "官方一手",
+      "sources": [
+        {
+          "name": "FRED (美联储圣路易斯分行)",
+          "url": "https://fred.stlouisfed.org/series/DFII10",
+          "value": 2.88,
+          "as_of": "2026-12-01"
+        }
+      ],
+      "cross_check": {
+        "status": "official",
+        "detail": "官方直连数据源"
+      },
+      "note": "黄金核心反向驱动因子（FRED 官方）"
+    },
+    {
+      "id": "t10y2y",
+      "name": "美债 10Y-2Y 利差",
+      "category": "rates",
+      "unit": "%",
+      "decimals": 2,
+      "value": 0.21,
+      "change": -0.01,
+      "pct": -4.55,
+      "as_of": "2026-12-02",
+      "sparkline": [
+        0.34,
+        0.32,
+        0.38,
+        0.35,
+        0.32,
+        0.25,
+        0.24,
+        0.27,
+        0.29,
+        0.3,
+        0.27,
+        0.28,
+        0.29,
+        0.29,
+        0.28,
+        0.24,
+        0.25,
+        0.19,
+        0.22,
+        0.21
+      ],
+      "tier": "official",
+      "tier_label": "官方一手",
+      "sources": [
+        {
+          "name": "FRED (美联储圣路易斯分行)",
+          "url": "https://fred.stlouisfed.org/series/T10Y2Y",
+          "value": 0.21,
+          "as_of": "2026-12-02"
+        }
+      ],
+      "cross_check": {
+        "status": "official",
+        "detail": "官方直连数据源"
+      },
+      "note": "收益率曲线形态（FRED 官方）"
+    },
+    {
+      "id": "t10yie",
+      "name": "美国 10Y 通胀预期",
+      "category": "rates",
+      "unit": "%",
+      "decimals": 2,
+      "value": 2.16,
+      "change": -0.02,
+      "pct": -0.92,
+      "as_of": "2026-12-02",
+      "sparkline": [
+        2.3,
+        2.26,
+        2.24,
+        2.23,
+        2.22,
+        2.2,
+        2.24,
+        2.24,
+        2.2,
+        2.21,
+        2.19,
+        2.16,
+        2.15,
+        2.13,
+        2.12,
+        2.12,
+        2.15,
+        2.15,
+        2.18,
+        2.16
+      ],
+      "tier": "official",
+      "tier_label": "官方一手",
+      "sources": [
+        {
+          "name": "FRED (美联储圣路易斯分行)",
+          "url": "https://fred.stlouisfed.org/series/T10YIE",
+          "value": 2.16,
+          "as_of": "2026-12-02"
+        }
+      ],
+      "cross_check": {
+        "status": "official",
+        "detail": "官方直连数据源"
+      },
+      "note": "Breakeven 通胀预期（FRED 官方）"
+    },
+    {
+      "id": "cn_lpr_lpr1y",
+      "name": "中国 1年期 LPR",
+      "category": "rates",
+      "unit": "%",
+      "decimals": 2,
+      "value": 3.0,
+      "change": 0.0,
+      "pct": null,
+      "as_of": "2026-11-20",
+      "sparkline": [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "tier": "single_source",
+      "tier_label": "单源待核实",
+      "sources": [
+        {
+          "name": "国家统计局/央行（东方财富数据中心镜像）",
+          "url": "https://www.chinamoney.com.cn/chinese/bklpr/",
+          "value": 3.0,
+          "as_of": "2026-11-20"
+        }
+      ],
+      "cross_check": {
+        "status": "single_source",
+        "detail": "单一来源"
+      },
+      "note": "央行授权外汇交易中心每月20日发布"
+    },
+    {
+      "id": "cn_lpr_lpr5y",
+      "name": "中国 5年期以上 LPR",
+      "category": "rates",
+      "unit": "%",
+      "decimals": 2,
+      "value": 3.5,
+      "change": 0.0,
+      "pct": null,
+      "as_of": "2026-11-20",
+      "sparkline": [
+        3.5,
+        3.5,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
+      "tier": "single_source",
+      "tier_label": "单源待核实",
+      "sources": [
+        {
+          "name": "国家统计局/央行（东方财富数据中心镜像）",
+          "url": "https://www.chinamoney.com.cn/chinese/bklpr/",
+          "value": 3.5,
+          "as_of": "2026-11-20"
+        }
+      ],
+      "cross_check": {
+        "status": "single_source",
+        "detail": "单一来源"
+      },
+      "note": "房贷与中长期贷款基准"
+    },
+    {
+      "id": "cn_cpi_national_same",
+      "name": "中国 CPI 同比",
+      "category": "cn_macro",
+      "unit": "%",
+      "decimals": 1,
+      "value": 0.7,
+      "change": -0.2,
+      "pct": null,
+      "as_of": "2026年10月份",
+      "sparkline": [
+        1.2,
+        1.0,
+        0.5,
+        0.8,
+        0.9,
+        0.7
+      ],
+      "tier": "single_source",
+      "tier_label": "单源待核实",
+      "sources": [
+        {
+          "name": "国家统计局/央行（东方财富数据中心镜像）",
+          "url": "https://data.stats.gov.cn/",
+          "value": 0.7,
+          "as_of": "2026年10月份"
+        }
+      ],
+      "cross_check": {
+        "status": "single_source",
+        "detail": "单一来源"
+      },
+      "note": "全国居民消费价格指数同比"
+    },
+    {
+      "id": "cn_pmi_make_index",
+      "name": "中国制造业 PMI",
+      "category": "cn_macro",
+      "unit": "",
+      "decimals": 1,
+      "value": 49.4,
+      "change": 0.1,
+      "pct": null,
+      "as_of": "2026年11月份",
+      "sparkline": [
+        50.3,
+        49.2,
+        49.8,
+        50.1,
+        49.3,
+        49.4
+      ],
+      "tier": "single_source",
+      "tier_label": "单源待核实",
+      "sources": [
+        {
+          "name": "国家统计局/央行（东方财富数据中心镜像）",
+          "url": "https://data.stats.gov.cn/",
+          "value": 49.4,
+          "as_of": "2026年11月份"
+        }
+      ],
+      "cross_check": {
+        "status": "single_source",
+        "detail": "单一来源"
+      },
+      "note": "50 为荣枯分界线"
+    },
+    {
+      "id": "cn_pmi_nmake_index",
+      "name": "中国非制造业 PMI",
+      "category": "cn_macro",
+      "unit": "",
+      "decimals": 1,
+      "value": 49.7,
+      "change": 0.0,
+      "pct": null,
+      "as_of": "2026年11月份",
+      "sparkline": [
+        50.2,
+        49.0,
+        49.0,
+        50.2,
+        49.7,
+        49.7
+      ],
+      "tier": "single_source",
+      "tier_label": "单源待核实",
+      "sources": [
+        {
+          "name": "国家统计局/央行（东方财富数据中心镜像）",
+          "url": "https://data.stats.gov.cn/",
+          "value": 49.7,
+          "as_of": "2026年11月份"
+        }
+      ],
+      "cross_check": {
+        "status": "single_source",
+        "detail": "单一来源"
+      },
+      "note": "服务业与建筑业景气度"
+    },
+    {
+      "id": "cn_m2_basic_currency_same",
+      "name": "中国 M2 同比",
+      "category": "cn_macro",
+      "unit": "%",
+      "decimals": 1,
+      "value": 7.1,
+      "change": -0.1,
+      "pct": null,
+      "as_of": "2026年10月份",
+      "sparkline": [
+        8.6,
+        8.0,
+        7.7,
+        7.5,
+        7.2,
+        7.1
+      ],
+      "tier": "single_source",
+      "tier_label": "单源待核实",
+      "sources": [
+        {
+          "name": "国家统计局/央行（东方财富数据中心镜像）",
+          "url": "http://www.pbc.gov.cn/",
+          "value": 7.1,
+          "as_of": "2026年10月份"
+        }
+      ],
+      "cross_check": {
+        "status": "single_source",
+        "detail": "单一来源"
+      },
+      "note": "广义货币供应量增速"
+    },
+    {
+      "id": "cn_gdp_sum_same",
+      "name": "中国 GDP 累计同比",
+      "category": "cn_macro",
+      "unit": "%",
+      "decimals": 1,
+      "value": 4.6,
+      "change": -0.1,
+      "pct": null,
+      "as_of": "2026年第1-3季度",
+      "sparkline": [
+        5.3,
+        5.2,
+        5.0,
+        5.0,
+        4.7,
+        4.6
+      ],
+      "tier": "single_source",
+      "tier_label": "单源待核实",
+      "sources": [
+        {
+          "name": "国家统计局/央行（东方财富数据中心镜像）",
+          "url": "https://data.stats.gov.cn/",
+          "value": 4.6,
+          "as_of": "2026年第1-3季度"
+        }
+      ],
+      "cross_check": {
+        "status": "single_source",
+        "detail": "单一来源"
+      },
+      "note": "国内生产总值实际增速"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-04",
+      "time_bjt": "21:30",
+      "country": "US",
+      "title": "美国非农就业与失业率（BLS）",
+      "importance": "high",
+      "agency": "美国劳工统计局 (BLS)",
+      "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "note": "官方常规发布窗口（每月首个周五，以 BLS 官网日程为准）"
+    },
+    {
+      "date": "2026-12-09",
+      "time_bjt": "09:30",
+      "country": "CN",
+      "title": "中国 CPI / PPI 月度数据（国家统计局）",
+      "importance": "high",
+      "agency": "国家统计局 (NBS)",
+      "source_url": "https://www.stats.gov.cn/sj/fbrq/",
+      "note": "常规每月 9–10 日发布，以统计局发布日程表为准"
+    },
+    {
+      "date": "2026-12-21",
+      "time_bjt": "09:00",
+      "country": "CN",
+      "title": "中国贷款市场报价利率 LPR（央行/外汇交易中心）",
+      "importance": "high",
+      "agency": "中国人民银行 / CFETS",
+      "source_url": "https://www.chinamoney.com.cn/chinese/bklpr/",
+      "note": "每月 20 日（遇节假日顺延）09:00 公布"
+    },
+    {
+      "date": "2026-12-31",
+      "time_bjt": "09:30",
+      "country": "CN",
+      "title": "中国官方制造业 / 非制造业 PMI（国家统计局）",
+      "importance": "high",
+      "agency": "国家统计局 (NBS)",
+      "source_url": "https://www.stats.gov.cn/sj/fbrq/",
+      "note": "每月末 09:30 公布"
+    },
+    {
+      "date": "2027-01-01",
+      "time_bjt": "21:30",
+      "country": "US",
+      "title": "美国非农就业与失业率（BLS）",
+      "importance": "high",
+      "agency": "美国劳工统计局 (BLS)",
+      "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "note": "官方常规发布窗口（每月首个周五，以 BLS 官网日程为准）"
+    }
+  ]
+}

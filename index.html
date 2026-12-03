@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>宏观经济大盘 · 可验证硬数据看板</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-dot" aria-hidden="true"></div>
+        <div>
+          <h1>宏观经济大盘 <span class="brand-sub">Verified Macro Pulse</span></h1>
+          <p class="brand-desc">程序直连权威源 · 双源交叉校验 · 零 AI 生成数字 · 红涨绿跌</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="freshnessBadge" class="pill pill-muted">加载中…</span>
+        <button id="themeToggle" class="btn-ghost" type="button" title="切换浅色/深色主题">浅色模式</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Staleness / Error Banner -->
+    <div id="alertBanner" class="alert-banner hidden" role="alert"></div>
+
+    <!-- Audit & Trust Summary Bar -->
+    <section class="trust-bar" aria-label="数据可信度审计">
+      <div class="trust-meta">
+        <div>
+          <span class="meta-label">数据快照时间</span>
+          <strong id="generatedAt" class="meta-value">--</strong>
+        </div>
+        <div>
+          <span class="meta-label">采集方式</span>
+          <strong class="meta-value">GitHub Actions 定时脚本（无 WorkBuddy 依赖）</strong>
+        </div>
+        <div>
+          <span class="meta-label">校验汇总</span>
+          <strong id="auditSummary" class="meta-value">--</strong>
+        </div>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="按验证等级筛选">
+        <button class="filter-chip active" data-tier="all" type="button">全部 <span class="count" id="cnt-all">0</span></button>
+        <button class="filter-chip tier-official" data-tier="official" type="button">✅ 官方一手 <span class="count" id="cnt-official">0</span></button>
+        <button class="filter-chip tier-cross_checked" data-tier="cross_checked" type="button">🟡 多源一致 <span class="count" id="cnt-cross_checked">0</span></button>
+        <button class="filter-chip tier-conflict" data-tier="conflict" type="button">🔴 数据冲突 <span class="count" id="cnt-conflict">0</span></button>
+        <button class="filter-chip tier-single_source" data-tier="single_source" type="button">🟠 单源待核实 <span class="count" id="cnt-single_source">0</span></button>
+      </div>
+    </section>
+
+    <!-- Dynamic Metric Sections -->
+    <div id="sectionsRoot" class="sections-root">
+      <div class="loading-state">正在读取 <code>data/latest.json</code> …</div>
+    </div>
+
+    <!-- Economic Calendar -->
+    <section class="panel" aria-labelledby="calendarTitle">
+      <div class="panel-header">
+        <div>
+          <h2 id="calendarTitle">官方经济日历（未来 30 天）</h2>
+          <p class="panel-sub">确定性官方发布窗口（统计局 / 央行 / 美国劳工统计局），无传闻噪音</p>
+        </div>
+      </div>
+      <div id="calendarList" class="calendar-list"></div>
+    </section>
+
+    <!-- Methodology & Verification Rules -->
+    <section class="panel methodology" aria-labelledby="rulesTitle">
+      <div class="panel-header">
+        <div>
+          <h2 id="rulesTitle">防假消息与验证分级规则</h2>
+          <p class="panel-sub">每条指标均公开来源、采集时点与偏差检查结果，拒绝“无出处数字”</p>
+        </div>
+      </div>
+      <div class="rules-grid">
+        <div class="rule-card">
+          <span class="badge badge-official">✅ 官方一手</span>
+          <p>直接来自官方机构接口（如美联储圣路易斯分行 FRED 序列），未经第三方转述。</p>
+        </div>
+        <div class="rule-card">
+          <span class="badge badge-cross_checked">🟡 多源一致</span>
+          <p>同时拉取 2 个独立行情源，偏差在容差阈值内（股指 ≤ 0.2%–0.5%、BTC ≤ 1.5%、原油 ≤ 4%）。</p>
+        </div>
+        <div class="rule-card">
+          <span class="badge badge-conflict">🔴 数据冲突</span>
+          <p>双源偏差超出阈值（常见于期货实时价与官方现货收盘时点不同），页面同时列出双源数值供核对。</p>
+        </div>
+        <div class="rule-card">
+          <span class="badge badge-single_source">🟠 单源待核实</span>
+          <p>当前仅接入单一免费源（如国内宏观经东方财富镜像国家统计局/央行数据），已标注原官方查询入口。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>免责声明：本页面仅做公开客观金融与宏观数据聚合展示，不构成任何投资建议。部分免费行情接口存在延迟或收盘时点差异，关键决策请点击卡片上的官方链接复核。</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
