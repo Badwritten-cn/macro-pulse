@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at_bjt": "2026-12-03 21:09:18 GMT+8",
-  "generated_at_utc": "2026-12-03T13:09:18Z",
-  "duration_sec": 2.32,
+  "generated_at_bjt": "2026-12-03 21:12:43 GMT+8",
+  "generated_at_utc": "2026-12-03T13:12:43Z",
+  "duration_sec": 4.5,
   "audit": {
     "total_metrics": 27,
     "tier_counts": {
@@ -275,7 +275,7 @@
       "value": 6.6595,
       "change": -0.0037,
       "pct": -0.06,
-      "as_of": "2026-12-03 21:09:11",
+      "as_of": "2026-12-03 21:12:32",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -284,7 +284,7 @@
           "name": "新浪外汇行情",
           "url": "https://finance.sina.com.cn/forex/",
           "value": 6.6595,
-          "as_of": "2026-12-03 21:09:11"
+          "as_of": "2026-12-03 21:12:32"
         }
       ],
       "cross_check": {
@@ -299,10 +299,10 @@
       "category": "fx",
       "unit": "",
       "decimals": 2,
-      "value": 104.9112,
-      "change": 0.0673,
-      "pct": 0.06,
-      "as_of": "2026-12-03 21:09:13",
+      "value": 104.9215,
+      "change": 0.0776,
+      "pct": 0.07,
+      "as_of": "2026-12-03 21:12:33",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -310,8 +310,8 @@
         {
           "name": "新浪外汇行情",
           "url": "https://finance.sina.com.cn/forex/",
-          "value": 104.9112,
-          "as_of": "2026-12-03 21:09:13"
+          "value": 104.9215,
+          "as_of": "2026-12-03 21:12:33"
         }
       ],
       "cross_check": {
@@ -326,10 +326,10 @@
       "category": "commodities",
       "unit": "美元/盎司",
       "decimals": 2,
-      "value": 3767.54,
-      "change": 106.96,
-      "pct": 2.92,
-      "as_of": "2026-12-03 21:09:00",
+      "value": 3777.52,
+      "change": 116.94,
+      "pct": 3.19,
+      "as_of": "2026-12-03 21:12:00",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -337,8 +337,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 3767.54,
-          "as_of": "2026-12-03 21:09:00"
+          "value": 3777.52,
+          "as_of": "2026-12-03 21:12:00"
         }
       ],
       "cross_check": {
@@ -353,10 +353,10 @@
       "category": "commodities",
       "unit": "美元/盎司",
       "decimals": 2,
-      "value": 3792.68,
-      "change": 113.18,
-      "pct": 3.08,
-      "as_of": "2026-12-03 21:09:16",
+      "value": 3800.87,
+      "change": 121.37,
+      "pct": 3.3,
+      "as_of": "2026-12-03 21:12:39",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -364,8 +364,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 3792.68,
-          "as_of": "2026-12-03 21:09:16"
+          "value": 3800.87,
+          "as_of": "2026-12-03 21:12:39"
         }
       ],
       "cross_check": {
@@ -380,10 +380,10 @@
       "category": "commodities",
       "unit": "美元/桶",
       "decimals": 2,
-      "value": 85.164,
-      "change": -1.826,
-      "pct": -2.1,
-      "as_of": "2026-12-03 21:09:12",
+      "value": 84.98,
+      "change": -2.01,
+      "pct": -2.31,
+      "as_of": "2026-12-03 21:12:36",
       "sparkline": [
         99.64,
         91.73,
@@ -412,8 +412,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 85.164,
-          "as_of": "2026-12-03 21:09:12"
+          "value": 84.98,
+          "as_of": "2026-12-03 21:12:36"
         },
         {
           "name": "FRED (美联储圣路易斯分行)",
@@ -424,9 +424,9 @@
       ],
       "cross_check": {
         "status": "matched",
-        "diff_pct": 1.827,
+        "diff_pct": 2.048,
         "tolerance_pct": 4.0,
-        "detail": "双源偏差 1.83%（阈值 ≤ 4.0%）"
+        "detail": "双源偏差 2.05%（阈值 ≤ 4.0%）"
       },
       "note": "新浪实时期货 vs FRED 官方现货收盘对照（容差 4%）"
     },
@@ -436,10 +436,10 @@
       "category": "commodities",
       "unit": "美元/桶",
       "decimals": 2,
-      "value": 93.524,
-      "change": -1.806,
-      "pct": -1.89,
-      "as_of": "2026-12-03 21:09:15",
+      "value": 93.439,
+      "change": -1.891,
+      "pct": -1.98,
+      "as_of": "2026-12-03 21:12:29",
       "sparkline": [
         91.84,
         97.96,
@@ -468,8 +468,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 93.524,
-          "as_of": "2026-12-03 21:09:15"
+          "value": 93.439,
+          "as_of": "2026-12-03 21:12:29"
         },
         {
           "name": "FRED (美联储圣路易斯分行)",
@@ -480,9 +480,9 @@
       ],
       "cross_check": {
         "status": "conflict",
-        "diff_pct": 5.085,
+        "diff_pct": 5.181,
         "tolerance_pct": 4.0,
-        "detail": "双源偏差 5.09% 超出阈值 4.0%（可能因收盘/结算时点不同）"
+        "detail": "双源偏差 5.18% 超出阈值 4.0%（可能因收盘/结算时点不同）"
       },
       "note": "新浪实时期货 vs FRED 官方现货收盘对照（容差 4%）"
     },
@@ -492,10 +492,10 @@
       "category": "commodities",
       "unit": "美分/磅",
       "decimals": 2,
-      "value": 564.053,
-      "change": -2.997,
-      "pct": -0.53,
-      "as_of": "2026-12-03 21:09:14",
+      "value": 564.954,
+      "change": -2.096,
+      "pct": -0.37,
+      "as_of": "2026-12-03 21:12:37",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -503,8 +503,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 564.053,
-          "as_of": "2026-12-03 21:09:14"
+          "value": 564.954,
+          "as_of": "2026-12-03 21:12:37"
         }
       ],
       "cross_check": {
@@ -519,10 +519,10 @@
       "category": "commodities",
       "unit": "美元",
       "decimals": 0,
-      "value": 51537.0,
-      "change": -7328.9,
-      "pct": -12.45,
-      "as_of": "2026-12-03 21:09",
+      "value": 52144.2,
+      "change": -6721.7,
+      "pct": -11.42,
+      "as_of": "2026-12-03 21:12",
       "sparkline": null,
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -530,21 +530,21 @@
         {
           "name": "Kraken 现货交易所",
           "url": "https://www.kraken.com/prices/bitcoin",
-          "value": 51537.0,
-          "as_of": "2026-12-03 21:09"
+          "value": 52144.2,
+          "as_of": "2026-12-03 21:12"
         },
         {
           "name": "CoinGecko 聚合行情",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "value": 51680.0,
-          "as_of": "2026-12-03 21:09"
+          "value": 52048.0,
+          "as_of": "2026-12-03 21:12"
         }
       ],
       "cross_check": {
         "status": "matched",
-        "diff_pct": 0.277,
+        "diff_pct": 0.184,
         "tolerance_pct": 1.5,
-        "detail": "双源偏差 0.28%（阈值 ≤ 1.5%）"
+        "detail": "双源偏差 0.18%（阈值 ≤ 1.5%）"
       },
       "note": "Kraken 交易所 + CoinGecko 双源交叉验证"
     },
@@ -650,11 +650,12 @@
       "category": "rates",
       "unit": "%",
       "decimals": 2,
-      "value": 2.88,
-      "change": 0.1,
-      "pct": 3.6,
-      "as_of": "2026-12-01",
+      "value": 2.78,
+      "change": -0.01,
+      "pct": -0.36,
+      "as_of": "2026-11-30",
       "sparkline": [
+        2.6,
         2.62,
         2.65,
         2.64,
@@ -673,8 +674,7 @@
         2.79,
         2.73,
         2.79,
-        2.78,
-        2.88
+        2.78
       ],
       "tier": "official",
       "tier_label": "官方一手",
@@ -682,8 +682,8 @@
         {
           "name": "FRED (美联储圣路易斯分行)",
           "url": "https://fred.stlouisfed.org/series/DFII10",
-          "value": 2.88,
-          "as_of": "2026-12-01"
+          "value": 2.78,
+          "as_of": "2026-11-30"
         }
       ],
       "cross_check": {
