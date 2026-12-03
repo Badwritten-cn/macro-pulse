@@ -14,11 +14,19 @@ import json
 import os
 import ssl
 import subprocess
+import sys
 import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+from daily_lesson import build_lessons
+from fetch_news import fetch_all_announcements
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
@@ -531,17 +539,19 @@ def main() -> None:
     fred_ids = ["SP500", "NASDAQCOM", "DGS10", "DGS2", "DFII10", "T10Y2Y", "T10YIE", "VIXCLS", "DCOILWTICO", "DCOILBRENTEU"]
     fred_data: dict[str, dict[str, Any]] = {}
 
-    with ThreadPoolExecutor(max_workers=8) as ex:
+    with ThreadPoolExecutor(max_workers=9) as ex:
         fut_tencent = ex.submit(fetch_tencent_quotes)
         fut_sina = ex.submit(fetch_sina_quotes)
         fut_em = ex.submit(fetch_eastmoney_macro)
         fut_crypto = ex.submit(fetch_crypto)
+        fut_news = ex.submit(fetch_all_announcements)
         fut_fred = {sid: ex.submit(fetch_fred_series, sid) for sid in fred_ids}
 
         tencent = fut_tencent.result()
         sina = fut_sina.result()
         em = fut_em.result()
         crypto = fut_crypto.result()
+        announcements = fut_news.result()
         for sid, fut in fut_fred.items():
             fred_data[sid] = fut.result()
 
@@ -654,18 +664,27 @@ def main() -> None:
         tier_counts[m["tier"]] = tier_counts.get(m["tier"], 0) + 1
 
     now = now_bjt()
+    daily_lesson = build_lessons(metrics, announcements, now.date())
+    ann_official = sum(1 for a in announcements if a.get("tier") == "official")
+    ann_media = sum(1 for a in announcements if a.get("tier") == "media")
+
     payload = {
-        "schema_version": "1.0",
+        "schema_version": "2.0",
         "generated_at_bjt": now.strftime("%Y-%m-%d %H:%M:%S GMT+8"),
         "generated_at_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "duration_sec": round(time.time() - t0, 2),
         "audit": {
             "total_metrics": len(metrics),
             "tier_counts": tier_counts,
+            "announcements_total": len(announcements),
+            "announcements_official": ann_official,
+            "announcements_media": ann_media,
             "pipeline": "deterministic_script_only_no_ai",
             "color_convention": "red_up_green_down",
         },
         "metrics": metrics,
+        "announcements": announcements,
+        "daily_lesson": daily_lesson,
         "calendar": build_economic_calendar(now.date()),
     }
 
@@ -675,8 +694,9 @@ def main() -> None:
     hist_path = HISTORY_DIR / f"{now.strftime('%Y-%m-%d')}.json"
     hist_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    print(f"[OK] Wrote {latest_path} ({len(metrics)} metrics in {payload['duration_sec']}s)")
-    print(f"     Tiers: {tier_counts}")
+    print(f"[OK] Wrote {latest_path} ({len(metrics)} metrics, {len(announcements)} announcements in {payload['duration_sec']}s)")
+    print(f"     Tiers: {tier_counts} | Official news: {ann_official}, Media: {ann_media}")
+    print(f"     Today's lesson: {daily_lesson['today']['title']}")
 
 
 if __name__ == "__main__":

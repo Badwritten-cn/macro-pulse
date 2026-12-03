@@ -53,10 +53,48 @@
       </div>
     </section>
 
+    <!-- Daily Monetary & Financial Economics Lesson -->
+    <section id="lessonPanel" class="panel lesson-panel" aria-labelledby="lessonHeading">
+      <div class="lesson-header">
+        <div>
+          <div class="lesson-kicker">
+            <span class="badge badge-official">📚 每日一课 · 货币金融学</span>
+            <span id="lessonCategory" class="pill pill-muted">--</span>
+            <span id="lessonDate" class="lesson-date">--</span>
+          </div>
+          <h2 id="lessonHeading" class="lesson-title">加载中…</h2>
+        </div>
+        <div class="lesson-nav">
+          <button id="lessonPrev" class="btn-ghost" type="button">← 上一课</button>
+          <span id="lessonCounter" class="lesson-counter">1 / 7</span>
+          <button id="lessonNext" class="btn-ghost" type="button">下一课 →</button>
+        </div>
+      </div>
+      <div id="lessonBody" class="lesson-body"></div>
+    </section>
+
     <!-- Dynamic Metric Sections -->
     <div id="sectionsRoot" class="sections-root">
       <div class="loading-state">正在读取 <code>data/latest.json</code> …</div>
     </div>
+
+    <!-- Official Announcements & Authoritative News -->
+    <section class="panel" aria-labelledby="newsTitle">
+      <div class="panel-header news-header">
+        <div>
+          <h2 id="newsTitle">官方一手公告与权威要情</h2>
+          <p class="panel-sub">严格白名单直连（央行 / 国家统计局 / 美联储 / BIS / USTR / CNBC），拒绝自媒体与无出处传闻</p>
+        </div>
+        <div class="news-filters" role="group" aria-label="筛选公告来源">
+          <button class="filter-chip active" data-news-filter="all" type="button">全部</button>
+          <button class="filter-chip" data-news-filter="official" type="button">✅ 仅官方一手</button>
+          <button class="filter-chip" data-news-filter="CN" type="button">🇨🇳 中国官方</button>
+          <button class="filter-chip" data-news-filter="US" type="button">🇺🇸 美国官方</button>
+          <button class="filter-chip" data-news-filter="media" type="button">🟡 权威媒体</button>
+        </div>
+      </div>
+      <div id="newsList" class="news-list"></div>
+    </section>
 
     <!-- Economic Calendar -->
     <section class="panel" aria-labelledby="calendarTitle">

@@ -13,9 +13,10 @@
     conflict: "🔴",
     single_source: "🟠",
     unavailable: "⚪",
+    media: "🟡",
   };
 
-  let state = { data: null, tier: "all" };
+  let state = { data: null, tier: "all", newsFilter: "all", lessonIdx: 0 };
 
   function escapeHtml(str) {
     return String(str ?? "")
@@ -139,6 +140,107 @@
     root.innerHTML = html;
   }
 
+  function renderLesson() {
+    const dl = state.data?.daily_lesson;
+    const panel = document.getElementById("lessonPanel");
+    if (!dl || !dl.catalog || !dl.catalog.length) {
+      panel?.classList.add("hidden");
+      return;
+    }
+    const total = dl.catalog.length;
+    const idx = ((state.lessonIdx % total) + total) % total;
+    const lesson = dl.catalog[idx];
+    const isToday = idx === dl.today_index;
+
+    document.getElementById("lessonCategory").textContent = lesson.category || "货币金融学";
+    document.getElementById("lessonDate").textContent = isToday
+      ? `${dl.date} · 今日推荐`
+      : `专题库（点击切换查看全部 ${total} 课）`;
+    document.getElementById("lessonHeading").textContent = lesson.title;
+    document.getElementById("lessonCounter").textContent = `${idx + 1} / ${total}`;
+
+    const metricsById = Object.fromEntries((state.data.metrics || []).map((m) => [m.id, m]));
+    const chipsHtml = (lesson.related_metrics || [])
+      .map((mid) => {
+        const m = metricsById[mid];
+        if (!m || m.value === null || m.value === undefined) return "";
+        return `<span class="metric-chip">${escapeHtml(m.name)}<strong>${formatNumber(m.value, m.decimals)}${escapeHtml(m.unit)}</strong></span>`;
+      })
+      .filter(Boolean)
+      .join("");
+
+    const newsHtml = (lesson.related_news || [])
+      .map(
+        (n) =>
+          `<a class="source-link" href="${escapeHtml(n.url)}" target="_blank" rel="noopener noreferrer">[${escapeHtml(n.agency)}] ${escapeHtml(n.title)} ↗</a>`
+      )
+      .join("");
+
+    document.getElementById("lessonBody").innerHTML = `
+      ${lesson.formula ? `<div class="lesson-formula">核心关系：${escapeHtml(lesson.formula)}</div>` : ""}
+      <div class="lesson-grid">
+        <div class="lesson-box">
+          <h3>【点】核心概念</h3>
+          <p>${escapeHtml(lesson.point)}</p>
+        </div>
+        <div class="lesson-box">
+          <h3>【线】市场传导链</h3>
+          <p>${escapeHtml(lesson.line)}</p>
+        </div>
+        <div class="lesson-box is-today">
+          <h3>【面】结合今日实测盘面</h3>
+          <p>${escapeHtml(lesson.today_analysis)}</p>
+          ${chipsHtml ? `<div class="lesson-chips">${chipsHtml}</div>` : ""}
+        </div>
+      </div>
+      <div class="lesson-footer">
+        <div class="lesson-watch"><strong>🔍 后续观察信号：</strong>${escapeHtml(lesson.watch_signal || "")}</div>
+        ${newsHtml ? `<div class="lesson-news-links"><strong>📎 关联官方/权威动态：</strong>${newsHtml}</div>` : ""}
+      </div>
+    `;
+  }
+
+  function renderAnnouncements() {
+    const root = document.getElementById("newsList");
+    const items = state.data?.announcements || [];
+    const f = state.newsFilter;
+    const filtered = items.filter((it) => {
+      if (f === "all") return true;
+      if (f === "official") return it.tier === "official";
+      if (f === "media") return it.tier === "media";
+      if (f === "CN") return it.country === "CN";
+      if (f === "US") return it.country === "US";
+      return true;
+    });
+
+    if (!filtered.length) {
+      root.innerHTML = `<div class="cal-note">当前筛选条件下暂无公告。</div>`;
+      return;
+    }
+
+    root.innerHTML = filtered
+      .slice(0, 18)
+      .map((it) => {
+        const icon = TIER_ICONS[it.tier] || "";
+        const badgeCls = it.tier === "official" ? "badge-official" : "badge-cross_checked";
+        const tagsHtml = (it.tags || [])
+          .map((t) => `<span class="news-tag">${escapeHtml(t)}</span>`)
+          .join("");
+        return `
+          <article class="news-item">
+            <div class="news-meta">
+              <span class="badge ${badgeCls}">${icon} ${escapeHtml(it.tier_label)}</span>
+              <span class="news-agency">${escapeHtml(it.agency)}</span>
+              <span class="news-time">${escapeHtml(it.published_at || "近期")}</span>
+            </div>
+            <a class="news-title" href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(it.title)} ↗</a>
+            ${tagsHtml ? `<div class="news-tags">${tagsHtml}</div>` : ""}
+          </article>
+        `;
+      })
+      .join("");
+  }
+
   function renderCalendar(events) {
     const root = document.getElementById("calendarList");
     if (!events || !events.length) {
@@ -187,13 +289,31 @@
   }
 
   function bindControls() {
-    document.querySelectorAll(".filter-chip").forEach((btn) => {
+    document.querySelectorAll(".filter-chip[data-tier]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll(".filter-chip").forEach((b) => b.classList.remove("active"));
+        document.querySelectorAll(".filter-chip[data-tier]").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         state.tier = btn.dataset.tier;
         renderSections();
       });
+    });
+
+    document.querySelectorAll(".filter-chip[data-news-filter]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-chip[data-news-filter]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.newsFilter = btn.dataset.newsFilter;
+        renderAnnouncements();
+      });
+    });
+
+    document.getElementById("lessonPrev")?.addEventListener("click", () => {
+      state.lessonIdx -= 1;
+      renderLesson();
+    });
+    document.getElementById("lessonNext")?.addEventListener("click", () => {
+      state.lessonIdx += 1;
+      renderLesson();
     });
 
     const toggle = document.getElementById("themeToggle");
@@ -227,8 +347,12 @@
       document.getElementById("auditSummary").textContent =
         `共 ${data.audit?.total_metrics || 0} 项 · 官方 ${tc.official || 0} / 多源一致 ${tc.cross_checked || 0} / 冲突 ${tc.conflict || 0} / 单源 ${tc.single_source || 0}`;
 
+      state.lessonIdx = data.daily_lesson?.today_index ?? 0;
+
       updateFreshness(data.generated_at_utc);
+      renderLesson();
       renderSections();
+      renderAnnouncements();
       renderCalendar(data.calendar);
     } catch (err) {
       const banner = document.getElementById("alertBanner");
