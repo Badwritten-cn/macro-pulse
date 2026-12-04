@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0",
-  "generated_at_bjt": "2026-12-04 16:40:07 GMT+8",
-  "generated_at_utc": "2026-12-04T08:40:07Z",
-  "duration_sec": 5.69,
+  "generated_at_bjt": "2026-12-04 19:38:21 GMT+8",
+  "generated_at_utc": "2026-12-04T11:38:21Z",
+  "duration_sec": 4.44,
   "audit": {
     "total_metrics": 27,
     "tier_counts": {
@@ -98,7 +98,7 @@
       "value": 22272.52,
       "change": -264.1,
       "pct": -1.17,
-      "as_of": "2026-12-04 16:24:13",
+      "as_of": "2026-12-04 18:31:13",
       "sparkline": null,
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -107,7 +107,7 @@
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/hkHSI",
           "value": 22272.52,
-          "as_of": "2026-12-04 16:24:13"
+          "as_of": "2026-12-04 18:31:13"
         },
         {
           "name": "新浪港股行情",
@@ -210,7 +210,7 @@
           "name": "新浪美股行情",
           "url": "https://finance.sina.com.cn/stock/usstock/",
           "value": 24773.0194,
-          "as_of": "2026-12-04 06:30:00"
+          "as_of": "2026-12-04 09:18:55"
         }
       ],
       "cross_check": {
@@ -275,10 +275,10 @@
       "category": "fx",
       "unit": "",
       "decimals": 4,
-      "value": 6.6703,
-      "change": 0.0108,
+      "value": 6.67,
+      "change": 0.0105,
       "pct": 0.16,
-      "as_of": "2026-12-04 16:39:56",
+      "as_of": "2026-12-04 19:38:08",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -286,8 +286,8 @@
         {
           "name": "新浪外汇行情",
           "url": "https://finance.sina.com.cn/forex/",
-          "value": 6.6703,
-          "as_of": "2026-12-04 16:39:56"
+          "value": 6.67,
+          "as_of": "2026-12-04 19:38:08"
         }
       ],
       "cross_check": {
@@ -302,10 +302,10 @@
       "category": "fx",
       "unit": "",
       "decimals": 2,
-      "value": 105.1476,
-      "change": 0.1102,
-      "pct": 0.1,
-      "as_of": "2026-12-04 16:40:02",
+      "value": 105.1942,
+      "change": 0.1568,
+      "pct": 0.15,
+      "as_of": "2026-12-04 19:38:14",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -313,8 +313,8 @@
         {
           "name": "新浪外汇行情",
           "url": "https://finance.sina.com.cn/forex/",
-          "value": 105.1476,
-          "as_of": "2026-12-04 16:40:02"
+          "value": 105.1942,
+          "as_of": "2026-12-04 19:38:14"
         }
       ],
       "cross_check": {
@@ -329,10 +329,10 @@
       "category": "commodities",
       "unit": "美元/盎司",
       "decimals": 2,
-      "value": 3647.55,
-      "change": -85.72,
-      "pct": -2.3,
-      "as_of": "2026-12-04 16:39:00",
+      "value": 3655.58,
+      "change": -77.69,
+      "pct": -2.08,
+      "as_of": "2026-12-04 19:38:00",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -340,8 +340,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 3647.55,
-          "as_of": "2026-12-04 16:39:00"
+          "value": 3655.58,
+          "as_of": "2026-12-04 19:38:00"
         }
       ],
       "cross_check": {
@@ -356,10 +356,10 @@
       "category": "commodities",
       "unit": "美元/盎司",
       "decimals": 2,
-      "value": 3669.24,
-      "change": -101.66,
-      "pct": -2.7,
-      "as_of": "2026-12-04 16:40:03",
+      "value": 3675.939,
+      "change": -94.961,
+      "pct": -2.52,
+      "as_of": "2026-12-04 19:38:16",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -367,8 +367,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 3669.24,
-          "as_of": "2026-12-04 16:40:03"
+          "value": 3675.939,
+          "as_of": "2026-12-04 19:38:16"
         }
       ],
       "cross_check": {
@@ -383,10 +383,10 @@
       "category": "commodities",
       "unit": "美元/桶",
       "decimals": 2,
-      "value": 83.15,
-      "change": -1.21,
-      "pct": -1.43,
-      "as_of": "2026-12-04 16:40:03",
+      "value": 82.568,
+      "change": -1.792,
+      "pct": -2.12,
+      "as_of": "2026-12-04 19:38:16",
       "sparkline": [
         99.64,
         91.73,
@@ -415,8 +415,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 83.15,
-          "as_of": "2026-12-04 16:40:03"
+          "value": 82.568,
+          "as_of": "2026-12-04 19:38:16"
         },
         {
           "name": "FRED (美联储圣路易斯分行)",
@@ -427,9 +427,9 @@
       ],
       "cross_check": {
         "status": "conflict",
-        "diff_pct": 4.293,
+        "diff_pct": 5.029,
         "tolerance_pct": 4.0,
-        "detail": "双源偏差 4.29% 超出阈值 4.0%（可能因收盘/结算时点不同）"
+        "detail": "双源偏差 5.03% 超出阈值 4.0%（可能因收盘/结算时点不同）"
       },
       "note": "新浪实时期货 vs FRED 官方现货收盘对照（容差 4%）"
     },
@@ -439,10 +439,10 @@
       "category": "commodities",
       "unit": "美元/桶",
       "decimals": 2,
-      "value": 91.495,
-      "change": -1.445,
-      "pct": -1.55,
-      "as_of": "2026-12-04 16:39:58",
+      "value": 90.839,
+      "change": -2.101,
+      "pct": -2.26,
+      "as_of": "2026-12-04 19:38:15",
       "sparkline": [
         91.84,
         97.96,
@@ -471,8 +471,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 91.495,
-          "as_of": "2026-12-04 16:39:58"
+          "value": 90.839,
+          "as_of": "2026-12-04 19:38:15"
         },
         {
           "name": "FRED (美联储圣路易斯分行)",
@@ -483,9 +483,9 @@
       ],
       "cross_check": {
         "status": "conflict",
-        "diff_pct": 7.416,
+        "diff_pct": 8.191,
         "tolerance_pct": 4.0,
-        "detail": "双源偏差 7.42% 超出阈值 4.0%（可能因收盘/结算时点不同）"
+        "detail": "双源偏差 8.19% 超出阈值 4.0%（可能因收盘/结算时点不同）"
       },
       "note": "新浪实时期货 vs FRED 官方现货收盘对照（容差 4%）"
     },
@@ -495,10 +495,10 @@
       "category": "commodities",
       "unit": "美分/磅",
       "decimals": 2,
-      "value": 554.57,
-      "change": -14.98,
-      "pct": -2.63,
-      "as_of": "2026-12-04 16:40:00",
+      "value": 557.894,
+      "change": -11.656,
+      "pct": -2.05,
+      "as_of": "2026-12-04 19:38:15",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -506,8 +506,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 554.57,
-          "as_of": "2026-12-04 16:40:00"
+          "value": 557.894,
+          "as_of": "2026-12-04 19:38:15"
         }
       ],
       "cross_check": {
@@ -522,10 +522,10 @@
       "category": "commodities",
       "unit": "美元",
       "decimals": 0,
-      "value": 50882.3,
-      "change": -1878.4,
-      "pct": -3.56,
-      "as_of": "2026-12-04 16:40",
+      "value": 51122.6,
+      "change": -1638.1,
+      "pct": -3.1,
+      "as_of": "2026-12-04 19:38",
       "sparkline": null,
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -533,21 +533,21 @@
         {
           "name": "Kraken 现货交易所",
           "url": "https://www.kraken.com/prices/bitcoin",
-          "value": 50882.3,
-          "as_of": "2026-12-04 16:40"
+          "value": 51122.6,
+          "as_of": "2026-12-04 19:38"
         },
         {
           "name": "CoinGecko 聚合行情",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "value": 50977.0,
-          "as_of": "2026-12-04 16:40"
+          "value": 51038.0,
+          "as_of": "2026-12-04 19:38"
         }
       ],
       "cross_check": {
         "status": "matched",
-        "diff_pct": 0.186,
+        "diff_pct": 0.165,
         "tolerance_pct": 1.5,
-        "detail": "双源偏差 0.19%（阈值 ≤ 1.5%）"
+        "detail": "双源偏差 0.17%（阈值 ≤ 1.5%）"
       },
       "note": "Kraken 交易所 + CoinGecko 双源交叉验证"
     },
@@ -1032,6 +1032,43 @@
   ],
   "announcements": [
     {
+      "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...",
+      "agency": "中国人民银行 (PBOC)",
+      "country": "CN",
+      "tier": "official",
+      "tier_label": "官方一手",
+      "published_at": "2026-12-04 18:13",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120418133030631/index.html",
+      "tags": [
+        "货币与利率",
+        "金融监管"
+      ]
+    },
+    {
+      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "agency": "CNBC 全球宏观",
+      "country": "GLOBAL",
+      "tier": "media",
+      "tier_label": "权威媒体",
+      "published_at": "2026-12-04 17:46",
+      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "tags": [
+        "宏观增长"
+      ]
+    },
+    {
+      "title": "中国人民银行举行新任局处级干部宪法宣誓仪式",
+      "agency": "中国人民银行 (PBOC)",
+      "country": "CN",
+      "tier": "official",
+      "tier_label": "官方一手",
+      "published_at": "2026-12-04 17:25",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120417253813246/index.html",
+      "tags": [
+        "金融监管"
+      ]
+    },
+    {
       "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
       "agency": "CNBC 全球宏观",
       "country": "GLOBAL",
@@ -1102,18 +1139,6 @@
       "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120317095689823/index.html",
       "tags": [
         "金融监管",
-        "宏观增长"
-      ]
-    },
-    {
-      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-      "agency": "CNBC 全球宏观",
-      "country": "GLOBAL",
-      "tier": "media",
-      "tier_label": "权威媒体",
-      "published_at": "2026-12-03 10:44",
-      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-      "tags": [
         "宏观增长"
       ]
     },
@@ -1263,20 +1288,6 @@
       ]
     },
     {
-      "title": "中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问",
-      "agency": "中国人民银行 (PBOC)",
-      "country": "CN",
-      "tier": "official",
-      "tier_label": "官方一手",
-      "published_at": "2026-11-27 15:47",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112715472222516/index.html",
-      "tags": [
-        "货币与利率",
-        "金融监管",
-        "大类资产"
-      ]
-    },
-    {
       "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
       "agency": "国家统计局 (NBS)",
       "country": "CN",
@@ -1286,18 +1297,6 @@
       "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
       "tags": [
         "综合要情"
-      ]
-    },
-    {
-      "title": "中国人民银行行长潘功胜会见汇丰集团行政总裁艾桥智",
-      "agency": "中国人民银行 (PBOC)",
-      "country": "CN",
-      "tier": "official",
-      "tier_label": "官方一手",
-      "published_at": "2026-11-26 18:00",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112618001821015/index.html",
-      "tags": [
-        "金融监管"
       ]
     },
     {
@@ -1406,17 +1405,17 @@
       ],
       "related_news": [
         {
+          "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+          "agency": "CNBC 全球宏观",
+          "published_at": "2026-12-04 17:46",
+          "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+          "tier_label": "权威媒体"
+        },
+        {
           "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
           "agency": "CNBC 全球宏观",
           "published_at": "2026-12-04 14:03",
           "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-          "tier_label": "权威媒体"
-        },
-        {
-          "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-          "agency": "CNBC 全球宏观",
-          "published_at": "2026-12-04 06:50",
-          "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
           "tier_label": "权威媒体"
         }
       ]
@@ -1429,7 +1428,7 @@
         "formula": "名义利率 ≈ 实际利率（TIPS） + 盈亏平衡通胀预期（Breakeven）",
         "point": "实际利率是扣除通胀预期后的真实资金回报率（市场常用美国 10 年期 TIPS 收益率衡量）。黄金本身不产生利息，持有黄金的“机会成本”就是无风险实际利率。",
         "line": "实际利率上升 → 持有生息美债的真实回报变高 → 无息资产黄金承压；反之实际利率下行或降息预期升温 → 黄金估值抬升。但若避险情绪或央行购金占主导，金价也可能与实际利率短期脱钩。",
-        "today_analysis": "今日 FRED 官方最新数据显示，美国 10Y 名义国债收益率为 5.07%，10Y TIPS 实际利率为 2.91%，10Y 通胀预期为 2.13%（名义≈实际+通胀预期验证成立）。同期伦敦现货黄金报 3,647.55 美元/盎司，美元指数 DXY 报 105.15。在实际利率仍处高位区间的背景下，观察金价是否对利率边际变化出现钝化，是区分“情绪反弹”与“趋势反转”的关键。",
+        "today_analysis": "今日 FRED 官方最新数据显示，美国 10Y 名义国债收益率为 5.07%，10Y TIPS 实际利率为 2.91%，10Y 通胀预期为 2.13%（名义≈实际+通胀预期验证成立）。同期伦敦现货黄金报 3,655.58 美元/盎司，美元指数 DXY 报 105.19。在实际利率仍处高位区间的背景下，观察金价是否对利率边际变化出现钝化，是区分“情绪反弹”与“趋势反转”的关键。",
         "watch_signal": "重点跟踪未来 1–2 周 10Y TIPS 能否回落，以及美联储货币政策声明对利率路径的措辞变化。",
         "related_metrics": [
           "tips10y",
@@ -1440,17 +1439,17 @@
         ],
         "related_news": [
           {
+            "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-04 18:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120418133030631/index.html",
+            "tier_label": "官方一手"
+          },
+          {
             "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
             "agency": "CNBC 全球宏观",
             "published_at": "2026-12-04 14:03",
             "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-            "tier_label": "权威媒体"
-          },
-          {
-            "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-04 06:50",
-            "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
             "tier_label": "权威媒体"
           }
         ]
@@ -1472,18 +1471,18 @@
         ],
         "related_news": [
           {
+            "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-04 18:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120418133030631/index.html",
+            "tier_label": "官方一手"
+          },
+          {
             "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
             "agency": "CNBC 全球宏观",
             "published_at": "2026-12-04 14:03",
             "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
             "tier_label": "权威媒体"
-          },
-          {
-            "title": "中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货...",
-            "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-03 08:47",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120308474624672/index.html",
-            "tier_label": "官方一手"
           }
         ]
       },
@@ -1504,17 +1503,17 @@
         ],
         "related_news": [
           {
-            "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-04 14:03",
-            "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-            "tier_label": "权威媒体"
+            "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-04 18:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120418133030631/index.html",
+            "tier_label": "官方一手"
           },
           {
-            "title": "中国人民银行行长潘功胜会见有关国际经济组织负责人",
+            "title": "中国人民银行举行新任局处级干部宪法宣誓仪式",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-03 17:09",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120317095689823/index.html",
+            "published_at": "2026-12-04 17:25",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120417253813246/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -1526,7 +1525,7 @@
         "formula": "货币政策独立性 + 汇率稳定 + 资本自由流动，三者不可兼得",
         "point": "一个经济体不可能同时拥有完全独立的货币政策、固定汇率和完全自由的跨境资本流动。中美利差扩大时，汇率往往成为吸收外部冲击的“减压阀”。",
         "line": "美债收益率走高 / 美元指数 DXY 走强 → 中美利差走阔 → 人民币贬值压力（USDCNH 上行）→ 央行通过中间价逆周期调节或离岸央票收紧流动性来稳汇率，同时平衡国内降息空间。",
-        "today_analysis": "今日离岸人民币 USDCNH 报 6.6703，美元指数 DXY 报 105.15，美国 10Y 国债收益率报 5.07%。同时需要留意中美贸易与关税政策动向，贸易摩擦升级预期通常会在短期内推升 USDCNH 波动率。",
+        "today_analysis": "今日离岸人民币 USDCNH 报 6.6700，美元指数 DXY 报 105.19，美国 10Y 国债收益率报 5.07%。同时需要留意中美贸易与关税政策动向，贸易摩擦升级预期通常会在短期内推升 USDCNH 波动率。",
         "watch_signal": "同时盯住 DXY 强弱、每日 09:15 人民币中间价与市场预测的偏离幅度，以及美国 USTR/BIS 的最新贸易公告。",
         "related_metrics": [
           "usdcnh",
@@ -1536,17 +1535,17 @@
         ],
         "related_news": [
           {
-            "title": "Order Renewing Temporary Denial of Export Privileges; Siberian Airlines d/b/a S7 Airlines, 633104, Russia, Novosibirskaya obl., g. Ob. prospekt Mozzherina, d. 10 ofis 201",
-            "agency": "美国商务部 BIS (联邦公报)",
-            "published_at": "2026-12-04",
-            "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-dba-s7-airlines-633104-russia",
+            "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-04 18:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120418133030631/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "Technical Corrections to the Harmonized Tariff Schedule of the United States",
-            "agency": "美国贸易代表 USTR (联邦公报)",
-            "published_at": "2026-12-04",
-            "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24600/technical-corrections-to-the-harmonized-tariff-schedule-of-the-united-states",
+            "title": "中国人民银行举行新任局处级干部宪法宣誓仪式",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-04 17:25",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120417253813246/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -1567,17 +1566,17 @@
         ],
         "related_news": [
           {
-            "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-04 14:03",
-            "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-            "tier_label": "权威媒体"
+            "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-04 18:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120418133030631/index.html",
+            "tier_label": "官方一手"
           },
           {
-            "title": "中国人民银行行长潘功胜会见有关国际经济组织负责人",
+            "title": "中国人民银行举行新任局处级干部宪法宣誓仪式",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-03 17:09",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120317095689823/index.html",
+            "published_at": "2026-12-04 17:25",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120417253813246/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -1599,17 +1598,17 @@
         ],
         "related_news": [
           {
+            "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+            "agency": "CNBC 全球宏观",
+            "published_at": "2026-12-04 17:46",
+            "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+            "tier_label": "权威媒体"
+          },
+          {
             "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
             "agency": "CNBC 全球宏观",
             "published_at": "2026-12-04 14:03",
             "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-            "tier_label": "权威媒体"
-          },
-          {
-            "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-04 06:50",
-            "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
             "tier_label": "权威媒体"
           }
         ]
@@ -1621,7 +1620,7 @@
         "formula": "商品价格 = 实体供需基本面 + 美元计价效应 + 金融投机溢价",
         "point": "铜广泛用于电力、电网、建筑与新能源，对全球工业扩张极为敏感，被称为“铜博士”；原油则直接决定运输、化工和全球 CPI 能源分项，是央行通胀目标最敏感的外部变量。",
         "line": "油价大涨 → 通胀预期（Breakeven）抬升 → 制约美联储降息空间 → 推升名义美债利率；铜价走强 → 反映全球制造业补库或电气化需求改善，通常利好顺周期板块。",
-        "today_analysis": "今日盘面：WTI 原油报 83.15 美元/桶，COMEX 铜报 554.57 美分/磅，美国 10Y 通胀预期为 2.13%，中国制造业 PMI 为 49.4。通过同时观察铜与油的背离（铜强油弱偏增长、油强铜弱偏滞胀），能快速识别宏观交易主线。",
+        "today_analysis": "今日盘面：WTI 原油报 82.57 美元/桶，COMEX 铜报 557.89 美分/磅，美国 10Y 通胀预期为 2.13%，中国制造业 PMI 为 49.4。通过同时观察铜与油的背离（铜强油弱偏增长、油强铜弱偏滞胀），能快速识别宏观交易主线。",
         "watch_signal": "关注原油价格变化是否向 10Y 通胀预期（T10YIE）传导，以及中国 PMI 能否重返 50 荣枯线上方。",
         "related_metrics": [
           "wti",
@@ -1633,7 +1632,7 @@
           {
             "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-03 10:44",
+            "published_at": "2026-12-04 17:46",
             "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
             "tier_label": "权威媒体"
           },
