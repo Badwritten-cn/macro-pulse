@@ -112,8 +112,12 @@ def fetch_fred_series(series_id: str) -> dict[str, Any]:
 
 
 def fetch_tencent_quotes() -> dict[str, dict[str, Any]]:
-    """Fetch A-share, HK, and US indices from Tencent Finance."""
-    codes = ["sh000001", "sh000300", "hkHSI", "hkHSTECH", "usINX", "usIXIC"]
+    """Fetch A-share, HK, US indices, and National Team broad-based ETFs from Tencent Finance."""
+    codes = [
+        "sh000001", "sh000300", "sz399006", "sh000688",
+        "hkHSI", "hkHSTECH", "usINX", "usIXIC",
+        "sh510300", "sh510310", "sz159919", "sh510050", "sh510500", "sh512100",
+    ]
     url = f"https://qt.gtimg.cn/q={','.join(codes)}"
     status, body, err = http_get(url)
     out: dict[str, dict[str, Any]] = {}
@@ -126,13 +130,14 @@ def fetch_tencent_quotes() -> dict[str, dict[str, Any]]:
         left, right = line.split('="', 1)
         code = left.replace("v_", "").strip()
         parts = right.rstrip('";').split("~")
-        if len(parts) < 35:
+        if len(parts) < 38:
             continue
         try:
             price = float(parts[3])
             prev_close = float(parts[4]) if parts[4] else None
             change = float(parts[31]) if parts[31] else (round(price - prev_close, 4) if prev_close else None)
             pct = float(parts[32]) if parts[32] else None
+            amount_wan = float(parts[37]) if parts[37] else 0.0
             raw_time = parts[30].strip()
             if len(raw_time) == 14 and raw_time.isdigit():
                 as_of = f"{raw_time[0:4]}-{raw_time[4:6]}-{raw_time[6:8]} {raw_time[8:10]}:{raw_time[10:12]}"
@@ -145,6 +150,7 @@ def fetch_tencent_quotes() -> dict[str, dict[str, Any]]:
                 "prev": prev_close,
                 "change": change,
                 "pct": pct,
+                "amount_yi": round(amount_wan / 10000.0, 2),
                 "as_of": as_of,
                 "source_name": "腾讯财经行情",
                 "source_url": f"https://gu.qq.com/{code}",
@@ -157,7 +163,11 @@ def fetch_tencent_quotes() -> dict[str, dict[str, Any]]:
 
 def fetch_sina_quotes() -> dict[str, dict[str, Any]]:
     """Fetch global commodities, FX, gold, US, A-share, and HK indices from Sina Finance."""
-    codes = ["hf_XAU", "hf_GC", "hf_CL", "hf_OIL", "hf_HG", "fx_susdcnh", "DINIW", "gb_inx", "gb_ixic", "sh000001", "sh000300", "rt_hkHSI"]
+    codes = [
+        "hf_XAU", "hf_GC", "hf_CL", "hf_OIL", "hf_HG",
+        "fx_susdcnh", "DINIW", "gb_inx", "gb_ixic",
+        "sh000001", "sh000300", "sz399006", "sh000688", "rt_hkHSI",
+    ]
     url = f"https://hq.sinajs.cn/list={','.join(codes)}"
     status, body, err = http_get(url, headers={"Referer": "https://finance.sina.com.cn/"})
     out: dict[str, dict[str, Any]] = {}
@@ -182,6 +192,7 @@ def fetch_sina_quotes() -> dict[str, dict[str, Any]]:
                 date_str = vals[12] if len(vals) > 12 else ""
                 time_str = vals[6] if len(vals) > 6 else ""
                 as_of = f"{date_str} {time_str}".strip()
+                sym = code.replace("hf_", "")
                 out[code] = {
                     "ok": True,
                     "value": price,
@@ -190,7 +201,7 @@ def fetch_sina_quotes() -> dict[str, dict[str, Any]]:
                     "pct": pct,
                     "as_of": as_of,
                     "source_name": "新浪财经外盘",
-                    "source_url": "https://finance.sina.com.cn/futures/quotes/",
+                    "source_url": f"https://finance.sina.com.cn/futures/quotes/{sym}.shtml",
                     "is_official": False,
                 }
             elif code in ("fx_susdcnh", "DINIW"):
@@ -228,7 +239,7 @@ def fetch_sina_quotes() -> dict[str, dict[str, Any]]:
                     "source_url": "https://finance.sina.com.cn/stock/usstock/",
                     "is_official": False,
                 }
-            elif code in ("sh000001", "sh000300"):
+            elif code in ("sh000001", "sh000300", "sz399006", "sh000688"):
                 # [0]=name, [1]=open, [2]=prev_close, [3]=price, ..., [30]=date, [31]=time
                 price = float(vals[3])
                 prev = float(vals[2]) if len(vals) > 2 and vals[2] else None
@@ -482,9 +493,9 @@ def build_economic_calendar(today: dt.date) -> list[dict[str, Any]]:
             "country": "US",
             "title": "美国非农就业与失业率（BLS）",
             "importance": "high",
-            "agency": "美国劳工统计局 (BLS)",
-            "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-            "note": "官方常规发布窗口（每月首个周五，以 BLS 官网日程为准）",
+            "agency": "美联储 / 美国劳工统计局",
+            "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+            "note": "常规每月首个周五发布（附美联储官方议息与经济日程入口）",
         })
         # 2. China CPI / PPI (NBS — typically around 9th-10th of month, 09:30 BJT)
         cn_cpi = dt.date(y, m, 9)
@@ -495,8 +506,8 @@ def build_economic_calendar(today: dt.date) -> list[dict[str, Any]]:
             "title": "中国 CPI / PPI 月度数据（国家统计局）",
             "importance": "high",
             "agency": "国家统计局 (NBS)",
-            "source_url": "https://www.stats.gov.cn/sj/fbrq/",
-            "note": "常规每月 9–10 日发布，以统计局发布日程表为准",
+            "source_url": "https://www.stats.gov.cn/sj/zxfb/",
+            "note": "常规每月 9–10 日发布，以统计局最新发布为准",
         })
         # 3. China LPR (PBOC — 20th of month, or next business day, 09:00 BJT)
         lpr = dt.date(y, m, 20)
@@ -521,7 +532,7 @@ def build_economic_calendar(today: dt.date) -> list[dict[str, Any]]:
             "title": "中国官方制造业 / 非制造业 PMI（国家统计局）",
             "importance": "high",
             "agency": "国家统计局 (NBS)",
-            "source_url": "https://www.stats.gov.cn/sj/fbrq/",
+            "source_url": "https://www.stats.gov.cn/sj/zxfb/",
             "note": "每月末 09:30 公布",
         })
 
@@ -566,6 +577,16 @@ def main() -> None:
     metrics.append(build_metric(
         "sh000300", "沪深300", "equities", "点", 2,
         tencent.get("sh000300"), sina.get("sh000300"), tolerance_pct=0.2,
+        note="腾讯 + 新浪双源交叉验证"
+    ))
+    metrics.append(build_metric(
+        "sz399006", "创业板指", "equities", "点", 2,
+        tencent.get("sz399006"), sina.get("sz399006"), tolerance_pct=0.2,
+        note="腾讯 + 新浪双源交叉验证"
+    ))
+    metrics.append(build_metric(
+        "sh000688", "科创50", "equities", "点", 2,
+        tencent.get("sh000688"), sina.get("sh000688"), tolerance_pct=0.2,
         note="腾讯 + 新浪双源交叉验证"
     ))
     metrics.append(build_metric(
@@ -663,13 +684,46 @@ def main() -> None:
     for m in metrics:
         tier_counts[m["tier"]] = tier_counts.get(m["tier"], 0) + 1
 
+    # --- 国家队代表性宽基 ETF 交易监控 ---
+    etf_specs = [
+        ("sh510300", "沪深300ETF（华泰柏瑞）", "510300"),
+        ("sh510310", "沪深300ETF（易方达）", "510310"),
+        ("sz159919", "沪深300ETF（嘉实）", "159919"),
+        ("sh510050", "上证50ETF（华夏）", "510050"),
+        ("sh510500", "中证500ETF（南方）", "510500"),
+        ("sh512100", "中证1000ETF（南方）", "512100"),
+    ]
+    etf_items = []
+    for code, label, short_code in etf_specs:
+        q = tencent.get(code)
+        if q and q.get("ok"):
+            etf_items.append({
+                "code": short_code,
+                "name": label,
+                "price": q["value"],
+                "pct": q["pct"],
+                "amount_yi": q["amount_yi"],
+                "as_of": q["as_of"],
+                "url": q["source_url"],
+            })
+    total_etf_yi = round(sum(e["amount_yi"] for e in etf_items), 2)
+    up_etf = sum(1 for e in etf_items if (e.get("pct") or 0) > 0)
+    national_team_etfs = {
+        "total_amount_yi": total_etf_yi,
+        "up_count": up_etf,
+        "total_count": len(etf_items),
+        "as_of": etf_items[0]["as_of"] if etf_items else "",
+        "note": "中央汇金常用核心宽基 ETF 成交额汇总（交易所行情直连，大额放量常对应护盘/调仓窗口）",
+        "items": etf_items,
+    }
+
     now = now_bjt()
     daily_lesson = build_lessons(metrics, announcements, now.date())
     ann_official = sum(1 for a in announcements if a.get("tier") == "official")
     ann_media = sum(1 for a in announcements if a.get("tier") == "media")
 
     payload = {
-        "schema_version": "2.0",
+        "schema_version": "2.1",
         "generated_at_bjt": now.strftime("%Y-%m-%d %H:%M:%S GMT+8"),
         "generated_at_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "duration_sec": round(time.time() - t0, 2),
@@ -683,6 +737,7 @@ def main() -> None:
             "color_convention": "red_up_green_down",
         },
         "metrics": metrics,
+        "national_team_etfs": national_team_etfs,
         "announcements": announcements,
         "daily_lesson": daily_lesson,
         "calendar": build_economic_calendar(now.date()),

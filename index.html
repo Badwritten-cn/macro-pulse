@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MACRO &lt;GO&gt; · 极简宏观大盘</title>
-  <link rel="stylesheet" href="./styles.css?v=6" />
+  <link rel="stylesheet" href="./styles.css?v=7" />
 </head>
 <body>
   <header class="topbar">
@@ -24,26 +24,7 @@
   <main class="wrap">
     <div id="alertBanner" class="alert-banner hidden" role="alert"></div>
 
-    <!-- 1. Core 8 Global Anchors (Clean, Scannable) -->
-    <section class="block" aria-label="核心市场锚点">
-      <div class="block-head">
-        <h2>核心大盘 <span class="sub">红涨绿跌 · 直连权威源</span></h2>
-        <span id="conflictNote" class="conflict-pill hidden"></span>
-      </div>
-      <div id="coreGrid" class="core-grid">
-        <div class="loading mono">LOADING...</div>
-      </div>
-
-      <details id="allMetricsDetails" class="fold-box">
-        <summary>
-          <span>展开全部指标（含原油、铜、BTC、美债曲线、国内 CPI / PMI / LPR / M2 / GDP）</span>
-          <span id="allCount" class="mono dim">27 项</span>
-        </summary>
-        <div id="allTableWrap" class="table-wrap"></div>
-      </details>
-    </section>
-
-    <!-- 2. Concise Daily Monetary Lesson -->
+    <!-- 1. Daily Monetary Lesson (FIRST) -->
     <section id="lessonPanel" class="block lesson-block" aria-labelledby="lessonHeading">
       <div class="block-head">
         <h2>每日一课 <span id="lessonCategory" class="tag-amber">--</span></h2>
@@ -56,7 +37,35 @@
       <div id="lessonBody" class="lesson-body"></div>
     </section>
 
-    <!-- 3. Minimal Two-Column Wire: Official Announcements + Calendar -->
+    <!-- 2. Core 10 Global Anchors (incl. 创业板指 & 科创50) -->
+    <section class="block" aria-label="核心市场锚点">
+      <div class="block-head">
+        <h2>核心大盘 <span class="sub">红涨绿跌 · 直连权威源</span></h2>
+        <span id="conflictNote" class="conflict-pill hidden"></span>
+      </div>
+      <div id="coreGrid" class="core-grid">
+        <div class="loading mono">LOADING...</div>
+      </div>
+
+      <details id="allMetricsDetails" class="fold-box">
+        <summary>
+          <span>展开全部指标（含沪深300、恒生科技、原油、铜、BTC、美债曲线、国内 CPI / PMI / LPR / M2 / GDP）</span>
+          <span id="allCount" class="mono dim">29 项</span>
+        </summary>
+        <div id="allTableWrap" class="table-wrap"></div>
+      </details>
+    </section>
+
+    <!-- 3. National Team Core Broad-Based ETFs (Concise) -->
+    <section id="etfPanel" class="block" aria-labelledby="etfTitle">
+      <div class="block-head">
+        <h2 id="etfTitle">国家队宽基 ETF <span class="sub">中央汇金核心宽基成交额监控</span></h2>
+        <span id="etfSummary" class="mono etf-summary">--</span>
+      </div>
+      <div id="etfGrid" class="etf-grid"></div>
+    </section>
+
+    <!-- 4. Minimal Two-Column Wire: Official Announcements + Calendar -->
     <div class="split-grid">
       <section class="block" aria-labelledby="newsTitle">
         <div class="block-head">
@@ -78,13 +87,13 @@
       </section>
     </div>
 
-    <!-- 4. Direct Authoritative Source Portals -->
+    <!-- 5. Verified Direct Source Portals (All HTTP 200 tested) -->
     <section class="portal-bar" aria-label="权威数据源直达入口">
       <span class="portal-label mono">SOURCES &lt;GO&gt;</span>
-      <a href="https://fred.stlouisfed.org/" target="_blank" rel="noopener noreferrer">美联储 FRED ↗</a>
-      <a href="https://www.federalreserve.gov/newsevents/pressreleases.htm" target="_blank" rel="noopener noreferrer">美联储公告 ↗</a>
       <a href="https://www.pbc.gov.cn/" target="_blank" rel="noopener noreferrer">中国人民银行 ↗</a>
-      <a href="https://data.stats.gov.cn/" target="_blank" rel="noopener noreferrer">国家统计局 ↗</a>
+      <a href="https://www.stats.gov.cn/sj/zxfb/" target="_blank" rel="noopener noreferrer">国家统计局 ↗</a>
+      <a href="https://data.eastmoney.com/cjsj/zmgz.html" target="_blank" rel="noopener noreferrer">中美债收益率 ↗</a>
+      <a href="https://www.federalreserve.gov/newsevents/pressreleases.htm" target="_blank" rel="noopener noreferrer">美联储公告 ↗</a>
       <a href="https://www.federalregister.gov/" target="_blank" rel="noopener noreferrer">美国联邦公报 BIS/USTR ↗</a>
       <a href="https://github.com/Badwritten-cn/macro-pulse/actions" target="_blank" rel="noopener noreferrer">定时更新日志 ↗</a>
     </section>
@@ -94,6 +103,6 @@
     <span>数据由 GitHub Actions 定时直连抓取，零 AI 编造 · 仅供参考，不构成投资建议</span>
   </footer>
 
-  <script src="./app.js?v=6"></script>
+  <script src="./app.js?v=7"></script>
 </body>
 </html>

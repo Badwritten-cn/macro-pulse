@@ -159,17 +159,53 @@ body {
   border-radius: 2px;
 }
 
-/* Core 8 Grid */
+/* Core 10 Grid (5x2 on desktop) */
 .core-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 1px;
   background: var(--border);
   border: 1px solid var(--border);
 }
 
-@media (max-width: 900px) { .core-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 480px) { .core-grid { grid-template-columns: 1fr; } }
+@media (max-width: 1024px) { .core-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .core-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .core-grid { grid-template-columns: 1fr; } }
+
+/* National Team ETF Concise Grid (3x2 on desktop) */
+.etf-summary {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--amber);
+}
+
+.etf-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+}
+@media (max-width: 820px) { .etf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .etf-grid { grid-template-columns: 1fr; } }
+
+.etf-cell {
+  background: var(--surface);
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--text);
+  transition: background 0.12s ease;
+}
+.etf-cell:hover { background: var(--surface-2); }
+.etf-left { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.etf-name { font-size: 12.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.etf-code { font-family: var(--mono); font-size: 11px; color: var(--text-dim); }
+.etf-right { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; flex-shrink: 0; }
+.etf-amt { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--text); }
 
 .core-card {
   background: var(--surface);

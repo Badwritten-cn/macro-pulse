@@ -1,6 +1,10 @@
 (() => {
-  const CORE_IDS = ["sh000001", "hkHSI", "usSP500", "usIXIC", "xau", "usdcnh", "dxy", "us10y"];
+  const CORE_IDS = [
+    "sh000001", "sz399006", "sh000688", "hkHSI", "usdcnh",
+    "usSP500", "usIXIC", "xau", "dxy", "us10y",
+  ];
   const TIER_ICONS = { official: "✅", cross_checked: "🟡", conflict: "🔴", single_source: "🟠", unavailable: "⚪" };
+  const CN_BOND_FALLBACK = "https://data.eastmoney.com/cjsj/zmgz.html";
 
   let state = { data: null, lessonIdx: 0, newsMode: "official", newsExpanded: false };
 
@@ -43,13 +47,16 @@
       cPill.classList.remove("hidden");
     }
 
-    // Core 8 cards
+    // Core 10 cards
     document.getElementById("coreGrid").innerHTML = CORE_IDS.map((id) => {
       const m = byId[id];
       if (!m) return "";
       const src = (m.sources || [])[0];
-      const srcHtml = src
-        ? `<a class="src-link" href="${esc(src.url)}" target="_blank" rel="noopener noreferrer">${esc(src.name.split("（")[0])} ↗</a>`
+      // For US10Y (FRED may need proxy in CN), point to China-accessible Eastmoney bond page directly
+      const linkUrl = id === "us10y" ? CN_BOND_FALLBACK : src?.url;
+      const linkLabel = id === "us10y" ? "美债行情" : (src?.name || "").split("（")[0].split("(")[0].trim();
+      const srcHtml = linkUrl
+        ? `<a class="src-link" href="${esc(linkUrl)}" target="_blank" rel="noopener noreferrer">${esc(linkLabel)} ↗</a>`
         : "<span>--</span>";
       const icon = TIER_ICONS[m.tier] || "";
       const dateShort = (m.as_of || "").slice(5, 16) || "--";
@@ -60,7 +67,7 @@
             <span class="tier-dot" title="${esc(m.tier_label)}">${icon}</span>
           </div>
           <div class="core-val-row">
-            <div><span class="core-val">${fmtNum(m.value, m.decimals)}</span><span class="core-unit">${esc(m.unit === "点" ? "" : m.unit)}</span></div>
+            <div><span class="core-val">${fmtNum(m.value, m.decimals)}</span><span class="core-unit">${esc(m.unit === "点" || m.unit === "美元/盎司" ? "" : m.unit)}</span></div>
             ${fmtDelta(m)}
           </div>
           <div class="core-foot">
@@ -100,6 +107,37 @@
         </tbody>
       </table>
     `;
+  }
+
+  function renderNationalTeamETFs() {
+    const etf = state.data?.national_team_etfs;
+    const panel = document.getElementById("etfPanel");
+    if (!etf || !etf.items?.length) {
+      panel?.classList.add("hidden");
+      return;
+    }
+    document.getElementById("etfSummary").textContent =
+      `合计成交 ${etf.total_amount_yi.toFixed(2)} 亿元 · ${etf.up_count}/${etf.total_count} 上涨`;
+
+    document.getElementById("etfGrid").innerHTML = etf.items
+      .map((item) => {
+        const pct = item.pct;
+        const cls = pct > 0 ? "delta-up" : pct < 0 ? "delta-down" : "delta-flat";
+        const sign = pct > 0 ? "+" : "";
+        return `
+          <a class="etf-cell" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" title="点击查看 ${esc(item.name)} 行情">
+            <div class="etf-left">
+              <span class="etf-name">${esc(item.name)}</span>
+              <span class="etf-code">${esc(item.code)} · ${fmtNum(item.price, 3)}</span>
+            </div>
+            <div class="etf-right">
+              <span class="etf-amt">${item.amount_yi.toFixed(2)} 亿</span>
+              <span class="delta ${cls}">${pct != null ? `${sign}${pct.toFixed(2)}%` : "--"}</span>
+            </div>
+          </a>
+        `;
+      })
+      .join("");
   }
 
   function renderLesson() {
@@ -273,8 +311,9 @@
       }
 
       state.lessonIdx = state.data.daily_lesson?.today_index ?? 0;
-      renderCoreAndAll();
       renderLesson();
+      renderCoreAndAll();
+      renderNationalTeamETFs();
       renderNews();
       renderCalendar();
     } catch (err) {
