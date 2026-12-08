@@ -1,15 +1,15 @@
 {
   "schema_version": "2.0",
-  "generated_at_bjt": "2026-12-08 06:04:14 GMT+8",
-  "generated_at_utc": "2026-12-07T22:04:14Z",
-  "duration_sec": 4.16,
+  "generated_at_bjt": "2026-12-08 11:42:19 GMT+8",
+  "generated_at_utc": "2026-12-08T03:42:19Z",
+  "duration_sec": 3.88,
   "audit": {
     "total_metrics": 27,
     "tier_counts": {
       "official": 6,
-      "cross_checked": 6,
+      "cross_checked": 5,
       "single_source": 13,
-      "conflict": 2,
+      "conflict": 3,
       "unavailable": 0
     },
     "announcements_total": 29,
@@ -25,10 +25,10 @@
       "category": "equities",
       "unit": "点",
       "decimals": 2,
-      "value": 3600.62,
-      "change": -18.07,
-      "pct": -0.5,
-      "as_of": "2026-12-07 16:14",
+      "value": 3632.99,
+      "change": 32.37,
+      "pct": 0.9,
+      "as_of": "2026-12-08 11:42",
       "sparkline": null,
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -36,14 +36,14 @@
         {
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/sh000001",
-          "value": 3600.62,
-          "as_of": "2026-12-07 16:14"
+          "value": 3632.99,
+          "as_of": "2026-12-08 11:42"
         },
         {
           "name": "新浪 A 股行情",
           "url": "https://finance.sina.com.cn/realstock/company/sh000001/nc.shtml",
-          "value": 3600.6209,
-          "as_of": "2026-12-07 15:35:57"
+          "value": 3632.9937,
+          "as_of": "2026-12-08 11:35:57"
         }
       ],
       "cross_check": {
@@ -60,10 +60,10 @@
       "category": "equities",
       "unit": "点",
       "decimals": 2,
-      "value": 3994.11,
-      "change": -11.68,
-      "pct": -0.29,
-      "as_of": "2026-12-07 16:14",
+      "value": 4015.48,
+      "change": 21.37,
+      "pct": 0.54,
+      "as_of": "2026-12-08 11:42",
       "sparkline": null,
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -71,14 +71,14 @@
         {
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/sh000300",
-          "value": 3994.11,
-          "as_of": "2026-12-07 16:14"
+          "value": 4015.48,
+          "as_of": "2026-12-08 11:42"
         },
         {
           "name": "新浪 A 股行情",
           "url": "https://finance.sina.com.cn/realstock/company/sh000300/nc.shtml",
-          "value": 3994.1096,
-          "as_of": "2026-12-07 15:35:39"
+          "value": 4015.483,
+          "as_of": "2026-12-08 11:36:00"
         }
       ],
       "cross_check": {
@@ -95,32 +95,32 @@
       "category": "equities",
       "unit": "点",
       "decimals": 2,
-      "value": 22351.86,
-      "change": 79.34,
-      "pct": 0.36,
-      "as_of": "2026-12-07 18:31:09",
+      "value": 22511.56,
+      "change": 159.7,
+      "pct": 0.71,
+      "as_of": "2026-12-08 11:27:12",
       "sparkline": null,
-      "tier": "cross_checked",
-      "tier_label": "多源一致",
+      "tier": "conflict",
+      "tier_label": "数据冲突",
       "sources": [
         {
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/hkHSI",
-          "value": 22351.86,
-          "as_of": "2026-12-07 18:31:09"
+          "value": 22511.56,
+          "as_of": "2026-12-08 11:27:12"
         },
         {
           "name": "新浪港股行情",
           "url": "https://stock.finance.sina.com.cn/hkstock/quotes/HSI.html",
-          "value": 22351.859,
-          "as_of": "2026-12-07 16:08:30"
+          "value": 22566.59,
+          "as_of": "2026-12-08 11:42:17"
         }
       ],
       "cross_check": {
-        "status": "matched",
-        "diff_pct": 0.0,
+        "status": "conflict",
+        "diff_pct": 0.244,
         "tolerance_pct": 0.2,
-        "detail": "双源偏差 0.00%（阈值 ≤ 0.2%）"
+        "detail": "双源偏差 0.24% 超出阈值 0.2%（可能因收盘/结算时点不同）"
       },
       "note": "腾讯 + 新浪双源交叉验证"
     },
@@ -130,10 +130,10 @@
       "category": "equities",
       "unit": "点",
       "decimals": 2,
-      "value": 3502.17,
-      "change": 33.03,
-      "pct": 0.95,
-      "as_of": "2026-12-07 16:08:30",
+      "value": 3537.19,
+      "change": 35.02,
+      "pct": 1.0,
+      "as_of": "2026-12-08 11:27:12",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -141,8 +141,8 @@
         {
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/hkHSTECH",
-          "value": 3502.17,
-          "as_of": "2026-12-07 16:08:30"
+          "value": 3537.19,
+          "as_of": "2026-12-08 11:27:12"
         }
       ],
       "cross_check": {
@@ -195,7 +195,7 @@
       "value": 23826.04,
       "change": -360.74,
       "pct": -1.49,
-      "as_of": "2026-12-07 17:03:30",
+      "as_of": "2026-12-07 17:15:59",
       "sparkline": null,
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -204,13 +204,13 @@
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/usIXIC",
           "value": 23826.04,
-          "as_of": "2026-12-07 17:03:30"
+          "as_of": "2026-12-07 17:15:59"
         },
         {
           "name": "新浪美股行情",
           "url": "https://finance.sina.com.cn/stock/usstock/",
           "value": 23826.0357,
-          "as_of": "2026-12-08 06:04:08"
+          "as_of": "2026-12-08 09:19:22"
         }
       ],
       "cross_check": {
@@ -275,10 +275,10 @@
       "category": "fx",
       "unit": "",
       "decimals": 4,
-      "value": 6.6657,
-      "change": -0.0019,
-      "pct": -0.03,
-      "as_of": "2026-12-08 06:03:21",
+      "value": 6.6754,
+      "change": 0.0078,
+      "pct": 0.12,
+      "as_of": "2026-12-08 11:42:08",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -286,8 +286,8 @@
         {
           "name": "新浪外汇行情",
           "url": "https://finance.sina.com.cn/forex/",
-          "value": 6.6657,
-          "as_of": "2026-12-08 06:03:21"
+          "value": 6.6754,
+          "as_of": "2026-12-08 11:42:08"
         }
       ],
       "cross_check": {
@@ -302,10 +302,10 @@
       "category": "fx",
       "unit": "",
       "decimals": 2,
-      "value": 104.6615,
-      "change": 0.011,
-      "pct": 0.01,
-      "as_of": "2026-12-08 06:03:09",
+      "value": 104.7211,
+      "change": 0.0706,
+      "pct": 0.07,
+      "as_of": "2026-12-08 11:42:15",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -313,8 +313,8 @@
         {
           "name": "新浪外汇行情",
           "url": "https://finance.sina.com.cn/forex/",
-          "value": 104.6615,
-          "as_of": "2026-12-08 06:03:09"
+          "value": 104.7211,
+          "as_of": "2026-12-08 11:42:15"
         }
       ],
       "cross_check": {
@@ -329,10 +329,10 @@
       "category": "commodities",
       "unit": "美元/盎司",
       "decimals": 2,
-      "value": 3780.9,
-      "change": -14.02,
-      "pct": -0.37,
-      "as_of": "2026-12-08 05:59:00",
+      "value": 3785.0,
+      "change": 4.1,
+      "pct": 0.11,
+      "as_of": "2026-12-08 11:42:00",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -340,8 +340,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 3780.9,
-          "as_of": "2026-12-08 05:59:00"
+          "value": 3785.0,
+          "as_of": "2026-12-08 11:42:00"
         }
       ],
       "cross_check": {
@@ -356,10 +356,10 @@
       "category": "commodities",
       "unit": "美元/盎司",
       "decimals": 2,
-      "value": 3802.631,
-      "change": 19.331,
-      "pct": 0.51,
-      "as_of": "2026-12-08 05:59:59",
+      "value": 3809.83,
+      "change": 25.03,
+      "pct": 0.66,
+      "as_of": "2026-12-08 11:42:14",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -367,8 +367,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 3802.631,
-          "as_of": "2026-12-08 05:59:59"
+          "value": 3809.83,
+          "as_of": "2026-12-08 11:42:14"
         }
       ],
       "cross_check": {
@@ -383,10 +383,10 @@
       "category": "commodities",
       "unit": "美元/桶",
       "decimals": 2,
-      "value": 81.226,
-      "change": -1.924,
-      "pct": -2.31,
-      "as_of": "2026-12-08 05:59:59",
+      "value": 81.26,
+      "change": -0.33,
+      "pct": -0.4,
+      "as_of": "2026-12-08 11:42:00",
       "sparkline": [
         99.64,
         91.73,
@@ -415,8 +415,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 81.226,
-          "as_of": "2026-12-08 05:59:59"
+          "value": 81.26,
+          "as_of": "2026-12-08 11:42:00"
         },
         {
           "name": "FRED (美联储圣路易斯分行)",
@@ -427,9 +427,9 @@
       ],
       "cross_check": {
         "status": "conflict",
-        "diff_pct": 6.764,
+        "diff_pct": 6.719,
         "tolerance_pct": 4.0,
-        "detail": "双源偏差 6.76% 超出阈值 4.0%（可能因收盘/结算时点不同）"
+        "detail": "双源偏差 6.72% 超出阈值 4.0%（可能因收盘/结算时点不同）"
       },
       "note": "新浪实时期货 vs FRED 官方现货收盘对照（容差 4%）"
     },
@@ -439,10 +439,10 @@
       "category": "commodities",
       "unit": "美元/桶",
       "decimals": 2,
-      "value": 89.476,
-      "change": -2.154,
-      "pct": -2.35,
-      "as_of": "2026-12-08 06:00:00",
+      "value": 89.639,
+      "change": -0.251,
+      "pct": -0.28,
+      "as_of": "2026-12-08 11:42:02",
       "sparkline": [
         91.84,
         97.96,
@@ -471,8 +471,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 89.476,
-          "as_of": "2026-12-08 06:00:00"
+          "value": 89.639,
+          "as_of": "2026-12-08 11:42:02"
         },
         {
           "name": "FRED (美联储圣路易斯分行)",
@@ -483,9 +483,9 @@
       ],
       "cross_check": {
         "status": "conflict",
-        "diff_pct": 9.84,
+        "diff_pct": 9.64,
         "tolerance_pct": 4.0,
-        "detail": "双源偏差 9.84% 超出阈值 4.0%（可能因收盘/结算时点不同）"
+        "detail": "双源偏差 9.64% 超出阈值 4.0%（可能因收盘/结算时点不同）"
       },
       "note": "新浪实时期货 vs FRED 官方现货收盘对照（容差 4%）"
     },
@@ -495,10 +495,10 @@
       "category": "commodities",
       "unit": "美分/磅",
       "decimals": 2,
-      "value": 557.382,
-      "change": -8.168,
-      "pct": -1.44,
-      "as_of": "2026-12-08 05:59:40",
+      "value": 563.432,
+      "change": 8.782,
+      "pct": 1.58,
+      "as_of": "2026-12-08 11:42:12",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -506,8 +506,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/",
-          "value": 557.382,
-          "as_of": "2026-12-08 05:59:40"
+          "value": 563.432,
+          "as_of": "2026-12-08 11:42:12"
         }
       ],
       "cross_check": {
@@ -522,10 +522,10 @@
       "category": "commodities",
       "unit": "美元",
       "decimals": 0,
-      "value": 47703.3,
-      "change": 1317.5,
-      "pct": 2.84,
-      "as_of": "2026-12-08 06:04",
+      "value": 47015.6,
+      "change": -384.4,
+      "pct": -0.81,
+      "as_of": "2026-12-08 11:42",
       "sparkline": null,
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -533,21 +533,21 @@
         {
           "name": "Kraken 现货交易所",
           "url": "https://www.kraken.com/prices/bitcoin",
-          "value": 47703.3,
-          "as_of": "2026-12-08 06:04"
+          "value": 47015.6,
+          "as_of": "2026-12-08 11:42"
         },
         {
           "name": "CoinGecko 聚合行情",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "value": 47653.0,
-          "as_of": "2026-12-08 06:04"
+          "value": 47082.0,
+          "as_of": "2026-12-08 11:42"
         }
       ],
       "cross_check": {
         "status": "matched",
-        "diff_pct": 0.105,
+        "diff_pct": 0.141,
         "tolerance_pct": 1.5,
-        "detail": "双源偏差 0.11%（阈值 ≤ 1.5%）"
+        "detail": "双源偏差 0.14%（阈值 ≤ 1.5%）"
       },
       "note": "Kraken 交易所 + CoinGecko 双源交叉验证"
     },
@@ -704,9 +704,8 @@
       "value": 0.22,
       "change": 0.0,
       "pct": 0.0,
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "sparkline": [
-        0.38,
         0.35,
         0.32,
         0.25,
@@ -725,6 +724,7 @@
         0.22,
         0.21,
         0.22,
+        0.22,
         0.22
       ],
       "tier": "official",
@@ -734,7 +734,7 @@
           "name": "FRED (美联储圣路易斯分行)",
           "url": "https://fred.stlouisfed.org/series/T10Y2Y",
           "value": 0.22,
-          "as_of": "2026-12-04"
+          "as_of": "2026-12-07"
         }
       ],
       "cross_check": {
@@ -1429,7 +1429,7 @@
         "formula": "名义利率 ≈ 实际利率（TIPS） + 盈亏平衡通胀预期（Breakeven）",
         "point": "实际利率是扣除通胀预期后的真实资金回报率（市场常用美国 10 年期 TIPS 收益率衡量）。黄金本身不产生利息，持有黄金的“机会成本”就是无风险实际利率。",
         "line": "实际利率上升 → 持有生息美债的真实回报变高 → 无息资产黄金承压；反之实际利率下行或降息预期升温 → 黄金估值抬升。但若避险情绪或央行购金占主导，金价也可能与实际利率短期脱钩。",
-        "today_analysis": "今日 FRED 官方最新数据显示，美国 10Y 名义国债收益率为 5.01%，10Y TIPS 实际利率为 2.90%，10Y 通胀预期为 2.12%（名义≈实际+通胀预期验证成立）。同期伦敦现货黄金报 3,780.90 美元/盎司，美元指数 DXY 报 104.66。在实际利率仍处高位区间的背景下，观察金价是否对利率边际变化出现钝化，是区分“情绪反弹”与“趋势反转”的关键。",
+        "today_analysis": "今日 FRED 官方最新数据显示，美国 10Y 名义国债收益率为 5.01%，10Y TIPS 实际利率为 2.90%，10Y 通胀预期为 2.12%（名义≈实际+通胀预期验证成立）。同期伦敦现货黄金报 3,785.00 美元/盎司，美元指数 DXY 报 104.72。在实际利率仍处高位区间的背景下，观察金价是否对利率边际变化出现钝化，是区分“情绪反弹”与“趋势反转”的关键。",
         "watch_signal": "重点跟踪未来 1–2 周 10Y TIPS 能否回落，以及美联储货币政策声明对利率路径的措辞变化。",
         "related_metrics": [
           "tips10y",
@@ -1462,7 +1462,7 @@
         "formula": "期限利差 = 10年期国债收益率 − 2年期国债收益率",
         "point": "正常情况下，借钱时间越长风险越大，10 年期利率应高于 2 年期（曲线向上倾斜）。当 2 年期高于 10 年期时称为“倒挂”，往往意味着短期紧缩过猛、市场押注未来增长放缓或被迫降息。",
         "line": "2Y 紧跟央行政策利率预期，10Y 反映长期增长与通胀预期。曲线“牛陡”（短端降得比长端快）通常出现在降息周期启动前；“熊陡”（长端升得比短端快）则常对应财政赤字担忧或再通胀预期。",
-        "today_analysis": "今日 FRED 官方数据：美国 10Y 为 5.01%，2Y 为 4.79%，10Y–2Y 利差为 0.22%（数据口径 2026-12-04）。当前曲线保持正斜率，说明市场并未定价即刻衰退，但长短端绝对利率水平都偏高，对全球权益估值仍构成约束。",
+        "today_analysis": "今日 FRED 官方数据：美国 10Y 为 5.01%，2Y 为 4.79%，10Y–2Y 利差为 0.22%（数据口径 2026-12-07）。当前曲线保持正斜率，说明市场并未定价即刻衰退，但长短端绝对利率水平都偏高，对全球权益估值仍构成约束。",
         "watch_signal": "观察利差走阔是由 2Y 下行（降息预期）还是由 10Y 上行（通胀/赤字溢价）驱动，两者对股市含义截然相反。",
         "related_metrics": [
           "us10y",
@@ -1526,7 +1526,7 @@
         "formula": "货币政策独立性 + 汇率稳定 + 资本自由流动，三者不可兼得",
         "point": "一个经济体不可能同时拥有完全独立的货币政策、固定汇率和完全自由的跨境资本流动。中美利差扩大时，汇率往往成为吸收外部冲击的“减压阀”。",
         "line": "美债收益率走高 / 美元指数 DXY 走强 → 中美利差走阔 → 人民币贬值压力（USDCNH 上行）→ 央行通过中间价逆周期调节或离岸央票收紧流动性来稳汇率，同时平衡国内降息空间。",
-        "today_analysis": "今日离岸人民币 USDCNH 报 6.6657，美元指数 DXY 报 104.66，美国 10Y 国债收益率报 5.01%。同时需要留意中美贸易与关税政策动向，贸易摩擦升级预期通常会在短期内推升 USDCNH 波动率。",
+        "today_analysis": "今日离岸人民币 USDCNH 报 6.6754，美元指数 DXY 报 104.72，美国 10Y 国债收益率报 5.01%。同时需要留意中美贸易与关税政策动向，贸易摩擦升级预期通常会在短期内推升 USDCNH 波动率。",
         "watch_signal": "同时盯住 DXY 强弱、每日 09:15 人民币中间价与市场预测的偏离幅度，以及美国 USTR/BIS 的最新贸易公告。",
         "related_metrics": [
           "usdcnh",
@@ -1589,7 +1589,7 @@
         "formula": "资产预期收益率 = 无风险利率 + 风险溢价（ERP）",
         "point": "VIX 由标普 500 期权的隐含波动率计算得出，反映市场对未来 30 天美股波动幅度的预期，俗称“恐慌指数”。VIX 低于 15 通常代表乐观平静，高于 20 代表波动放大，高于 30 往往进入恐慌区间。",
         "line": "突发政策或数据冲击 → VIX 飙升 → 机构降低杠杆与风险敞口（Risk-Off）→ 权益/加密等高弹性资产承压，资金流向美债、美元或黄金避险；当 VIX 见顶回落，往往对应情绪修复窗口。",
-        "today_analysis": "FRED 官方最新 VIX 收盘报 21.67（口径 2026-12-04），标普 500 报 7,222.54，纳斯达克综合报 23,826.04，恒生科技报 3,502.17。结合 VIX 水平可以判断当前行情是“基本面重新定价”还是“短期波动率脉冲”。",
+        "today_analysis": "FRED 官方最新 VIX 收盘报 21.67（口径 2026-12-04），标普 500 报 7,222.54，纳斯达克综合报 23,826.04，恒生科技报 3,537.19。结合 VIX 水平可以判断当前行情是“基本面重新定价”还是“短期波动率脉冲”。",
         "watch_signal": "当 VIX 处于 18–25 敏感区间时，任何超预期的非农、CPI 或贸易公告都可能放大跨资产联动波动。",
         "related_metrics": [
           "vix",
@@ -1621,7 +1621,7 @@
         "formula": "商品价格 = 实体供需基本面 + 美元计价效应 + 金融投机溢价",
         "point": "铜广泛用于电力、电网、建筑与新能源，对全球工业扩张极为敏感，被称为“铜博士”；原油则直接决定运输、化工和全球 CPI 能源分项，是央行通胀目标最敏感的外部变量。",
         "line": "油价大涨 → 通胀预期（Breakeven）抬升 → 制约美联储降息空间 → 推升名义美债利率；铜价走强 → 反映全球制造业补库或电气化需求改善，通常利好顺周期板块。",
-        "today_analysis": "今日盘面：WTI 原油报 81.23 美元/桶，COMEX 铜报 557.38 美分/磅，美国 10Y 通胀预期为 2.12%，中国制造业 PMI 为 49.4。通过同时观察铜与油的背离（铜强油弱偏增长、油强铜弱偏滞胀），能快速识别宏观交易主线。",
+        "today_analysis": "今日盘面：WTI 原油报 81.26 美元/桶，COMEX 铜报 563.43 美分/磅，美国 10Y 通胀预期为 2.12%，中国制造业 PMI 为 49.4。通过同时观察铜与油的背离（铜强油弱偏增长、油强铜弱偏滞胀），能快速识别宏观交易主线。",
         "watch_signal": "关注原油价格变化是否向 10Y 通胀预期（T10YIE）传导，以及中国 PMI 能否重返 50 荣枯线上方。",
         "related_metrics": [
           "wti",
