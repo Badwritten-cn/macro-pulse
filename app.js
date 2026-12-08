@@ -1,22 +1,22 @@
 (() => {
   const CATEGORY_META = [
-    { id: "equities", title: "全球股指与波动率" },
-    { id: "commodities", title: "黄金、大宗商品与加密" },
-    { id: "fx", title: "汇率与美元" },
-    { id: "rates", title: "美债收益率与中资利率" },
-    { id: "cn_macro", title: "国内宏观经济指标" },
+    { id: "equities", code: "EQTY", title: "全球股指与波动率" },
+    { id: "commodities", code: "CMDTY", title: "黄金、大宗商品与加密" },
+    { id: "fx", code: "FX", title: "汇率与美元" },
+    { id: "rates", code: "RATES", title: "美债收益率与中资利率" },
+    { id: "cn_macro", code: "CN", title: "国内宏观经济指标" },
   ];
 
   const TICKER_IDS = ["sh000001", "hkHSI", "usSP500", "usIXIC", "xau", "usdcnh", "dxy", "us10y"];
-  const SHORT_NAMES = {
-    sh000001: "上证",
-    hkHSI: "恒生",
-    usSP500: "标普500",
-    usIXIC: "纳指",
-    xau: "伦敦金",
+  const TICKER_SYMS = {
+    sh000001: "SHCOMP",
+    hkHSI: "HSI",
+    usSP500: "SPX",
+    usIXIC: "IXIC",
+    xau: "XAU",
     usdcnh: "USDCNH",
     dxy: "DXY",
-    us10y: "美债10Y",
+    us10y: "US10Y",
   };
 
   const TIER_ICONS = {
@@ -80,16 +80,16 @@
     const max = Math.max(...points);
     const span = max - min || 1;
     const w = 220;
-    const h = 30;
+    const h = 24;
     const coords = points.map((v, i) => {
       const x = (i / (points.length - 1)) * (w - 6) + 2;
-      const y = h - 4 - ((v - min) / span) * (h - 8);
+      const y = h - 3 - ((v - min) / span) * (h - 6);
       return [x, y];
     });
     const linePts = coords.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
     const areaPts = `${coords[0][0].toFixed(1)},${h} ${linePts} ${coords[coords.length - 1][0].toFixed(1)},${h}`;
     const [lastX, lastY] = coords[coords.length - 1];
-    const stroke = dir === "up" ? "var(--up)" : dir === "down" ? "var(--down)" : "var(--accent)";
+    const stroke = dir === "up" ? "var(--up)" : dir === "down" ? "var(--down)" : "var(--amber)";
     const gradId = `sg-${uid}`;
 
     return `
@@ -97,13 +97,13 @@
         <svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" preserveAspectRatio="none">
           <defs>
             <linearGradient id="${gradId}" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="${stroke}" stop-opacity="0.28" />
+              <stop offset="0%" stop-color="${stroke}" stop-opacity="0.24" />
               <stop offset="100%" stop-color="${stroke}" stop-opacity="0.0" />
             </linearGradient>
           </defs>
           <polygon fill="url(#${gradId})" points="${areaPts}" />
-          <polyline fill="none" stroke="${stroke}" stroke-width="1.8" stroke-linejoin="round" points="${linePts}" />
-          <circle cx="${lastX.toFixed(1)}" cy="${lastY.toFixed(1)}" r="2.6" fill="${stroke}" />
+          <polyline fill="none" stroke="${stroke}" stroke-width="1.6" stroke-linejoin="round" points="${linePts}" />
+          <circle cx="${lastX.toFixed(1)}" cy="${lastY.toFixed(1)}" r="2.3" fill="${stroke}" />
         </svg>
       </div>
     `;
@@ -124,14 +124,14 @@
           : "";
       const unitSuffix = m.unit === "%" ? "%" : "";
       return `
-        <a class="ticker-item" href="#metric-${escapeHtml(id)}" data-jump="${escapeHtml(id)}">
-          <span class="ticker-name">${escapeHtml(SHORT_NAMES[id] || m.name)}</span>
+        <a class="ticker-item" href="#metric-${escapeHtml(id)}" data-jump="${escapeHtml(id)}" title="${escapeHtml(m.name)}">
+          <span class="ticker-sym">${escapeHtml(TICKER_SYMS[id] || m.name)}</span>
           <span class="ticker-val">${formatNumber(m.value, m.decimals)}${unitSuffix}</span>
           ${chgText ? `<span class="ticker-chg ${dir}">${escapeHtml(chgText)}</span>` : ""}
         </a>
       `;
     }).join("");
-    strip.innerHTML = html || `<span class="ticker-loading">暂无核心锚点数据</span>`;
+    strip.innerHTML = html || `<span class="ticker-loading">NO DATA</span>`;
 
     strip.querySelectorAll("[data-jump]").forEach((el) => {
       el.addEventListener("click", (e) => {
@@ -140,7 +140,7 @@
           e.preventDefault();
           target.scrollIntoView({ behavior: "smooth", block: "center" });
           target.classList.add("is-highlight");
-          setTimeout(() => target.classList.remove("is-highlight"), 1600);
+          setTimeout(() => target.classList.remove("is-highlight"), 1500);
         }
       });
     });
@@ -158,13 +158,13 @@
 
     const conflictHtml =
       m.tier === "conflict"
-        ? `<div class="conflict-box">⚠️ ${escapeHtml(m.cross_check?.detail || "双源存在偏差，请点击下方来源复核")}</div>`
+        ? `<div class="conflict-box">⚠️ ${escapeHtml(m.cross_check?.detail || "双源存在偏差，请核对下方来源")}</div>`
         : m.tier === "cross_checked" && m.cross_check?.detail
-        ? `<div class="card-meta-row"><span>交叉校验</span><span>${escapeHtml(m.cross_check.detail)}</span></div>`
+        ? `<div class="card-meta-row"><span>CROSS-CHECK</span><span class="mono">${escapeHtml(m.cross_check.detail)}</span></div>`
         : "";
 
     return `
-      <article id="metric-${escapeHtml(m.id)}" class="card dir-${dir} ${m.tier === "conflict" ? "is-conflict" : ""}" data-tier="${escapeHtml(m.tier)}">
+      <article id="metric-${escapeHtml(m.id)}" class="card ${m.tier === "conflict" ? "is-conflict" : ""}" data-tier="${escapeHtml(m.tier)}">
         <div class="card-top">
           <div class="card-name">${escapeHtml(m.name)}</div>
           <span class="badge badge-${escapeHtml(m.tier)}">${icon} ${escapeHtml(m.tier_label)}</span>
@@ -180,10 +180,10 @@
         ${conflictHtml}
         <div class="card-meta">
           <div class="card-meta-row">
-            <span>数据口径</span>
-            <span>${escapeHtml(m.as_of || "暂缺")}</span>
+            <span>AS OF</span>
+            <span class="mono">${escapeHtml(m.as_of || "--")}</span>
           </div>
-          <div class="source-links">${sourcesHtml || "<span>暂无可用数据源</span>"}</div>
+          <div class="source-links">${sourcesHtml || "<span>NO SOURCE</span>"}</div>
         </div>
       </article>
     `;
@@ -202,7 +202,7 @@
             <td class="num">${formatNumber(m.value, m.decimals)} <span class="card-unit">${escapeHtml(m.unit)}</span></td>
             <td>${formatDelta(m)}</td>
             <td><span class="badge badge-${escapeHtml(m.tier)}">${icon} ${escapeHtml(m.tier_label)}</span></td>
-            <td>${escapeHtml(m.as_of || "--")}</td>
+            <td class="mono">${escapeHtml(m.as_of || "--")}</td>
             <td>${srcLinks || "--"}</td>
           </tr>
         `;
@@ -214,12 +214,12 @@
         <table class="metrics-table">
           <thead>
             <tr>
-              <th>指标名称</th>
-              <th style="text-align:right">最新值</th>
-              <th>变动</th>
-              <th>验证等级</th>
-              <th>数据口径</th>
-              <th>权威来源</th>
+              <th>INSTRUMENT</th>
+              <th style="text-align:right">LAST</th>
+              <th>CHG</th>
+              <th>TIER</th>
+              <th>AS OF</th>
+              <th>VERIFIED SOURCE</th>
             </tr>
           </thead>
           <tbody>${rows}</tbody>
@@ -240,7 +240,7 @@
     });
 
     if (!filtered.length) {
-      root.innerHTML = `<div class="loading-state">当前筛选/搜索条件下暂无匹配指标。</div>`;
+      root.innerHTML = `<div class="loading-state mono">NO MATCHING INSTRUMENTS</div>`;
       return;
     }
 
@@ -254,8 +254,9 @@
       if (!items.length) return "";
       return `
         <section id="cat-${escapeHtml(cat.id)}" class="category-block">
-          <div class="category-header">
-            <h2>${escapeHtml(cat.title)} <span class="category-count">(${items.length})</span></h2>
+          <div class="category-head">
+            <h2><span class="fn-code">${escapeHtml(cat.code)}</span> ${escapeHtml(cat.title)}</h2>
+            <span class="mono dim">${items.length} ITEMS</span>
           </div>
           <div class="cards-grid">
             ${items.map(renderCard).join("")}
@@ -280,11 +281,10 @@
     const isToday = idx === dl.today_index;
 
     document.getElementById("lessonCategory").textContent = lesson.category || "货币金融学";
-    document.getElementById("lessonDate").textContent = isToday ? `${dl.date} · 今日主推` : `30 课月度专题库`;
+    document.getElementById("lessonDate").textContent = isToday ? `${dl.date} · TODAY` : `ARCHIVE (${idx + 1}/${total})`;
     document.getElementById("lessonHeading").textContent = lesson.title;
-    document.getElementById("lessonCounter").textContent = `${idx + 1} / ${total}`;
+    document.getElementById("lessonCounter").textContent = `${idx + 1}/${total}`;
 
-    // Populate grouped 30-lesson select once, then sync selected index
     const sel = document.getElementById("lessonSelect");
     if (sel && sel.options.length !== total) {
       const groups = new Map();
@@ -331,25 +331,25 @@
       .join("");
 
     document.getElementById("lessonBody").innerHTML = `
-      ${lesson.formula ? `<div class="lesson-formula">核心关系：${escapeHtml(lesson.formula)}</div>` : ""}
+      ${lesson.formula ? `<div class="lesson-formula">FORMULA :: ${escapeHtml(lesson.formula)}</div>` : ""}
       <div class="lesson-grid">
         <div class="lesson-box">
-          <h3>【点】核心概念</h3>
+          <h3>01 // 【点】核心概念</h3>
           <p>${escapeHtml(lesson.point)}</p>
         </div>
         <div class="lesson-box">
-          <h3>【线】市场传导链</h3>
+          <h3>02 // 【线】市场传导链</h3>
           <p>${escapeHtml(lesson.line)}</p>
         </div>
         <div class="lesson-box is-today">
-          <h3>【面】结合今日实测盘面</h3>
+          <h3>03 // 【面】结合今日实测盘面</h3>
           <p>${escapeHtml(lesson.today_analysis)}</p>
           ${chipsHtml ? `<div class="lesson-chips">${chipsHtml}</div>` : ""}
         </div>
       </div>
       <div class="lesson-footer">
-        <div class="lesson-watch"><strong>🔍 后续观察信号：</strong>${escapeHtml(lesson.watch_signal || "")}</div>
-        ${newsHtml ? `<div class="lesson-news-links"><strong>📎 关联官方/权威动态：</strong>${newsHtml}</div>` : ""}
+        <div><strong class="mono" style="color:var(--amber)">WATCH ::</strong> ${escapeHtml(lesson.watch_signal || "")}</div>
+        ${newsHtml ? `<div class="lesson-news-links"><strong class="mono" style="color:var(--amber)">LINKS ::</strong> ${newsHtml}</div>` : ""}
       </div>
     `;
   }
@@ -374,7 +374,7 @@
     });
 
     if (!filtered.length) {
-      root.innerHTML = `<div class="cal-note">当前筛选/搜索条件下暂无公告。</div>`;
+      root.innerHTML = `<div class="cal-note" style="padding:12px">NO MATCHING WIRE ITEMS</div>`;
       moreBtn.classList.add("hidden");
       return;
     }
@@ -390,9 +390,9 @@
         return `
           <article class="news-item">
             <div class="news-meta">
+              <span class="news-time">${escapeHtml(it.published_at || "RECENT")}</span>
               <span class="badge ${badgeCls}">${icon} ${escapeHtml(it.tier_label)}</span>
               <span class="news-agency">${escapeHtml(it.agency)}</span>
-              <span class="news-time">${escapeHtml(it.published_at || "近期")}</span>
             </div>
             <a class="news-title" href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(it.title)} ↗</a>
             ${tagsHtml ? `<div class="news-tags">${tagsHtml}</div>` : ""}
@@ -403,7 +403,7 @@
 
     if (filtered.length > 8) {
       moreBtn.classList.remove("hidden");
-      moreBtn.textContent = state.newsExpanded ? "收起公告列表" : `展开全部 ${filtered.length} 条公告`;
+      moreBtn.textContent = state.newsExpanded ? "COLLAPSE WIRE" : `SHOW ALL ${filtered.length} ITEMS`;
     } else {
       moreBtn.classList.add("hidden");
     }
@@ -412,7 +412,7 @@
   function renderCalendar(events) {
     const root = document.getElementById("calendarList");
     if (!events || !events.length) {
-      root.innerHTML = `<div class="cal-note">未来 30 天暂无排期事件。</div>`;
+      root.innerHTML = `<div class="cal-note">NO SCHEDULED RELEASES IN 30D</div>`;
       return;
     }
     const today = new Date();
@@ -422,18 +422,17 @@
       .map((ev) => {
         const d = new Date(`${ev.date}T00:00:00`);
         const diffDays = Math.round((d - today) / 86400000);
-        const countdown = diffDays === 0 ? "今天" : diffDays === 1 ? "明天" : diffDays > 1 ? `D-${diffDays}` : "已过";
+        const countdown = diffDays === 0 ? "TODAY" : diffDays === 1 ? "T+1" : diffDays > 1 ? `D-${diffDays}` : "PAST";
         const isSoon = diffDays >= 0 && diffDays <= 3;
-        const flag = ev.country === "US" ? "🇺🇸 美国" : "🇨🇳 中国";
         return `
           <div class="cal-item ${isSoon ? "is-soon" : ""}">
             <div class="cal-top">
               <span class="cal-date">${escapeHtml(ev.date)} ${escapeHtml(ev.time_bjt)} BJT</span>
-              <span class="cal-tag">${flag} · ${countdown}</span>
+              <span class="cal-tag">${escapeHtml(ev.country)} · ${countdown}</span>
             </div>
             <div class="cal-title">${escapeHtml(ev.title)}</div>
             <div class="cal-note">${escapeHtml(ev.note)}</div>
-            <div><a class="source-link" href="${escapeHtml(ev.source_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ev.agency)} 官方日程 ↗</a></div>
+            <div><a class="source-link" href="${escapeHtml(ev.source_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ev.agency)} ↗</a></div>
           </div>
         `;
       })
@@ -446,13 +445,13 @@
     if (!utcStr) return;
     const ageHours = (Date.now() - new Date(utcStr).getTime()) / 3600000;
     if (ageHours <= 24) {
-      badge.className = "pill pill-ok";
-      badge.textContent = ageHours < 1 ? "刚刚更新" : `${ageHours.toFixed(1)} 小时前更新`;
+      badge.className = "status-tag status-ok";
+      badge.textContent = ageHours < 1 ? "LIVE <1H" : `SYNC ${ageHours.toFixed(1)}H AGO`;
       banner.classList.add("hidden");
     } else {
-      badge.className = "pill pill-warn";
-      badge.textContent = `滞后 ${Math.floor(ageHours)} 小时`;
-      banner.textContent = `⚠️ 当前快照已超过 24 小时未刷新（可能因周末休市或 GitHub Actions 未运行），请勿将滞后数据当作实时行情。`;
+      badge.className = "status-tag status-warn";
+      badge.textContent = `STALE ${Math.floor(ageHours)}H`;
+      banner.textContent = `WARNING :: 当前快照已超过 24 小时未刷新（可能因周末休市或 Actions 未运行），请勿当作实时行情。`;
       banner.classList.remove("hidden");
     }
   }
@@ -488,10 +487,33 @@
       });
     });
 
-    document.getElementById("searchInput")?.addEventListener("input", (e) => {
+    const searchInput = document.getElementById("searchInput");
+    searchInput?.addEventListener("input", (e) => {
       state.query = e.target.value || "";
       renderSections();
       renderAnnouncements();
+    });
+
+    // Terminal keyboard shortcuts: / to focus search, [ and ] to switch lessons
+    document.addEventListener("keydown", (e) => {
+      const tag = (e.target && e.target.tagName) || "";
+      const typing = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT";
+      if (e.key === "/" && !typing) {
+        e.preventDefault();
+        searchInput?.focus();
+      } else if (e.key === "Escape" && document.activeElement === searchInput) {
+        searchInput.value = "";
+        state.query = "";
+        searchInput.blur();
+        renderSections();
+        renderAnnouncements();
+      } else if (e.key === "[" && !typing) {
+        state.lessonIdx -= 1;
+        renderLesson();
+      } else if (e.key === "]" && !typing) {
+        state.lessonIdx += 1;
+        renderLesson();
+      }
     });
 
     document.getElementById("newsToggleMore")?.addEventListener("click", () => {
@@ -519,12 +541,12 @@
     const toggle = document.getElementById("themeToggle");
     const saved = localStorage.getItem("macro-theme") || "dark";
     document.documentElement.setAttribute("data-theme", saved);
-    toggle.textContent = saved === "dark" ? "浅色" : "深色";
+    toggle.textContent = saved === "dark" ? "LIGHT" : "DARK";
     toggle.addEventListener("click", () => {
       const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
       document.documentElement.setAttribute("data-theme", next);
       localStorage.setItem("macro-theme", next);
-      toggle.textContent = next === "dark" ? "浅色" : "深色";
+      toggle.textContent = next === "dark" ? "LIGHT" : "DARK";
     });
   }
 
@@ -545,19 +567,19 @@
       document.getElementById("cnt-single_source").textContent = tc.single_source || 0;
 
       document.getElementById("auditSummary").textContent =
-        `官方 ${tc.official || 0} · 多源 ${tc.cross_checked || 0} · 冲突 ${tc.conflict || 0} · 单源 ${tc.single_source || 0}`;
+        `OFF:${tc.official || 0} XCHK:${tc.cross_checked || 0} CONF:${tc.conflict || 0} SGL:${tc.single_source || 0}`;
 
       state.lessonIdx = data.daily_lesson?.today_index ?? 0;
 
       updateFreshness(data.generated_at_utc);
       renderTicker();
-      renderLesson();
       renderSections();
+      renderLesson();
       renderAnnouncements();
       renderCalendar(data.calendar);
     } catch (err) {
       const banner = document.getElementById("alertBanner");
-      banner.textContent = `读取 data/latest.json 失败：${err.message}。请先运行 python3 scripts/fetch_macro_data.py 生成数据。`;
+      banner.textContent = `ERROR :: 读取 data/latest.json 失败 (${err.message})`;
       banner.classList.remove("hidden");
       document.getElementById("sectionsRoot").innerHTML = "";
     }

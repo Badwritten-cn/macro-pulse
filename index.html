@@ -3,67 +3,67 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>宏观经济大盘 · Verified Macro Pulse</title>
-  <link rel="stylesheet" href="./styles.css?v=4" />
+  <title>MACRO &lt;GO&gt; · 宏观经济大盘终端</title>
+  <link rel="stylesheet" href="./styles.css?v=5" />
 </head>
 <body>
   <header class="topbar">
-    <div class="topbar-inner">
+    <div class="cmd-bar">
       <div class="brand">
-        <div class="brand-dot" aria-hidden="true"></div>
-        <div>
-          <h1>宏观经济大盘 <span class="brand-sub">VERIFIED MACRO PULSE</span></h1>
-          <p class="brand-desc">程序直连权威源 · 双源交叉校验 · 零 AI 编造数字 · 红涨绿跌</p>
+        <span class="go-badge">MACRO &lt;GO&gt;</span>
+        <div class="brand-text">
+          <h1>宏观经济大盘终端 <span class="brand-sub">VERIFIED HARD-DATA DESK</span></h1>
         </div>
       </div>
 
       <div class="topbar-actions">
         <div class="search-box">
-          <span class="search-icon" aria-hidden="true">⌕</span>
-          <input id="searchInput" type="search" placeholder="搜索指标、公告或机构…" aria-label="搜索指标或公告" />
+          <span class="search-prompt" aria-hidden="true">&gt;</span>
+          <input id="searchInput" type="search" placeholder="输入关键词搜索指标 / 公告 (按 / 聚焦)" aria-label="搜索指标或公告" />
         </div>
-        <span id="freshnessBadge" class="pill pill-muted">加载中…</span>
-        <a class="btn-ghost btn-link" href="https://github.com/Badwritten-cn/macro-pulse/actions" target="_blank" rel="noopener noreferrer" title="查看 GitHub Actions 运行与手动刷新">云端刷新 ↗</a>
-        <button id="themeToggle" class="btn-ghost" type="button" title="切换浅色/深色主题">浅色</button>
+        <span id="freshnessBadge" class="status-tag status-muted">SYNC...</span>
+        <a class="cmd-btn" href="https://github.com/Badwritten-cn/macro-pulse/actions" target="_blank" rel="noopener noreferrer" title="打开 GitHub Actions 手动刷新">RUN &lt;GO&gt;</a>
+        <button id="themeToggle" class="cmd-btn" type="button" title="切换深色终端 / 浅色模式">LIGHT</button>
       </div>
     </div>
 
-    <!-- Core 8 Global Anchors Ticker Strip -->
-    <div class="ticker-bar" aria-label="核心资产速览">
+    <!-- Bloomberg Live Ticker Tape -->
+    <div class="ticker-bar" aria-label="核心资产行情条">
       <div id="tickerStrip" class="ticker-strip">
-        <span class="ticker-loading">加载核心锚点…</span>
+        <span class="ticker-loading">LOADING GLOBAL ANCHORS...</span>
       </div>
     </div>
   </header>
 
-  <main class="container">
+  <main class="terminal-wrap">
     <!-- Staleness / Error Banner -->
     <div id="alertBanner" class="alert-banner hidden" role="alert"></div>
 
-    <!-- Compact Audit + Quick-Jump + View Switcher Bar -->
-    <section class="control-bar" aria-label="数据审计与视图筛选">
-      <div class="control-top">
-        <div class="audit-stats">
-          <span class="audit-chip"><span class="audit-k">快照时间</span><strong id="generatedAt">--</strong></span>
-          <span class="audit-chip"><span class="audit-k">管道</span><strong>GitHub Actions 纯脚本</strong></span>
-          <span class="audit-chip"><span class="audit-k">校验汇总</span><strong id="auditSummary">--</strong></span>
+    <!-- Terminal Audit & Function Navigation Strip -->
+    <section class="toolbar" aria-label="数据审计与功能导航">
+      <div class="toolbar-row">
+        <div class="audit-strip">
+          <span class="kv"><span class="k">SNAPSHOT</span><strong id="generatedAt" class="mono">--</strong></span>
+          <span class="kv"><span class="k">PIPELINE</span><strong class="mono">ACTIONS · ZERO-AI</strong></span>
+          <span class="kv"><span class="k">AUDIT</span><strong id="auditSummary" class="mono">--</strong></span>
+          <span class="kv"><span class="k">CONVENTION</span><strong class="mono"><span class="c-up">红涨</span> / <span class="c-down">绿跌</span></strong></span>
         </div>
 
-        <nav class="quick-nav" aria-label="快速跳转">
-          <a href="#lessonPanel">每日一课</a>
-          <a href="#cat-equities">股指</a>
-          <a href="#cat-commodities">黄金大宗</a>
-          <a href="#cat-fx">汇率</a>
-          <a href="#cat-rates">利率</a>
-          <a href="#cat-cn_macro">国内宏观</a>
-          <a href="#newsSection">官方公告</a>
-          <a href="#calendarSection">经济日历</a>
+        <nav class="fn-nav" aria-label="板块快速跳转">
+          <a href="#cat-equities">EQTY 股指</a>
+          <a href="#cat-commodities">CMDTY 大宗</a>
+          <a href="#cat-fx">FX 汇率</a>
+          <a href="#cat-rates">RATES 利率</a>
+          <a href="#cat-cn_macro">CN 国内宏观</a>
+          <a href="#lessonPanel">BI 每日一课</a>
+          <a href="#newsSection">NEWS 公告</a>
+          <a href="#calendarSection">ECO 日历</a>
         </nav>
       </div>
 
-      <div class="control-bottom">
+      <div class="toolbar-row toolbar-filters">
         <div class="filter-row" role="group" aria-label="按验证等级筛选">
-          <button class="filter-chip active" data-tier="all" type="button">全部 <span class="count" id="cnt-all">0</span></button>
+          <button class="filter-chip active" data-tier="all" type="button">ALL <span class="count" id="cnt-all">0</span></button>
           <button class="filter-chip" data-tier="official" type="button">✅ 官方一手 <span class="count" id="cnt-official">0</span></button>
           <button class="filter-chip" data-tier="cross_checked" type="button">🟡 多源一致 <span class="count" id="cnt-cross_checked">0</span></button>
           <button class="filter-chip" data-tier="conflict" type="button">🔴 数据冲突 <span class="count" id="cnt-conflict">0</span></button>
@@ -71,102 +71,111 @@
         </div>
 
         <div class="view-switch" role="group" aria-label="切换指标视图">
-          <button class="view-btn active" data-view="cards" type="button">卡片视图</button>
-          <button class="view-btn" data-view="table" type="button">紧凑表格</button>
+          <button class="view-btn active" data-view="cards" type="button">MATRIX 矩阵</button>
+          <button class="view-btn" data-view="table" type="button">TABLE 列表</button>
         </div>
       </div>
     </section>
 
-    <!-- Daily Monetary & Financial Economics Lesson -->
-    <section id="lessonPanel" class="panel lesson-panel" aria-labelledby="lessonHeading">
-      <div class="lesson-header">
-        <div class="lesson-head-left">
-          <div class="lesson-kicker">
-            <span class="badge badge-official">📚 每日一课 · 货币金融学</span>
-            <span id="lessonCategory" class="pill pill-accent">--</span>
-            <span id="lessonDate" class="lesson-date">--</span>
-          </div>
-          <h2 id="lessonHeading" class="lesson-title">加载中…</h2>
+    <!-- Main Market Matrix (Immediate Data First — Bloomberg Style) -->
+    <div id="sectionsRoot" class="sections-root">
+      <div class="loading-state mono">FETCHING data/latest.json ...</div>
+    </div>
+
+    <!-- Bloomberg Intelligence Style: Daily Monetary & Financial Economics Brief -->
+    <section id="lessonPanel" class="pane lesson-pane" aria-labelledby="lessonHeading">
+      <div class="pane-head">
+        <div class="pane-title-group">
+          <span class="fn-code">BI MONETARY &lt;GO&gt;</span>
+          <span class="pane-title">每日一课 · 货币金融学</span>
+          <span id="lessonCategory" class="cat-tag">--</span>
+          <span id="lessonDate" class="mono dim">--</span>
         </div>
         <div class="lesson-nav">
           <select id="lessonSelect" class="lesson-select" aria-label="选择课程专题"></select>
-          <button id="lessonToday" class="btn-ghost" type="button" title="回到今日主推课程">今日</button>
-          <button id="lessonPrev" class="btn-ghost" type="button">←</button>
-          <span id="lessonCounter" class="lesson-counter">1 / 30</span>
-          <button id="lessonNext" class="btn-ghost" type="button">→</button>
+          <button id="lessonToday" class="cmd-btn" type="button" title="回到今日主推课程">TODAY</button>
+          <button id="lessonPrev" class="cmd-btn" type="button" title="上一课 (快捷键 [)">[</button>
+          <span id="lessonCounter" class="mono lesson-counter">1/30</span>
+          <button id="lessonNext" class="cmd-btn" type="button" title="下一课 (快捷键 ])">]</button>
         </div>
       </div>
 
-      <div id="lessonBody" class="lesson-body"></div>
+      <div class="pane-body">
+        <h2 id="lessonHeading" class="lesson-title">LOADING...</h2>
+        <div id="lessonBody" class="lesson-body"></div>
+      </div>
     </section>
 
-    <!-- Dynamic Metric Sections (Cards or Compact Table) -->
-    <div id="sectionsRoot" class="sections-root">
-      <div class="loading-state">正在读取 <code>data/latest.json</code> …</div>
-    </div>
-
-    <!-- Lower Two-Column Command Center: Announcements (Left) + Economic Calendar (Right) -->
+    <!-- Lower Terminal Split: Official News Wire (Left) + Economic Calendar (Right) -->
     <div class="lower-grid">
-      <section id="newsSection" class="panel" aria-labelledby="newsTitle">
-        <div class="panel-header news-header">
-          <div>
-            <h2 id="newsTitle">🏛️ 官方一手公告与权威要情</h2>
-            <p class="panel-sub">严格白名单直连（央行 / 国家统计局 / 美联储 / BIS / USTR / CNBC），零自媒体与传闻</p>
+      <section id="newsSection" class="pane" aria-labelledby="newsTitle">
+        <div class="pane-head pane-head-wrap">
+          <div class="pane-title-group">
+            <span class="fn-code">NEWS &lt;GO&gt;</span>
+            <h2 id="newsTitle" class="pane-title">官方一手公告与权威要情</h2>
           </div>
           <div class="news-filters" role="group" aria-label="筛选公告来源">
-            <button class="filter-chip active" data-news-filter="all" type="button">全部</button>
+            <button class="filter-chip active" data-news-filter="all" type="button">ALL</button>
             <button class="filter-chip" data-news-filter="official" type="button">✅ 仅官方</button>
-            <button class="filter-chip" data-news-filter="CN" type="button">🇨🇳 中国</button>
-            <button class="filter-chip" data-news-filter="US" type="button">🇺🇸 美国</button>
+            <button class="filter-chip" data-news-filter="CN" type="button">CN 中国</button>
+            <button class="filter-chip" data-news-filter="US" type="button">US 美国</button>
             <button class="filter-chip" data-news-filter="media" type="button">🟡 媒体</button>
           </div>
         </div>
-        <div id="newsList" class="news-list"></div>
-        <div class="news-more-wrap">
-          <button id="newsToggleMore" class="btn-ghost hidden" type="button">展开更多公告</button>
+        <div class="pane-body">
+          <div id="newsList" class="news-list"></div>
+          <div class="news-more-wrap">
+            <button id="newsToggleMore" class="cmd-btn hidden" type="button">SHOW MORE</button>
+          </div>
         </div>
       </section>
 
-      <aside id="calendarSection" class="panel calendar-panel" aria-labelledby="calendarTitle">
-        <div class="panel-header">
-          <h2 id="calendarTitle">📅 官方经济日历（未来 30 天）</h2>
-          <p class="panel-sub">确定性官方发布窗口，无传闻噪音</p>
+      <aside id="calendarSection" class="pane calendar-pane" aria-labelledby="calendarTitle">
+        <div class="pane-head">
+          <div class="pane-title-group">
+            <span class="fn-code">ECO &lt;GO&gt;</span>
+            <h2 id="calendarTitle" class="pane-title">官方经济日历 (30D)</h2>
+          </div>
         </div>
-        <div id="calendarList" class="calendar-list"></div>
+        <div class="pane-body">
+          <div id="calendarList" class="calendar-list"></div>
+        </div>
       </aside>
     </div>
 
-    <!-- Methodology & Verification Rules -->
-    <section class="panel methodology" aria-labelledby="rulesTitle">
-      <div class="panel-header">
-        <h2 id="rulesTitle">防假消息与验证分级规则</h2>
-        <p class="panel-sub">每条指标均公开来源、采集时点与偏差检查结果，拒绝“无出处数字”</p>
+    <!-- Verification Rules Bar -->
+    <section class="pane" aria-labelledby="rulesTitle">
+      <div class="pane-head">
+        <div class="pane-title-group">
+          <span class="fn-code">VERIFY &lt;GO&gt;</span>
+          <h2 id="rulesTitle" class="pane-title">防假消息与验证分级标准</h2>
+        </div>
       </div>
-      <div class="rules-grid">
-        <div class="rule-card">
+      <div class="pane-body rules-grid">
+        <div class="rule-cell">
           <span class="badge badge-official">✅ 官方一手</span>
-          <p>直接来自官方机构接口（如美联储圣路易斯分行 FRED 序列），未经第三方转述。</p>
+          <p>直连官方机构接口（如美联储圣路易斯分行 FRED 序列），未经第三方转述。</p>
         </div>
-        <div class="rule-card">
+        <div class="rule-cell">
           <span class="badge badge-cross_checked">🟡 多源一致</span>
-          <p>同时拉取 2 个独立行情源，偏差在容差阈值内（股指 ≤ 0.2%–0.5%、BTC ≤ 1.5%、原油 ≤ 4%）。</p>
+          <p>拉取 2 个独立行情源交叉校验，偏差在容差阈值内（股指 ≤ 0.2%–0.5%、BTC ≤ 1.5%、原油 ≤ 4%）。</p>
         </div>
-        <div class="rule-card">
+        <div class="rule-cell">
           <span class="badge badge-conflict">🔴 数据冲突</span>
-          <p>双源偏差超阈值（常见于期货实时价与官方现货收盘时点不同），页面同时列出双源数值供核对。</p>
+          <p>双源偏差超阈值（常见于期货实时价与现货收盘时点差），同时并列双源数值供核对。</p>
         </div>
-        <div class="rule-card">
+        <div class="rule-cell">
           <span class="badge badge-single_source">🟠 单源待核实</span>
-          <p>当前仅接入单一免费源（如国内宏观经东方财富镜像国家统计局/央行数据），已标注原官方核对入口。</p>
+          <p>当前仅接入单一免费源（如国内宏观经东方财富镜像统计局/央行数据），附原官方核对直链。</p>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>免责声明：本页面仅做公开客观金融与宏观数据聚合展示，不构成任何投资建议。部分免费行情接口存在延迟或收盘时点差异，关键决策请点击卡片上的官方链接复核。</p>
+    <p>DISCLAIMER: 本终端仅聚合公开权威财经与宏观数据，不构成任何投资建议。关键决策请点击各指标与公告的官方原文链接复核。快捷键：<kbd>/</kbd> 搜索 · <kbd>[</kbd>/<kbd>]</kbd> 切换每日一课。</p>
   </footer>
 
-  <script src="./app.js?v=4"></script>
+  <script src="./app.js?v=5"></script>
 </body>
 </html>
