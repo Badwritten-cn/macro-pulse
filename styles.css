@@ -443,7 +443,21 @@ body {
   display: flex;
   align-items: center;
   gap: 6px;
+  flex-wrap: wrap;
 }
+
+.lesson-select {
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 12px;
+  max-width: 260px;
+  cursor: pointer;
+  outline: none;
+}
+.lesson-select:focus { border-color: var(--accent); }
 
 .lesson-counter {
   font-size: 12px;

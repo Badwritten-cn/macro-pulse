@@ -280,25 +280,33 @@
     const isToday = idx === dl.today_index;
 
     document.getElementById("lessonCategory").textContent = lesson.category || "货币金融学";
-    document.getElementById("lessonDate").textContent = isToday ? `${dl.date} · 今日主推` : `专题库浏览`;
+    document.getElementById("lessonDate").textContent = isToday ? `${dl.date} · 今日主推` : `30 课月度专题库`;
     document.getElementById("lessonHeading").textContent = lesson.title;
     document.getElementById("lessonCounter").textContent = `${idx + 1} / ${total}`;
 
-    // Direct 7-topic pills
-    const pillsEl = document.getElementById("lessonPills");
-    pillsEl.innerHTML = dl.catalog
-      .map((item, i) => {
-        const shortTitle = item.title.split("：")[0];
-        const tag = i === dl.today_index ? "★ " : "";
-        return `<button class="lesson-pill ${i === idx ? "active" : ""}" data-lidx="${i}" type="button">${tag}${escapeHtml(shortTitle)}</button>`;
-      })
-      .join("");
-    pillsEl.querySelectorAll("[data-lidx]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.lessonIdx = Number(btn.dataset.lidx);
-        renderLesson();
+    // Populate grouped 30-lesson select once, then sync selected index
+    const sel = document.getElementById("lessonSelect");
+    if (sel && sel.options.length !== total) {
+      const groups = new Map();
+      dl.catalog.forEach((item, i) => {
+        const cat = item.category || "综合";
+        if (!groups.has(cat)) groups.set(cat, []);
+        groups.get(cat).push({ item, i });
       });
-    });
+      sel.innerHTML = Array.from(groups.entries())
+        .map(([cat, list]) => {
+          const opts = list
+            .map(({ item, i }) => {
+              const shortTitle = item.title.split("：")[0];
+              const mark = i === dl.today_index ? "★ " : "";
+              return `<option value="${i}">${String(i + 1).padStart(2, "0")}. ${mark}${escapeHtml(shortTitle)}</option>`;
+            })
+            .join("");
+          return `<optgroup label="${escapeHtml(cat)}">${opts}</optgroup>`;
+        })
+        .join("");
+    }
+    if (sel) sel.value = String(idx);
 
     const metricsById = Object.fromEntries((state.data.metrics || []).map((m) => [m.id, m]));
     const chipsHtml = (lesson.related_metrics || [])
@@ -491,6 +499,14 @@
       renderAnnouncements();
     });
 
+    document.getElementById("lessonSelect")?.addEventListener("change", (e) => {
+      state.lessonIdx = Number(e.target.value);
+      renderLesson();
+    });
+    document.getElementById("lessonToday")?.addEventListener("click", () => {
+      state.lessonIdx = state.data?.daily_lesson?.today_index ?? 0;
+      renderLesson();
+    });
     document.getElementById("lessonPrev")?.addEventListener("click", () => {
       state.lessonIdx -= 1;
       renderLesson();
