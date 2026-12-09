@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1",
-  "generated_at_bjt": "2026-12-09 08:54:20 GMT+8",
-  "generated_at_utc": "2026-12-09T00:54:20Z",
-  "duration_sec": 3.31,
+  "generated_at_bjt": "2026-12-09 15:49:41 GMT+8",
+  "generated_at_utc": "2026-12-09T07:49:41Z",
+  "duration_sec": 9.66,
   "audit": {
     "total_metrics": 29,
     "tier_counts": {
@@ -25,10 +25,10 @@
       "category": "equities",
       "unit": "点",
       "decimals": 2,
-      "value": 3639.59,
-      "change": 38.97,
-      "pct": 1.08,
-      "as_of": "2026-12-08 16:14",
+      "value": 3635.07,
+      "change": -4.52,
+      "pct": -0.12,
+      "as_of": "2026-12-09 15:49",
       "sparkline": null,
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -36,14 +36,14 @@
         {
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/sh000001",
-          "value": 3639.59,
-          "as_of": "2026-12-08 16:14"
+          "value": 3635.07,
+          "as_of": "2026-12-09 15:49"
         },
         {
           "name": "新浪 A 股行情",
           "url": "https://finance.sina.com.cn/realstock/company/sh000001/nc.shtml",
-          "value": 3639.5948,
-          "as_of": "2026-12-08 15:35:57"
+          "value": 3635.0712,
+          "as_of": "2026-12-09 15:35:57"
         }
       ],
       "cross_check": {
@@ -60,10 +60,10 @@
       "category": "equities",
       "unit": "点",
       "decimals": 2,
-      "value": 4013.84,
-      "change": 19.73,
-      "pct": 0.49,
-      "as_of": "2026-12-08 16:14",
+      "value": 3995.85,
+      "change": -17.99,
+      "pct": -0.45,
+      "as_of": "2026-12-09 15:49",
       "sparkline": null,
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -71,14 +71,14 @@
         {
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/sh000300",
-          "value": 4013.84,
-          "as_of": "2026-12-08 16:14"
+          "value": 3995.85,
+          "as_of": "2026-12-09 15:49"
         },
         {
           "name": "新浪 A 股行情",
           "url": "https://finance.sina.com.cn/realstock/company/sh000300/nc.shtml",
-          "value": 4013.8429,
-          "as_of": "2026-12-08 15:35:39"
+          "value": 3995.8478,
+          "as_of": "2026-12-09 15:35:39"
         }
       ],
       "cross_check": {
@@ -95,10 +95,10 @@
       "category": "equities",
       "unit": "点",
       "decimals": 2,
-      "value": 2335.84,
-      "change": 34.77,
-      "pct": 1.51,
-      "as_of": "2026-12-08 16:14",
+      "value": 2304.29,
+      "change": -31.55,
+      "pct": -1.35,
+      "as_of": "2026-12-09 15:48",
       "sparkline": null,
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -106,14 +106,14 @@
         {
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/sz399006",
-          "value": 2335.84,
-          "as_of": "2026-12-08 16:14"
+          "value": 2304.29,
+          "as_of": "2026-12-09 15:48"
         },
         {
           "name": "新浪 A 股行情",
           "url": "https://finance.sina.com.cn/realstock/company/sz399006/nc.shtml",
-          "value": 2335.843,
-          "as_of": "2026-12-08 15:00:03"
+          "value": 2304.291,
+          "as_of": "2026-12-09 15:00:03"
         }
       ],
       "cross_check": {
@@ -130,10 +130,10 @@
       "category": "equities",
       "unit": "点",
       "decimals": 2,
-      "value": 1366.16,
-      "change": 37.79,
-      "pct": 2.84,
-      "as_of": "2026-12-08 16:14",
+      "value": 1381.0,
+      "change": 14.84,
+      "pct": 1.09,
+      "as_of": "2026-12-09 15:49",
       "sparkline": null,
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -141,14 +141,14 @@
         {
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/sh000688",
-          "value": 1366.16,
-          "as_of": "2026-12-08 16:14"
+          "value": 1381.0,
+          "as_of": "2026-12-09 15:49"
         },
         {
           "name": "新浪 A 股行情",
           "url": "https://finance.sina.com.cn/realstock/company/sh000688/nc.shtml",
-          "value": 1366.1623,
-          "as_of": "2026-12-08 15:35:39"
+          "value": 1381.0015,
+          "as_of": "2026-12-09 15:35:39"
         }
       ],
       "cross_check": {
@@ -165,10 +165,10 @@
       "category": "equities",
       "unit": "点",
       "decimals": 2,
-      "value": 22552.78,
-      "change": 200.92,
-      "pct": 0.9,
-      "as_of": "2026-12-08 18:31:11",
+      "value": 22422.78,
+      "change": -130.0,
+      "pct": -0.58,
+      "as_of": "2026-12-09 15:34:28",
       "sparkline": null,
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -176,19 +176,19 @@
         {
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/hkHSI",
-          "value": 22552.78,
-          "as_of": "2026-12-08 18:31:11"
+          "value": 22422.78,
+          "as_of": "2026-12-09 15:34:28"
         },
         {
           "name": "新浪港股行情",
           "url": "https://stock.finance.sina.com.cn/hkstock/quotes/HSI.html",
-          "value": 22552.781,
-          "as_of": "2026-12-08 16:08:34"
+          "value": 22421.82,
+          "as_of": "2026-12-09 15:49:32"
         }
       ],
       "cross_check": {
         "status": "matched",
-        "diff_pct": 0.0,
+        "diff_pct": 0.004,
         "tolerance_pct": 0.2,
         "detail": "双源偏差 0.00%（阈值 ≤ 0.2%）"
       },
@@ -200,10 +200,10 @@
       "category": "equities",
       "unit": "点",
       "decimals": 2,
-      "value": 3548.75,
-      "change": 46.58,
-      "pct": 1.33,
-      "as_of": "2026-12-08 16:08:34",
+      "value": 3518.88,
+      "change": -29.87,
+      "pct": -0.84,
+      "as_of": "2026-12-09 15:34:28",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -211,8 +211,8 @@
         {
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/hkHSTECH",
-          "value": 3548.75,
-          "as_of": "2026-12-08 16:08:34"
+          "value": 3518.88,
+          "as_of": "2026-12-09 15:34:28"
         }
       ],
       "cross_check": {
@@ -280,7 +280,7 @@
           "name": "新浪美股行情",
           "url": "https://finance.sina.com.cn/stock/usstock/",
           "value": 24026.1049,
-          "as_of": "2026-12-09 06:30:30"
+          "as_of": "2026-12-09 09:19:49"
         }
       ],
       "cross_check": {
@@ -345,10 +345,10 @@
       "category": "fx",
       "unit": "",
       "decimals": 4,
-      "value": 6.6736,
-      "change": -0.0011,
-      "pct": -0.02,
-      "as_of": "2026-12-09 08:54:09",
+      "value": 6.6772,
+      "change": 0.0025,
+      "pct": 0.04,
+      "as_of": "2026-12-09 15:49:24",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -356,8 +356,8 @@
         {
           "name": "新浪外汇行情",
           "url": "https://finance.sina.com.cn/forex/",
-          "value": 6.6736,
-          "as_of": "2026-12-09 08:54:09"
+          "value": 6.6772,
+          "as_of": "2026-12-09 15:49:24"
         }
       ],
       "cross_check": {
@@ -372,10 +372,10 @@
       "category": "fx",
       "unit": "",
       "decimals": 2,
-      "value": 104.7813,
-      "change": 0.0486,
-      "pct": 0.05,
-      "as_of": "2026-12-09 08:54:15",
+      "value": 104.7714,
+      "change": 0.0387,
+      "pct": 0.04,
+      "as_of": "2026-12-09 15:49:30",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -383,8 +383,8 @@
         {
           "name": "新浪外汇行情",
           "url": "https://finance.sina.com.cn/forex/",
-          "value": 104.7813,
-          "as_of": "2026-12-09 08:54:15"
+          "value": 104.7714,
+          "as_of": "2026-12-09 15:49:30"
         }
       ],
       "cross_check": {
@@ -399,10 +399,10 @@
       "category": "commodities",
       "unit": "美元/盎司",
       "decimals": 2,
-      "value": 3770.26,
-      "change": 11.6,
-      "pct": 0.31,
-      "as_of": "2026-12-09 08:54:00",
+      "value": 3769.73,
+      "change": 11.07,
+      "pct": 0.29,
+      "as_of": "2026-12-09 15:49:00",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -410,8 +410,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/XAU.shtml",
-          "value": 3770.26,
-          "as_of": "2026-12-09 08:54:00"
+          "value": 3769.73,
+          "as_of": "2026-12-09 15:49:00"
         }
       ],
       "cross_check": {
@@ -426,10 +426,10 @@
       "category": "commodities",
       "unit": "美元/盎司",
       "decimals": 2,
-      "value": 3794.168,
-      "change": -2.932,
-      "pct": -0.08,
-      "as_of": "2026-12-09 08:54:16",
+      "value": 3795.776,
+      "change": -1.324,
+      "pct": -0.03,
+      "as_of": "2026-12-09 15:49:31",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -437,8 +437,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/GC.shtml",
-          "value": 3794.168,
-          "as_of": "2026-12-09 08:54:16"
+          "value": 3795.776,
+          "as_of": "2026-12-09 15:49:31"
         }
       ],
       "cross_check": {
@@ -453,10 +453,10 @@
       "category": "commodities",
       "unit": "美元/桶",
       "decimals": 2,
-      "value": 82.103,
-      "change": -0.187,
-      "pct": -0.23,
-      "as_of": "2026-12-09 08:54:13",
+      "value": 82.721,
+      "change": 0.431,
+      "pct": 0.52,
+      "as_of": "2026-12-09 15:49:30",
       "sparkline": [
         99.64,
         91.73,
@@ -485,8 +485,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/CL.shtml",
-          "value": 82.103,
-          "as_of": "2026-12-09 08:54:13"
+          "value": 82.721,
+          "as_of": "2026-12-09 15:49:30"
         },
         {
           "name": "FRED (美联储圣路易斯分行)",
@@ -497,9 +497,9 @@
       ],
       "cross_check": {
         "status": "conflict",
-        "diff_pct": 5.623,
+        "diff_pct": 4.834,
         "tolerance_pct": 4.0,
-        "detail": "双源偏差 5.62% 超出阈值 4.0%（可能因收盘/结算时点不同）"
+        "detail": "双源偏差 4.83% 超出阈值 4.0%（可能因收盘/结算时点不同）"
       },
       "note": "新浪实时期货 vs FRED 官方现货收盘对照（容差 4%）"
     },
@@ -509,10 +509,10 @@
       "category": "commodities",
       "unit": "美元/桶",
       "decimals": 2,
-      "value": 90.776,
-      "change": 0.886,
-      "pct": 0.99,
-      "as_of": "2026-12-09 07:00:00",
+      "value": 91.145,
+      "change": 0.395,
+      "pct": 0.44,
+      "as_of": "2026-12-09 15:49:28",
       "sparkline": [
         91.84,
         97.96,
@@ -541,8 +541,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/OIL.shtml",
-          "value": 90.776,
-          "as_of": "2026-12-09 07:00:00"
+          "value": 91.145,
+          "as_of": "2026-12-09 15:49:28"
         },
         {
           "name": "FRED (美联储圣路易斯分行)",
@@ -553,9 +553,9 @@
       ],
       "cross_check": {
         "status": "conflict",
-        "diff_pct": 8.267,
+        "diff_pct": 7.828,
         "tolerance_pct": 4.0,
-        "detail": "双源偏差 8.27% 超出阈值 4.0%（可能因收盘/结算时点不同）"
+        "detail": "双源偏差 7.83% 超出阈值 4.0%（可能因收盘/结算时点不同）"
       },
       "note": "新浪实时期货 vs FRED 官方现货收盘对照（容差 4%）"
     },
@@ -565,10 +565,10 @@
       "category": "commodities",
       "unit": "美分/磅",
       "decimals": 2,
-      "value": 557.226,
-      "change": -0.824,
-      "pct": -0.15,
-      "as_of": "2026-12-09 08:54:16",
+      "value": 562.904,
+      "change": 4.854,
+      "pct": 0.87,
+      "as_of": "2026-12-09 15:49:29",
       "sparkline": null,
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -576,8 +576,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/HG.shtml",
-          "value": 557.226,
-          "as_of": "2026-12-09 08:54:16"
+          "value": 562.904,
+          "as_of": "2026-12-09 15:49:29"
         }
       ],
       "cross_check": {
@@ -592,10 +592,10 @@
       "category": "commodities",
       "unit": "美元",
       "decimals": 0,
-      "value": 47497.3,
-      "change": 203.5,
-      "pct": 0.43,
-      "as_of": "2026-12-09 08:54",
+      "value": 48220.8,
+      "change": 927.0,
+      "pct": 1.96,
+      "as_of": "2026-12-09 15:49",
       "sparkline": null,
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -603,19 +603,19 @@
         {
           "name": "Kraken 现货交易所",
           "url": "https://www.kraken.com/prices/bitcoin",
-          "value": 47497.3,
-          "as_of": "2026-12-09 08:54"
+          "value": 48220.8,
+          "as_of": "2026-12-09 15:49"
         },
         {
           "name": "CoinGecko 聚合行情",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "value": 47509.0,
-          "as_of": "2026-12-09 08:54"
+          "value": 48212.0,
+          "as_of": "2026-12-09 15:49"
         }
       ],
       "cross_check": {
         "status": "matched",
-        "diff_pct": 0.025,
+        "diff_pct": 0.018,
         "tolerance_pct": 1.5,
         "detail": "双源偏差 0.02%（阈值 ≤ 1.5%）"
       },
@@ -935,17 +935,17 @@
       "category": "cn_macro",
       "unit": "%",
       "decimals": 1,
-      "value": 0.7,
-      "change": -0.2,
+      "value": 0.6,
+      "change": -0.1,
       "pct": null,
-      "as_of": "2026年10月份",
+      "as_of": "2026年11月份",
       "sparkline": [
-        1.2,
         1.0,
         0.5,
         0.8,
         0.9,
-        0.7
+        0.7,
+        0.6
       ],
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -953,8 +953,8 @@
         {
           "name": "国家统计局/央行（东方财富数据中心镜像）",
           "url": "https://data.stats.gov.cn/",
-          "value": 0.7,
-          "as_of": "2026年10月份"
+          "value": 0.6,
+          "as_of": "2026年11月份"
         }
       ],
       "cross_check": {
@@ -1101,76 +1101,88 @@
     }
   ],
   "national_team_etfs": {
-    "total_amount_yi": 165.58,
-    "up_count": 6,
+    "total_amount_yi": 128.57,
+    "up_count": 1,
     "total_count": 6,
-    "as_of": "2026-12-08 16:14",
+    "as_of": "2026-12-09 15:49",
     "note": "中央汇金常用核心宽基 ETF 成交额汇总（交易所行情直连，大额放量常对应护盘/调仓窗口）",
     "items": [
       {
         "code": "510300",
         "name": "沪深300ETF（华泰柏瑞）",
-        "price": 4.088,
-        "pct": 0.62,
-        "amount_yi": 35.04,
-        "as_of": "2026-12-08 16:14",
+        "price": 4.069,
+        "pct": -0.46,
+        "amount_yi": 21.02,
+        "as_of": "2026-12-09 15:49",
         "url": "https://gu.qq.com/sh510300"
       },
       {
         "code": "510310",
         "name": "沪深300ETF（易方达）",
-        "price": 3.975,
-        "pct": 0.66,
-        "amount_yi": 13.05,
-        "as_of": "2026-12-08 16:14",
+        "price": 3.954,
+        "pct": -0.53,
+        "amount_yi": 4.97,
+        "as_of": "2026-12-09 15:49",
         "url": "https://gu.qq.com/sh510310"
       },
       {
         "code": "159919",
         "name": "沪深300ETF（嘉实）",
-        "price": 4.27,
-        "pct": 0.64,
-        "amount_yi": 6.09,
-        "as_of": "2026-12-08 16:14",
+        "price": 4.248,
+        "pct": -0.52,
+        "amount_yi": 4.56,
+        "as_of": "2026-12-09 15:48",
         "url": "https://gu.qq.com/sz159919"
       },
       {
         "code": "510050",
         "name": "上证50ETF（华夏）",
-        "price": 2.887,
-        "pct": 0.1,
-        "amount_yi": 24.41,
-        "as_of": "2026-12-08 16:14",
+        "price": 2.891,
+        "pct": 0.14,
+        "amount_yi": 13.01,
+        "as_of": "2026-12-09 15:49",
         "url": "https://gu.qq.com/sh510050"
       },
       {
         "code": "510500",
         "name": "中证500ETF（南方）",
-        "price": 6.559,
-        "pct": 2.76,
-        "amount_yi": 32.52,
-        "as_of": "2026-12-08 16:14",
+        "price": 6.532,
+        "pct": -0.41,
+        "amount_yi": 31.75,
+        "as_of": "2026-12-09 15:49",
         "url": "https://gu.qq.com/sh510500"
       },
       {
         "code": "512100",
         "name": "中证1000ETF（南方）",
-        "price": 2.515,
-        "pct": 3.5,
-        "amount_yi": 54.47,
-        "as_of": "2026-12-08 16:14",
+        "price": 2.491,
+        "pct": -0.95,
+        "amount_yi": 53.26,
+        "as_of": "2026-12-09 15:49",
         "url": "https://gu.qq.com/sh512100"
       }
     ]
   },
   "announcements": [
     {
+      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "agency": "CNBC 全球宏观",
+      "country": "GLOBAL",
+      "tier": "media",
+      "tier_label": "权威媒体",
+      "published_at": "2026-12-09 11:15",
+      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "tags": [
+        "货币与利率"
+      ]
+    },
+    {
       "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
       "agency": "CNBC 全球宏观",
       "country": "GLOBAL",
       "tier": "media",
       "tier_label": "权威媒体",
-      "published_at": "2026-12-09 07:41",
+      "published_at": "2026-12-09 10:19",
       "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
       "tags": [
         "综合要情"
@@ -1184,6 +1196,30 @@
       "tier_label": "权威媒体",
       "published_at": "2026-12-09 00:05",
       "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "tags": [
+        "综合要情"
+      ]
+    },
+    {
+      "title": "2026年11月份居民消费价格同比上涨0.6%",
+      "agency": "国家统计局 (NBS)",
+      "country": "CN",
+      "tier": "official",
+      "tier_label": "官方一手",
+      "published_at": "2026-12-09",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+      "tags": [
+        "宏观增长"
+      ]
+    },
+    {
+      "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+      "agency": "国家统计局 (NBS)",
+      "country": "CN",
+      "tier": "official",
+      "tier_label": "官方一手",
+      "published_at": "2026-12-09",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
       "tags": [
         "综合要情"
       ]
@@ -1295,18 +1331,6 @@
       "tags": [
         "货币与利率",
         "金融监管"
-      ]
-    },
-    {
-      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-      "agency": "CNBC 全球宏观",
-      "country": "GLOBAL",
-      "tier": "media",
-      "tier_label": "权威媒体",
-      "published_at": "2026-12-04 21:57",
-      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-      "tags": [
-        "宏观增长"
       ]
     },
     {
@@ -1433,18 +1457,6 @@
       ]
     },
     {
-      "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
-      "agency": "国家统计局 (NBS)",
-      "country": "CN",
-      "tier": "official",
-      "tier_label": "官方一手",
-      "published_at": "2026-11-27",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
-      "tags": [
-        "综合要情"
-      ]
-    },
-    {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "agency": "美联储 (Federal Reserve)",
       "country": "US",
@@ -1454,18 +1466,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "tags": [
         "货币与利率"
-      ]
-    },
-    {
-      "title": "2026年11月中旬流通领域重要生产资料市场价格变动情况",
-      "agency": "国家统计局 (NBS)",
-      "country": "CN",
-      "tier": "official",
-      "tier_label": "官方一手",
-      "published_at": "2026-11-23",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
-      "tags": [
-        "综合要情"
       ]
     },
     {
@@ -1528,7 +1528,7 @@
       "formula": "费雪交易方程式：M × V = P × Y（货币量 × 流通速度 = 物价 × 实际产出）",
       "point": "M2 包含流通中现金与各类存款。但货币多不等于马上通胀——如果居民和企业把钱存在定期账户里不消费、不投资，货币流通速度 V 下降，宽货币就难以转化为物价上涨。",
       "line": "央行投放基础货币 → 商业银行放贷派生 M2 → 若实体信心不足导致资金定期化（V 偏低）→ CPI 低位徘徊；当财政发力或预期改善带动 V 回升，企业盈利才会明显修复。",
-      "today_analysis": "国内最新 M2 同比增速为 7.1%（口径 2026年10月份），同期 CPI 同比 0.7%，制造业 PMI 49.4，上证指数报 3,639.59。这是观察“宽货币能否向实体需求有效传导”的核心对照组。",
+      "today_analysis": "国内最新 M2 同比增速为 7.1%（口径 2026年10月份），同期 CPI 同比 0.6%，制造业 PMI 49.4，上证指数报 3,635.07。这是观察“宽货币能否向实体需求有效传导”的核心对照组。",
       "watch_signal": "持续跟踪 CPI 同比能否温和回升，以及社融、PMI 订单分项是否同步改善。",
       "related_metrics": [
         "cn_m2_basic_currency_same",
@@ -1538,17 +1538,17 @@
       ],
       "related_news": [
         {
-          "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+          "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
           "agency": "CNBC 全球宏观",
-          "published_at": "2026-12-08 22:32",
-          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+          "published_at": "2026-12-09 11:15",
+          "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
           "tier_label": "权威媒体"
         },
         {
-          "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
-          "agency": "中国人民银行 (PBOC)",
-          "published_at": "2026-12-08 19:27",
-          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120819273095979/index.html",
+          "title": "2026年11月份居民消费价格同比上涨0.6%",
+          "agency": "国家统计局 (NBS)",
+          "published_at": "2026-12-09",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
           "tier_label": "官方一手"
         }
       ]
@@ -1561,7 +1561,7 @@
         "formula": "名义利率 ≈ 实际利率（TIPS） + 盈亏平衡通胀预期（Breakeven）",
         "point": "实际利率是扣除通胀预期后的真实资金回报率（市场常用美国 10 年期 TIPS 收益率衡量）。黄金本身不产生利息，持有黄金的“机会成本”就是无风险实际利率。",
         "line": "实际利率上升 → 持有生息美债的真实回报变高 → 无息资产黄金承压；反之实际利率下行或降息预期升温 → 黄金估值抬升。但若避险情绪或央行购金占主导，金价也可能与实际利率短期脱钩。",
-        "today_analysis": "今日 FRED 官方数据：美国 10Y 名义国债收益率 5.01%，10Y TIPS 实际利率 2.89%，10Y 通胀预期 2.13%。同期伦敦现货黄金报 3,770.26 美元/盎司，美元指数 DXY 报 104.78。观察金价在当前实际利率水平下的韧性，是判断“情绪反弹”还是“趋势定价切换”的关键。",
+        "today_analysis": "今日 FRED 官方数据：美国 10Y 名义国债收益率 5.01%，10Y TIPS 实际利率 2.89%，10Y 通胀预期 2.13%。同期伦敦现货黄金报 3,769.73 美元/盎司，美元指数 DXY 报 104.77。观察金价在当前实际利率水平下的韧性，是判断“情绪反弹”还是“趋势定价切换”的关键。",
         "watch_signal": "重点跟踪未来 1–2 周 10Y TIPS 能否回落，以及美联储货币政策声明对利率路径的措辞变化。",
         "related_metrics": [
           "tips10y",
@@ -1572,17 +1572,17 @@
         ],
         "related_news": [
           {
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+            "agency": "CNBC 全球宏观",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+            "tier_label": "权威媒体"
+          },
+          {
             "title": "Peterson: Why this could be the last boring Fed meeting",
             "agency": "CNBC 全球宏观",
             "published_at": "2026-12-09 00:05",
             "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-            "tier_label": "权威媒体"
-          },
-          {
-            "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-08 22:32",
-            "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
             "tier_label": "权威媒体"
           }
         ]
@@ -1604,17 +1604,17 @@
         ],
         "related_news": [
           {
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+            "agency": "CNBC 全球宏观",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+            "tier_label": "权威媒体"
+          },
+          {
             "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
             "agency": "美联储 (Federal Reserve)",
             "published_at": "2026-11-25 03:00",
             "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-            "tier_label": "官方一手"
-          },
-          {
-            "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-            "agency": "美联储 (Federal Reserve)",
-            "published_at": "2026-11-19 03:00",
-            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
             "tier_label": "官方一手"
           }
         ]
@@ -1626,7 +1626,7 @@
         "formula": "盈亏平衡通胀率（T10YIE） = 10Y 名义美债 − 10Y TIPS 实际利率",
         "point": "费雪效应指出名义利率包含“实际回报”和“通胀补偿”两部分。用同期限普通国债减去通胀保值债券（TIPS）收益率，就得到真金白银交易出来的未来 10 年平均通胀预期。",
         "line": "油价飙升或关税预期升温 → Breakeven 走高 → 若高于美联储 2% 目标过多，央行不敢轻易降息 → 利率高位停留更久（Higher for Longer）。",
-        "today_analysis": "今日 FRED 官方序列显示，美国 10Y 通胀预期（T10YIE）为 2.13%，对比 10Y 名义 5.01% 与 TIPS 2.89%，同期 WTI 原油报 82.10 美元/桶。这一指标比民意调查更及时，能直接检验市场对通胀黏性的真实定价。",
+        "today_analysis": "今日 FRED 官方序列显示，美国 10Y 通胀预期（T10YIE）为 2.13%，对比 10Y 名义 5.01% 与 TIPS 2.89%，同期 WTI 原油报 82.72 美元/桶。这一指标比民意调查更及时，能直接检验市场对通胀黏性的真实定价。",
         "watch_signal": "若 T10YIE 突破 2.4%–2.5% 区间，往往意味着市场开始担忧二次通胀。",
         "related_metrics": [
           "t10yie",
@@ -1636,17 +1636,17 @@
         ],
         "related_news": [
           {
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+            "agency": "CNBC 全球宏观",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+            "tier_label": "权威媒体"
+          },
+          {
             "title": "Peterson: Why this could be the last boring Fed meeting",
             "agency": "CNBC 全球宏观",
             "published_at": "2026-12-09 00:05",
             "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-            "tier_label": "权威媒体"
-          },
-          {
-            "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-08 22:32",
-            "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
             "tier_label": "权威媒体"
           }
         ]
@@ -1658,7 +1658,7 @@
         "formula": "合意政策利率 = 中性实际利率 + 通胀 + 0.5×(通胀缺口) + 0.5×(产出/就业缺口)",
         "point": "美联储拥有“充分就业 + 物价稳定（2%通胀）”双重使命。泰勒规则把央行决策量化成公式：通胀越高于目标、经济越过热，政策利率就越应该高于中性水平。",
         "line": "非农就业或 CPI 超预期走强 → 泰勒规则隐含利率上移 → 2Y 美债迅速上行 → 美元指数走强、风险资产承压；反之就业显著降温则打开降息空间。",
-        "today_analysis": "当前美国 2Y 国债收益率报 4.79%，10Y 通胀预期 2.13%，美元指数 DXY 报 104.78。2Y 国债是市场对未来两年联邦基金利率路径最灵敏的投票器。",
+        "today_analysis": "当前美国 2Y 国债收益率报 4.79%，10Y 通胀预期 2.13%，美元指数 DXY 报 104.77。2Y 国债是市场对未来两年联邦基金利率路径最灵敏的投票器。",
         "watch_signal": "每月首个周五的 BLS 非农就业数据与月度 CPI 是触发 2Y 美债重定价的两大核心锚。",
         "related_metrics": [
           "us2y",
@@ -1675,11 +1675,11 @@
             "tier_label": "权威媒体"
           },
           {
-            "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-04 21:57",
-            "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-            "tier_label": "权威媒体"
+            "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+            "agency": "美联储 (Federal Reserve)",
+            "published_at": "2026-11-25 03:00",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+            "tier_label": "官方一手"
           }
         ]
       },
@@ -1690,7 +1690,7 @@
         "formula": "央行扩表（买债）→ 投放准备金流动性；央行缩表（到期不续）→ 回收市场流动性",
         "point": "当政策利率降到接近 0 时，央行直接下场买长债压低长端利率，称为 QE；经济过热或通胀高企时，让到期国债不再续作以回收美元流动性，称为 QT。",
         "line": "QT 推进 → 银行体系准备金下降 → 市场边际流动性收紧 → 高估值科技股与加密资产对流动性收缩最为敏感；一旦央行放缓或停止 QT，风险偏好往往率先修复。",
-        "today_analysis": "观察高流动性敏感资产的今日快照：纳斯达克综合报 24,026.10，比特币 BTC 报 47,497 美元，VIX 报 23.26，美国 10Y 收益率报 5.01%。",
+        "today_analysis": "观察高流动性敏感资产的今日快照：纳斯达克综合报 24,026.10，比特币 BTC 报 48,221 美元，VIX 报 23.26，美国 10Y 收益率报 5.01%。",
         "watch_signal": "关注美联储 FOMC 声明中关于“资产负债表缩减节奏（Balance Sheet Runoff）”的任何措辞调整。",
         "related_metrics": [
           "us10y",
@@ -1732,17 +1732,17 @@
         ],
         "related_news": [
           {
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+            "agency": "CNBC 全球宏观",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+            "tier_label": "权威媒体"
+          },
+          {
             "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
             "agency": "美联储 (Federal Reserve)",
             "published_at": "2026-11-25 03:00",
             "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-            "tier_label": "官方一手"
-          },
-          {
-            "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-            "agency": "美联储 (Federal Reserve)",
-            "published_at": "2026-11-19 03:00",
-            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
             "tier_label": "官方一手"
           }
         ]
@@ -1786,7 +1786,7 @@
         "formula": "股票内在价值 = Σ [ 未来现金流 ÷ (1 + 无风险利率 + 风险溢价)^t ]",
         "point": "科技与成长股的大部分盈利兑现在遥远的未来（久期长）。在现金流折现（DCF）模型中，10Y 美债收益率作为全球无风险利率基准位于分母端。",
         "line": "10Y 美债收益率快速飙升 → 折现率抬高 → 远期盈利折现价值缩水 → 纳斯达克与港股恒生科技等高估值成长板块承压；反之利率回落时成长股弹性最大。",
-        "today_analysis": "今日美国 10Y 收益率报 5.01%，纳斯达克综合报 24,026.10，恒生科技报 3,548.75，标普 500 报 7,257.08。港股因联系汇率制，受美债分母端传导尤为直接。",
+        "today_analysis": "今日美国 10Y 收益率报 5.01%，纳斯达克综合报 24,026.10，恒生科技报 3,518.88，标普 500 报 7,257.08。港股因联系汇率制，受美债分母端传导尤为直接。",
         "watch_signal": "当 10Y 美债单周波动超过 15–20bp 时，重点观察纳指与恒生科技的估值弹性反应。",
         "related_metrics": [
           "us10y",
@@ -1796,17 +1796,17 @@
         ],
         "related_news": [
           {
-            "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-09 07:41",
-            "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
             "tier_label": "权威媒体"
           },
           {
-            "title": "Peterson: Why this could be the last boring Fed meeting",
+            "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-09 00:05",
-            "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+            "published_at": "2026-12-09 10:19",
+            "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
             "tier_label": "权威媒体"
           }
         ]
@@ -1818,7 +1818,7 @@
         "formula": "LPR = 央行主要政策利率（7天逆回购） + 商业银行报价加点",
         "point": "LPR（贷款市场报价利率）是中国贷款定价的锚：1 年期主要影响企业流动资金与消费贷，5 年期以上主要对应房贷与中长期贷款。",
         "line": "央行降息或降准 → 银行负债成本下降 → LPR 下调 → 居民月供与企业财务费用减轻 → 刺激信贷与消费投资。若银行净息差承压，政策向 LPR 的传导会出现时滞。",
-        "today_analysis": "最新中国 1 年期 LPR 为 3.00%，5 年期以上 LPR 为 3.50%（口径 2026-11-20）。对比同期 CPI 同比 0.7% 与制造业 PMI 49.4，低通胀环境下实际融资成本（LPR − CPI）的变化是政策观察重点。",
+        "today_analysis": "最新中国 1 年期 LPR 为 3.00%，5 年期以上 LPR 为 3.50%（口径 2026-11-20）。对比同期 CPI 同比 0.6% 与制造业 PMI 49.4，低通胀环境下实际融资成本（LPR − CPI）的变化是政策观察重点。",
         "watch_signal": "每月 20 日 09:00 关注 CFETS 公布的 LPR 报价，以及央行此前公开市场操作利率是否先行调整。",
         "related_metrics": [
           "cn_lpr_lpr1y",
@@ -1828,18 +1828,18 @@
         ],
         "related_news": [
           {
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+            "agency": "CNBC 全球宏观",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+            "tier_label": "权威媒体"
+          },
+          {
             "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
             "agency": "CNBC 全球宏观",
             "published_at": "2026-12-08 22:32",
             "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
             "tier_label": "权威媒体"
-          },
-          {
-            "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
-            "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-08 19:27",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120819273095979/index.html",
-            "tier_label": "官方一手"
           }
         ]
       },
@@ -1850,7 +1850,7 @@
         "formula": "费雪交易方程式：M × V = P × Y（货币量 × 流通速度 = 物价 × 实际产出）",
         "point": "M2 包含流通中现金与各类存款。但货币多不等于马上通胀——如果居民和企业把钱存在定期账户里不消费、不投资，货币流通速度 V 下降，宽货币就难以转化为物价上涨。",
         "line": "央行投放基础货币 → 商业银行放贷派生 M2 → 若实体信心不足导致资金定期化（V 偏低）→ CPI 低位徘徊；当财政发力或预期改善带动 V 回升，企业盈利才会明显修复。",
-        "today_analysis": "国内最新 M2 同比增速为 7.1%（口径 2026年10月份），同期 CPI 同比 0.7%，制造业 PMI 49.4，上证指数报 3,639.59。这是观察“宽货币能否向实体需求有效传导”的核心对照组。",
+        "today_analysis": "国内最新 M2 同比增速为 7.1%（口径 2026年10月份），同期 CPI 同比 0.6%，制造业 PMI 49.4，上证指数报 3,635.07。这是观察“宽货币能否向实体需求有效传导”的核心对照组。",
         "watch_signal": "持续跟踪 CPI 同比能否温和回升，以及社融、PMI 订单分项是否同步改善。",
         "related_metrics": [
           "cn_m2_basic_currency_same",
@@ -1860,17 +1860,17 @@
         ],
         "related_news": [
           {
-            "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-08 22:32",
-            "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
             "tier_label": "权威媒体"
           },
           {
-            "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
-            "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-08 19:27",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120819273095979/index.html",
+            "title": "2026年11月份居民消费价格同比上涨0.6%",
+            "agency": "国家统计局 (NBS)",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
             "tier_label": "官方一手"
           }
         ]
@@ -1882,7 +1882,7 @@
         "formula": "广义货币 M2 = 基础货币（B） × 货币乘数（m）",
         "point": "商业银行吸收 100 元存款，必须按比例把一部分上交央行锁起来（法定准备金），剩下的才能放贷。降准就是调低这个锁定比例，让银行手里立刻多出可贷资金并放大货币乘数。",
         "line": "央行宣布降准 → 释放长期低成本流动性、缓解银行息差压力 → 配合政府债发行与信贷投放 → 短期往往提振银行、券商及顺周期板块情绪。",
-        "today_analysis": "当前中国 M2 同比 7.1%，1Y/5Y LPR 分别为 3.00%/3.50%，沪深 300 报 4,013.84。降准属于“总量型数量工具”，通常与公开市场投放配合使用。",
+        "today_analysis": "当前中国 M2 同比 7.1%，1Y/5Y LPR 分别为 3.00%/3.50%，沪深 300 报 3,995.85。降准属于“总量型数量工具”，通常与公开市场投放配合使用。",
         "watch_signal": "关注央行行长或货币政策委员会例会公告中是否出现“择机降准降息”或“保持流动性充裕”等表述。",
         "related_metrics": [
           "cn_m2_basic_currency_same",
@@ -1892,18 +1892,18 @@
         ],
         "related_news": [
           {
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+            "agency": "CNBC 全球宏观",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+            "tier_label": "权威媒体"
+          },
+          {
             "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
             "agency": "CNBC 全球宏观",
             "published_at": "2026-12-08 22:32",
             "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
             "tier_label": "权威媒体"
-          },
-          {
-            "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
-            "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-08 19:27",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120819273095979/index.html",
-            "tier_label": "官方一手"
           }
         ]
       },
@@ -1914,7 +1914,7 @@
         "formula": "银行间短期利率（DR007）围绕 7 天逆回购利率波动",
         "point": "央行每天早上 09:00 通过 7 天逆回购（向银行借出短期钱）吞吐流动性，就像城市供水系统的日调节阀；MLF/买断式逆回购则负责中期流动性供给。",
         "line": "季末/税期资金偏紧 → 央行加大逆回购净投放 → 压平 DR007 波动、稳住债市；若 7 天逆回购利率本身下调，则是明确的“降息”政策信号，随后通常会传导至 LPR。",
-        "today_analysis": "国内 1Y LPR 当前报 3.00%，5Y LPR 报 3.50%，离岸人民币 USDCNH 报 6.6736。央行在调节短期流动性时，也需兼顾汇率平稳与防资金空转。",
+        "today_analysis": "国内 1Y LPR 当前报 3.00%，5Y LPR 报 3.50%，离岸人民币 USDCNH 报 6.6772。央行在调节短期流动性时，也需兼顾汇率平稳与防资金空转。",
         "watch_signal": "每个交易日 09:00 央行官网公开市场业务交易公告是观察国内资金面松紧的第一窗口。",
         "related_metrics": [
           "cn_lpr_lpr1y",
@@ -1923,18 +1923,18 @@
         ],
         "related_news": [
           {
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+            "agency": "CNBC 全球宏观",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+            "tier_label": "权威媒体"
+          },
+          {
             "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
             "agency": "CNBC 全球宏观",
             "published_at": "2026-12-08 22:32",
             "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
             "tier_label": "权威媒体"
-          },
-          {
-            "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
-            "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-08 19:27",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120819273095979/index.html",
-            "tier_label": "官方一手"
           }
         ]
       },
@@ -1945,7 +1945,7 @@
         "formula": "信用脉冲 = 新增信贷（社融增量）占 GDP 比重的变化量",
         "point": "经济增长看的是“新增支出”，而新增支出高度依赖“新增借贷”。哪怕信贷总量还在增长，只要新增速度放缓，经济体感也会偏冷；反之只要新增信用触底反弹，风险资产往往提前拐头。",
         "line": "政府债加速发行 + 企业中长期贷款回暖 → 信用脉冲触底回升 → 领先制造业 PMI 与企业盈利 1–2 个季度 → A 股与港股盈利预期改善。",
-        "today_analysis": "当前中国制造业 PMI 为 49.4，GDP 累计同比 4.6%，M2 同比 7.1%，上证指数 3,639.59、恒生指数 22,552.78。",
+        "today_analysis": "当前中国制造业 PMI 为 49.4，GDP 累计同比 4.6%，M2 同比 7.1%，上证指数 3,635.07、恒生指数 22,422.78。",
         "watch_signal": "每月 10–15 日关注央行公布的社融结构，重点看“居民中长期贷款”与“企业中长期贷款”占比。",
         "related_metrics": [
           "cn_pmi_make_index",
@@ -1955,17 +1955,17 @@
         ],
         "related_news": [
           {
-            "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
-            "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-08 19:27",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120819273095979/index.html",
+            "title": "2026年11月份居民消费价格同比上涨0.6%",
+            "agency": "国家统计局 (NBS)",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议",
-            "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-05 15:58",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120515584864543/index.html",
+            "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+            "agency": "国家统计局 (NBS)",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
             "tier_label": "官方一手"
           }
         ]
@@ -1977,7 +1977,7 @@
         "formula": "M1–M2 剪刀差 = M1 同比增速 − M2 同比增速",
         "point": "M1 主要是现金和活期存款（随时准备拿去发工资、买原料、投资），M2 还包含定期存款。剪刀差走负（M1 远低于 M2）说明资金都在定存里沉淀；剪刀差收窄或转正说明企业开始把钱转成活期准备扩张。",
         "line": "M1–M2 剪刀差持续向上修复 → 实体交易活跃度提升 → 往往与 A 股顺周期、消费板块及 PPI 见底高度共振。",
-        "today_analysis": "最新 M2 同比 7.1%，CPI 同比 0.7%，沪深 300 报 4,013.84。把货币增速与物价、PMI（49.4）放在一起看，可以避免被单一总量指标误导。",
+        "today_analysis": "最新 M2 同比 7.1%，CPI 同比 0.6%，沪深 300 报 3,995.85。把货币增速与物价、PMI（49.4）放在一起看，可以避免被单一总量指标误导。",
         "watch_signal": "观察未来几个月的金融数据中，活期存款增速是否随财政与消费政策发力而抬头。",
         "related_metrics": [
           "cn_m2_basic_currency_same",
@@ -1986,17 +1986,17 @@
         ],
         "related_news": [
           {
-            "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-08 22:32",
-            "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
             "tier_label": "权威媒体"
           },
           {
-            "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
-            "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-08 19:27",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120819273095979/index.html",
+            "title": "2026年11月份居民消费价格同比上涨0.6%",
+            "agency": "国家统计局 (NBS)",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
             "tier_label": "官方一手"
           }
         ]
@@ -2008,7 +2008,7 @@
         "formula": "流动性危机 ≠ 资不抵债，但挤兑会把流动性危机变成系统性危机",
         "point": "银行天然存在“借短贷长”的期限错配。当市场恐慌引发挤兑时，只有央行能无上限提供紧急流动性充当“最后贷款人”，防止单个机构风险演变成系统性金融危机。",
         "line": "金融稳定评估与宏观审慎监管 → 提前处置中小金融机构、地产或影子银行风险 → 降低尾部恐慌概率 → 稳定权益市场估值中枢。",
-        "today_analysis": "今日 VIX 报 23.26，上证指数 3,639.59，恒生指数 22,552.78。判断金融体系健康度应直接查阅央行《中国金融稳定报告》及美联储监管公告，而非轻信市场传闻。",
+        "today_analysis": "今日 VIX 报 23.26，上证指数 3,635.07，恒生指数 22,422.78。判断金融体系健康度应直接查阅央行《中国金融稳定报告》及美联储监管公告，而非轻信市场传闻。",
         "watch_signal": "留意中国人民银行与美联储关于银行资本充足率、存款保险及金融稳定的官方发布。",
         "related_metrics": [
           "vix",
@@ -2039,7 +2039,7 @@
         "formula": "货币政策独立性 + 汇率稳定 + 资本自由流动，三者不可兼得",
         "point": "一个经济体不可能同时拥有完全独立的货币政策、固定汇率和完全自由的跨境资本流动。中美利差扩大时，汇率往往成为吸收外部冲击的“减压阀”。",
         "line": "美债收益率走高 / DXY 走强 → 中美利差走阔 → USDCNH 上行（人民币承压）→ 央行通过中间价逆周期调节或离岸央票稳汇率，同时平衡国内降息空间。",
-        "today_analysis": "今日离岸人民币 USDCNH 报 6.6736，美元指数 DXY 报 104.78，美国 10Y 国债收益率报 5.01%，恒生科技报 3,548.75。",
+        "today_analysis": "今日离岸人民币 USDCNH 报 6.6772，美元指数 DXY 报 104.77，美国 10Y 国债收益率报 5.01%，恒生科技报 3,518.88。",
         "watch_signal": "同时盯住 DXY 强弱、每日 09:15 人民币中间价偏离度以及美方贸易公告。",
         "related_metrics": [
           "usdcnh",
@@ -2071,7 +2071,7 @@
         "formula": "美元强 = 左端（全球避险潮） ∪ 右端（美国经济一枝独秀）；美元弱 = 中间（全球同步温和复苏）",
         "point": "美元同时具备“全球头号避险货币”和“高息增长资产”双重身份，所以 DXY 走势像一张笑脸：全球恐慌时涨，美国经济独强时也涨，只有全球非美经济同步复苏时美元才明显走弱。",
         "line": "DXY 持续走强 → 以美元计价的黄金、原油、铜承受汇率折算压力，新兴市场资金外流；DXY 转弱 → 港股、A 股外资回流与大宗商品往往迎来顺风。",
-        "today_analysis": "今日美元指数 DXY 报 104.78，VIX 报 23.26，伦敦现货金报 3,770.26 美元/盎司，离岸人民币 USDCNH 报 6.6736。",
+        "today_analysis": "今日美元指数 DXY 报 104.77，VIX 报 23.26，伦敦现货金报 3,769.73 美元/盎司，离岸人民币 USDCNH 报 6.6772。",
         "watch_signal": "结合 VIX 与美债收益率，判断当前 DXY 变动属于微笑曲线的“避险端”还是“增长/利差端”。",
         "related_metrics": [
           "dxy",
@@ -2081,17 +2081,17 @@
         ],
         "related_news": [
           {
-            "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-09 07:41",
-            "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
             "tier_label": "权威媒体"
           },
           {
-            "title": "Peterson: Why this could be the last boring Fed meeting",
+            "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-09 00:05",
-            "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+            "published_at": "2026-12-09 10:19",
+            "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
             "tier_label": "权威媒体"
           }
         ]
@@ -2103,7 +2103,7 @@
         "formula": "远期汇率贴水/升水率 ≈ 本外币无风险利差",
         "point": "如果美元存款利率显著高于人民币利率，资金天然有动力换美元吃高息；但在套期保值锁汇后，远期汇率的升贴水会抹平大部分无风险套利空间，这就是抛补利率平价。",
         "line": "美国 10Y/2Y 收益率上行 → 中美利差倒挂加深 → 外资买国内债券的锁汇成本/收益变化 → 传导至 USDCNH 即期与掉期点。",
-        "today_analysis": "今日美国 10Y 收益率 5.01%、2Y 收益率 4.79%，对比中国 1Y LPR 3.00%，离岸人民币 USDCNH 报 6.6736。",
+        "today_analysis": "今日美国 10Y 收益率 5.01%、2Y 收益率 4.79%，对比中国 1Y LPR 3.00%，离岸人民币 USDCNH 报 6.6772。",
         "watch_signal": "关注美债 2Y 收益率是否见顶回落——一旦美债短端下行，中美利差压力将率先缓解。",
         "related_metrics": [
           "us2y",
@@ -2113,17 +2113,17 @@
         ],
         "related_news": [
           {
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+            "agency": "CNBC 全球宏观",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+            "tier_label": "权威媒体"
+          },
+          {
             "title": "Peterson: Why this could be the last boring Fed meeting",
             "agency": "CNBC 全球宏观",
             "published_at": "2026-12-09 00:05",
             "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-            "tier_label": "权威媒体"
-          },
-          {
-            "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-08 22:32",
-            "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
             "tier_label": "权威媒体"
           }
         ]
@@ -2135,7 +2135,7 @@
         "formula": "套息收益 = 高息资产回报 − 低息货币融资成本 + 汇率变动",
         "point": "对冲基金常借入低息货币（如日元、瑞郎），换成美元去买美股科技股或高息美债。平时每天稳稳吃利差，但一旦低息货币央行意外加息或 VIX 飙升，汇率暴涨会瞬间吞噬全年利息，触发集中平仓。",
         "line": "低息货币急升 / 波动率飙升 → 杠杆资金被迫同步抛售美股、加密、商品换回融资货币 → 出现无差别的跨资产短期暴跌（流动性踩踏）。",
-        "today_analysis": "今日 VIX 报 23.26，纳斯达克 24,026.10，比特币 47,497 美元，DXY 报 104.78。高杠杆套息交易最怕的不是慢跌，而是波动率突然跳升。",
+        "today_analysis": "今日 VIX 报 23.26，纳斯达克 24,026.10，比特币 48,221 美元，DXY 报 104.77。高杠杆套息交易最怕的不是慢跌，而是波动率突然跳升。",
         "watch_signal": "当 VIX 快速拉升至 25 以上且 DXY 与风险资产剧烈联动时，警惕套息盘集中去杠杆。",
         "related_metrics": [
           "vix",
@@ -2145,17 +2145,17 @@
         ],
         "related_news": [
           {
-            "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-09 07:41",
-            "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
             "tier_label": "权威媒体"
           },
           {
-            "title": "Peterson: Why this could be the last boring Fed meeting",
+            "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-09 00:05",
-            "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+            "published_at": "2026-12-09 10:19",
+            "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
             "tier_label": "权威媒体"
           }
         ]
@@ -2167,7 +2167,7 @@
         "formula": "国际收支 = 经常账户（贸易顺逆差） + 资本与金融账户（跨境投资/结汇意愿）",
         "point": "出口赚回来的美元（经常账户顺差）只是汇率供给的一半；如果出口企业选择把美元留在海外吃高息不结汇，或者资本项下外资流出，短期内市场依然会出现美元供不应求。",
         "line": "中美利差高 → 企业结汇意愿下降 → 顺差对汇率的支撑减弱；一旦美联储开启降息或国内资产赚钱效应回升 → 积压的待结汇美元集中回流 → 人民币快速走强。",
-        "today_analysis": "今日离岸人民币 USDCNH 报 6.6736，美元指数 DXY 报 104.78，恒生指数报 22,552.78，上证指数报 3,639.59。",
+        "today_analysis": "今日离岸人民币 USDCNH 报 6.6772，美元指数 DXY 报 104.77，恒生指数报 22,422.78，上证指数报 3,635.07。",
         "watch_signal": "关注国家外汇管理局月度银行结售汇顺逆差数据及外贸出口同比增速。",
         "related_metrics": [
           "usdcnh",
@@ -2199,7 +2199,7 @@
         "formula": "进口商实际成本 = 离岸价 × (1 + 关税税率) × 汇率",
         "point": "加征关税本质上是对跨境商品征税：一方面推高进口国通胀预期，另一方面压缩出口国订单与利润。在浮动汇率下，出口国货币适度贬值往往会部分抵消关税冲击。",
         "line": "美方发布 USTR 关税或 BIS 出口管制公告 → 相关行业估值与汇率瞬时重定价 → 若引发全面贸易战担忧，则推升美国通胀预期并压制全球制造业（铜/航运/科技链）。",
-        "today_analysis": "今日 USDCNH 报 6.6736，COMEX 铜报 557.23 美分/磅，美国 10Y 通胀预期 2.13%。追踪贸易政策最可靠的方式是直接看美国联邦公报（BIS/USTR）一手原文。",
+        "today_analysis": "今日 USDCNH 报 6.6772，COMEX 铜报 562.90 美分/磅，美国 10Y 通胀预期 2.13%。追踪贸易政策最可靠的方式是直接看美国联邦公报（BIS/USTR）一手原文。",
         "watch_signal": "重点核对页面下方美国联邦公报（BIS / USTR）官方原文，不轻信未经证实的“关税小作文”。",
         "related_metrics": [
           "usdcnh",
@@ -2231,7 +2231,7 @@
         "formula": "PMI > 50 表示环比扩张；PMI < 50 表示环比收缩（注意是“环比”而非同比）",
         "point": "PMI 调研企业采购经理的订单、生产、库存和用工情况，是每月最早发布的宏观先行指标。相比综合值，看“新订单 − 产成品库存”更能提前预判企业何时开始补库。",
         "line": "PMI 连续站稳 50 上方且新订单回升 → 制造业进入主动补库 → 工业金属（铜）、顺周期股票与企业盈利弹性放大；反之低于 50 则偏防守与政策博弈。",
-        "today_analysis": "最新官方数据：中国制造业 PMI 为 49.4，非制造业 PMI 为 49.7（口径 2026年11月份），COMEX 铜报 557.23 美分/磅，沪深 300 报 4,013.84。",
+        "today_analysis": "最新官方数据：中国制造业 PMI 为 49.4，非制造业 PMI 为 49.7（口径 2026年11月份），COMEX 铜报 562.90 美分/磅，沪深 300 报 3,995.85。",
         "watch_signal": "每月末 09:30 国家统计局准时公布官方 PMI，重点拆解新订单与新出口订单分项。",
         "related_metrics": [
           "cn_pmi_make_index",
@@ -2241,18 +2241,18 @@
         ],
         "related_news": [
           {
-            "title": "AI is changing the labor market — even if it’s not killing jobs",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-06 23:06",
-            "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-            "tier_label": "权威媒体"
+            "title": "2026年11月份居民消费价格同比上涨0.6%",
+            "agency": "国家统计局 (NBS)",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+            "tier_label": "官方一手"
           },
           {
-            "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-04 21:57",
-            "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-            "tier_label": "权威媒体"
+            "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+            "agency": "国家统计局 (NBS)",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+            "tier_label": "官方一手"
           }
         ]
       },
@@ -2263,7 +2263,7 @@
         "formula": "菲利普斯曲线：短期内失业率越低，工资与服务通胀压力往往越大",
         "point": "CPI 衡量居民一篮子消费品价格，剔除波动剧烈的食品和能源后称为“核心 CPI”。央行更看重核心服务通胀，因为工资一旦进入“涨薪→涨价”螺旋就极难压回。",
         "line": "通胀过高（美国）→ 倒逼央行维持高利率压需求；通胀过低（中国）→ 居民推迟消费、企业实际债务负担加重，需要财政与货币协同托举内需。",
-        "today_analysis": "今日对照：中国最新 CPI 同比 0.7%（口径 2026年10月份），美国 10Y 市场通胀预期 2.13%，国际油价 WTI 报 82.10 美元/桶。中美当前处于截然不同的通胀象限，这正是两国货币政策分化的根源。",
+        "today_analysis": "今日对照：中国最新 CPI 同比 0.6%（口径 2026年11月份），美国 10Y 市场通胀预期 2.13%，国际油价 WTI 报 82.72 美元/桶。中美当前处于截然不同的通胀象限，这正是两国货币政策分化的根源。",
         "watch_signal": "每月 9–10 日盯中国统计局 CPI/PPI，月中盯美国 BLS 核心 CPI 环比增速。",
         "related_metrics": [
           "cn_cpi_national_same",
@@ -2273,18 +2273,18 @@
         ],
         "related_news": [
           {
-            "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-08 22:32",
-            "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-            "tier_label": "权威媒体"
+            "title": "2026年11月份居民消费价格同比上涨0.6%",
+            "agency": "国家统计局 (NBS)",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+            "tier_label": "官方一手"
           },
           {
-            "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-04 21:57",
-            "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-            "tier_label": "权威媒体"
+            "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+            "agency": "国家统计局 (NBS)",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+            "tier_label": "官方一手"
           }
         ]
       },
@@ -2295,7 +2295,7 @@
         "formula": "衰退（债）→ 复苏（股）→ 过热（商品）→ 滞胀（现金/黄金）",
         "point": "美林时钟把宏观环境按“增长（上/下）× 通胀（上/下）”分成四个象限。投资者最头疼的是“滞胀”（增长停滞+通胀高企），此时股债双杀，抗通胀与避险资产相对占优。",
         "line": "识别当前所处象限 → 增长上+通胀低利好股票；增长下+通胀下利好长债；增长上+通胀上利好原油/铜；增长下+通胀上则需防守并关注黄金与现金。",
-        "today_analysis": "今日跨资产快照：标普 500 7,257.08、美债 10Y 5.01%、WTI 原油 82.10 美元/桶、伦敦金 3,770.26 美元/盎司。把股、债、油、金四者的同向/背离关系放在一起，就能反推市场正在交易哪个象限。",
+        "today_analysis": "今日跨资产快照：标普 500 7,257.08、美债 10Y 5.01%、WTI 原油 82.72 美元/桶、伦敦金 3,769.73 美元/盎司。把股、债、油、金四者的同向/背离关系放在一起，就能反推市场正在交易哪个象限。",
         "watch_signal": "若出现“油价涨 + 美债收益率涨 + 股市跌”组合，说明市场正在定价滞胀担忧。",
         "related_metrics": [
           "usSP500",
@@ -2305,18 +2305,18 @@
         ],
         "related_news": [
           {
-            "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-08 22:32",
-            "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-            "tier_label": "权威媒体"
+            "title": "2026年11月份居民消费价格同比上涨0.6%",
+            "agency": "国家统计局 (NBS)",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+            "tier_label": "官方一手"
           },
           {
-            "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-04 21:57",
-            "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-            "tier_label": "权威媒体"
+            "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+            "agency": "国家统计局 (NBS)",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+            "tier_label": "官方一手"
           }
         ]
       },
@@ -2327,7 +2327,7 @@
         "formula": "铜油比（Copper/Oil）上升 → 偏增长乐观；铜油比下降 → 偏供给通胀/滞胀",
         "point": "铜广泛用于电网、AI 算力中心、建筑与新能源，对工业需求极度敏感，被称为“铜博士”；原油则直接决定运输、化工和全球 CPI 能源分项，易受地缘供给冲击。",
         "line": "油价大涨 → 推升通胀预期、制约降息；铜价走强 → 反映全球制造业补库或电气化需求改善，通常利好顺周期资产。",
-        "today_analysis": "今日大宗快照：WTI 原油 82.10 美元/桶，布伦特原油 90.78 美元/桶，COMEX 铜 557.23 美分/磅，中国制造业 PMI 49.4。",
+        "today_analysis": "今日大宗快照：WTI 原油 82.72 美元/桶，布伦特原油 91.14 美元/桶，COMEX 铜 562.90 美分/磅，中国制造业 PMI 49.4。",
         "watch_signal": "重点观察铜强油弱（良性复苏）还是油强铜弱（滞胀压力），以及布伦特与 WTI 的价差变化。",
         "related_metrics": [
           "wti",
@@ -2337,17 +2337,17 @@
         ],
         "related_news": [
           {
-            "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-04 21:57",
-            "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-            "tier_label": "权威媒体"
+            "title": "2026年11月份居民消费价格同比上涨0.6%",
+            "agency": "国家统计局 (NBS)",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+            "tier_label": "官方一手"
           },
           {
-            "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+            "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
             "agency": "国家统计局 (NBS)",
-            "published_at": "2026-12-03",
-            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
             "tier_label": "官方一手"
           }
         ]
@@ -2359,7 +2359,7 @@
         "formula": "名义 GDP 增速 ≈ 实际 GDP 增速 + GDP 平减指数（物价变化）",
         "point": "新闻里常报的是扣除物价后的“实际 GDP 增速”，但上市公司财报里的营收和利润、以及居民工资都是按“名义价格”结算的。如果物价平减指数为负，名义增速就会低于实际增速。",
         "line": "实际 GDP 稳健但 CPI/PPI 偏低 → 企业营收名义增速受压、盈利修复慢；一旦价格水平企稳回升（再通胀）→ 名义 GDP 弹性放大 → 股市 ROE 与盈利预期显著改善。",
-        "today_analysis": "最新官方数据：中国 GDP 累计实际同比 4.6%（口径 2026年第1-3季度），同期 CPI 同比 0.7%，上证指数 3,639.59，沪深 300 4,013.84。",
+        "today_analysis": "最新官方数据：中国 GDP 累计实际同比 4.6%（口径 2026年第1-3季度），同期 CPI 同比 0.6%，上证指数 3,635.07，沪深 300 3,995.85。",
         "watch_signal": "除了看季度 GDP 实际增速，更要关注 CPI 与 PPI 能否同步走出低位带动名义增速回升。",
         "related_metrics": [
           "cn_gdp_sum_same",
@@ -2369,17 +2369,17 @@
         ],
         "related_news": [
           {
-            "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-04 21:57",
-            "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-            "tier_label": "权威媒体"
+            "title": "2026年11月份居民消费价格同比上涨0.6%",
+            "agency": "国家统计局 (NBS)",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+            "tier_label": "官方一手"
           },
           {
-            "title": "中国人民银行行长潘功胜会见有关国际经济组织负责人",
-            "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-03 17:09",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120317095689823/index.html",
+            "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+            "agency": "国家统计局 (NBS)",
+            "published_at": "2026-12-09",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
             "tier_label": "官方一手"
           }
         ]
@@ -2391,7 +2391,7 @@
         "formula": "股票预期回报 = 无风险利率 + 股权风险溢价（ERP）",
         "point": "VIX 由标普 500 期权的隐含波动率算出，反映市场对未来 30 天美股波动幅度的预期。VIX < 15 代表平静乐观，> 20 代表波动放大，> 30 往往进入恐慌抛售区间。",
         "line": "突发冲击 → VIX 飙升 → 风险预算模型自动降仓（Risk-Off）→ 权益与加密承压，资金涌向国债、美元或黄金；当 VIX 见顶回落，往往对应情绪修复窗口。",
-        "today_analysis": "FRED 官方最新 VIX 报 23.26（口径 2026-12-07），标普 500 报 7,257.08，纳斯达克 24,026.10，恒生科技 3,548.75。",
+        "today_analysis": "FRED 官方最新 VIX 报 23.26（口径 2026-12-07），标普 500 报 7,257.08，纳斯达克 24,026.10，恒生科技 3,518.88。",
         "watch_signal": "当 VIX 处在 18–25 敏感带时，任何超预期的非农、CPI 或政策公告都可能放大跨资产联动。",
         "related_metrics": [
           "vix",
@@ -2401,17 +2401,17 @@
         ],
         "related_news": [
           {
-            "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-09 07:41",
-            "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
             "tier_label": "权威媒体"
           },
           {
-            "title": "Peterson: Why this could be the last boring Fed meeting",
+            "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-09 00:05",
-            "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+            "published_at": "2026-12-09 10:19",
+            "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
             "tier_label": "权威媒体"
           }
         ]
@@ -2433,17 +2433,17 @@
         ],
         "related_news": [
           {
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+            "agency": "CNBC 全球宏观",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+            "tier_label": "权威媒体"
+          },
+          {
             "title": "Peterson: Why this could be the last boring Fed meeting",
             "agency": "CNBC 全球宏观",
             "published_at": "2026-12-09 00:05",
             "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-            "tier_label": "权威媒体"
-          },
-          {
-            "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-            "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-08 22:32",
-            "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
             "tier_label": "权威媒体"
           }
         ]
@@ -2455,7 +2455,7 @@
         "formula": "资产下跌 → 触发 Margin Call（追保）→ 被迫卖出流动性最好的资产 → 跨资产齐跌",
         "point": "在极端市场恐慌初期，加了杠杆的机构为了补足股票或期货保证金，不得不卖掉手里变现最快、仍有浮盈的资产（包括黄金和国债）来换取现金美元。",
         "line": "第一阶段“卖一切换现金”（黄金/美股/BTC 短暂同跌、DXY 急涨）→ 第二阶段央行出手救市或避险买盘回归 → 黄金与美债率先止跌反弹。",
-        "today_analysis": "对照今日避险与风险资产快照：伦敦金 3,770.26 美元/盎司，COMEX 黄金 3,794.17 美元/盎司，DXY 104.78，VIX 23.26，比特币 47,497 美元。",
+        "today_analysis": "对照今日避险与风险资产快照：伦敦金 3,769.73 美元/盎司，COMEX 黄金 3,795.78 美元/盎司，DXY 104.77，VIX 23.26，比特币 48,221 美元。",
         "watch_signal": "区分“现金为王的流动性踩踏（金股同跌+DXY飙升）”与“普通避险（股跌金涨）”，避免在流动性冲击中误判逻辑。",
         "related_metrics": [
           "xau",
@@ -2466,17 +2466,17 @@
         ],
         "related_news": [
           {
-            "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-09 07:41",
-            "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
             "tier_label": "权威媒体"
           },
           {
-            "title": "Peterson: Why this could be the last boring Fed meeting",
+            "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-09 00:05",
-            "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+            "published_at": "2026-12-09 10:19",
+            "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
             "tier_label": "权威媒体"
           }
         ]
@@ -2488,7 +2488,7 @@
         "formula": "长期叙事 = 固定总量（2100万枚）抗法币贬值；短期定价 = 全球美元流动性 × 风险偏好",
         "point": "比特币供给上限固定、具备抗通胀叙事，但在机构化与现货 ETF 普及后，其日内与周度波动高度锚定全球美元流动性与纳斯达克科技股的风险偏好，呈现出 24/7 交易的高弹性特征。",
         "line": "全球流动性充裕 / 降息预期升温 → BTC 往往领先纳指走强；流动性收紧或 VIX 飙升 → BTC 因高杠杆与 24 小时连续交易常率先剧烈出清。",
-        "today_analysis": "今日 BTC/USD（Kraken + CoinGecko 双源交叉验证）报 47,497 美元，同期纳斯达克报 24,026.10，伦敦金报 3,770.26 美元/盎司，美国 10Y TIPS 报 2.89%。",
+        "today_analysis": "今日 BTC/USD（Kraken + CoinGecko 双源交叉验证）报 48,221 美元，同期纳斯达克报 24,026.10，伦敦金报 3,769.73 美元/盎司，美国 10Y TIPS 报 2.89%。",
         "watch_signal": "对比 BTC 与纳指、黄金的相关性切换：与黄金同涨偏“法币信用对冲”，与纳指同跌偏“流动性收紧”。",
         "related_metrics": [
           "btc",
@@ -2498,17 +2498,17 @@
         ],
         "related_news": [
           {
-            "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-09 07:41",
-            "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+            "published_at": "2026-12-09 11:15",
+            "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
             "tier_label": "权威媒体"
           },
           {
-            "title": "Peterson: Why this could be the last boring Fed meeting",
+            "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
             "agency": "CNBC 全球宏观",
-            "published_at": "2026-12-09 00:05",
-            "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+            "published_at": "2026-12-09 10:19",
+            "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
             "tier_label": "权威媒体"
           }
         ]
