@@ -3,10 +3,41 @@
     "sh000001", "sz399006", "sh000688", "hkHSI", "usdcnh",
     "usSP500", "usIXIC", "xau", "dxy", "us10y",
   ];
-  const TIER_ICONS = { official: "✅", cross_checked: "🟡", conflict: "🔴", single_source: "🟠", unavailable: "⚪" };
+
+  const CORE_SHORT_NAMES = {
+    usdcnh: "离岸人民币 CNH",
+    us10y: "美国 10Y 国债",
+    xau: "伦敦现货金 XAU",
+  };
+
+  const TIER_META = {
+    official: { cls: "tier-official", short: "官方" },
+    cross_checked: { cls: "tier-cross", short: "双源" },
+    media: { cls: "tier-cross", short: "媒体" },
+    single_source: { cls: "tier-single", short: "单源" },
+    conflict: { cls: "tier-conflict", short: "偏差" },
+    unavailable: { cls: "tier-unavailable", short: "暂缺" },
+  };
+
+  const METRIC_CATS = [
+    { key: "all", label: "全部" },
+    { key: "equities", label: "股指" },
+    { key: "fx", label: "汇率" },
+    { key: "commodities", label: "商品" },
+    { key: "rates", label: "利率" },
+    { key: "cn_macro", label: "中国宏观" },
+  ];
+
   const CN_BOND_FALLBACK = "https://data.eastmoney.com/cjsj/zmgz.html";
 
-  let state = { data: null, lessonIdx: 0, newsMode: "official", newsExpanded: false };
+  let state = {
+    data: null,
+    lessonIdx: 0,
+    newsMode: "official",
+    newsExpanded: false,
+    metricCat: "all",
+    metricQuery: "",
+  };
 
   function esc(s) {
     return String(s ?? "")
@@ -35,41 +66,87 @@
     return `<span class="delta delta-flat">--</span>`;
   }
 
-  function renderCoreAndAll() {
+  function renderTierBadge(tier, titleText) {
+    const meta = TIER_META[tier] || TIER_META.unavailable;
+    return `<span class="tier-badge ${meta.cls}" title="${esc(titleText || meta.short)}"><i class="t-dot"></i>${meta.short}</span>`;
+  }
+
+  function renderSparkline(values, m, small = false) {
+    if (!Array.isArray(values) || values.length < 2) {
+      return small ? `<span class="dim">--</span>` : "";
+    }
+    const nums = values.map(Number).filter((n) => !Number.isNaN(n));
+    if (nums.length < 2) return small ? `<span class="dim">--</span>` : "";
+
+    const w = 78;
+    const h = 22;
+    const padX = 2;
+    const padY = 3;
+    const min = Math.min(...nums);
+    const max = Math.max(...nums);
+    const span = max - min || 1;
+
+    const pts = nums.map((v, i) => {
+      const x = padX + (i / (nums.length - 1)) * (w - padX * 2);
+      const y = h - padY - ((v - min) / span) * (h - padY * 2);
+      return [Number(x.toFixed(1)), Number(y.toFixed(1))];
+    });
+
+    const lineD = pts.map(([x, y], i) => `${i === 0 ? "M" : "L"}${x},${y}`).join(" ");
+    const areaD = `${lineD} L${pts[pts.length - 1][0]},${h} L${pts[0][0]},${h} Z`;
+    const trend = (m?.pct ?? m?.change ?? (nums[nums.length - 1] - nums[0]));
+    const color = trend > 0 ? "var(--up)" : trend < 0 ? "var(--down)" : "var(--text-muted)";
+    const [lx, ly] = pts[pts.length - 1];
+
+    return `
+      <svg class="spark-svg${small ? " sm" : ""}" viewBox="0 0 ${w} ${h}" aria-hidden="true">
+        <path d="${areaD}" fill="${color}" fill-opacity="0.12" />
+        <path d="${lineD}" fill="none" stroke="${color}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="${lx}" cy="${ly}" r="2" fill="${color}" />
+      </svg>
+    `;
+  }
+
+  function renderCore() {
     const metrics = state.data?.metrics || [];
     const byId = Object.fromEntries(metrics.map((m) => [m.id, m]));
 
-    // Conflict summary pill if any
     const conflicts = metrics.filter((m) => m.tier === "conflict");
     const cPill = document.getElementById("conflictNote");
     if (conflicts.length) {
-      cPill.textContent = `⚠️ ${conflicts.length} 项双源偏差（展开全部核对）`;
+      cPill.textContent = `⚠ ${conflicts.length} 项双源偏差（展开核对）`;
       cPill.classList.remove("hidden");
+    } else {
+      cPill.classList.add("hidden");
     }
 
-    // Core 10 cards
     document.getElementById("coreGrid").innerHTML = CORE_IDS.map((id) => {
       const m = byId[id];
       if (!m) return "";
       const src = (m.sources || [])[0];
-      // For US10Y (FRED may need proxy in CN), point to China-accessible Eastmoney bond page directly
       const linkUrl = id === "us10y" ? CN_BOND_FALLBACK : src?.url;
       const linkLabel = id === "us10y" ? "美债行情" : (src?.name || "").split("（")[0].split("(")[0].trim();
       const srcHtml = linkUrl
         ? `<a class="src-link" href="${esc(linkUrl)}" target="_blank" rel="noopener noreferrer">${esc(linkLabel)} ↗</a>`
         : "<span>--</span>";
-      const icon = TIER_ICONS[m.tier] || "";
       const dateShort = (m.as_of || "").slice(5, 16) || "--";
+      const unitShort = m.unit === "点" || m.unit === "美元/盎司" ? "" : m.unit;
+      const sparkHtml = m.sparkline?.length >= 2
+        ? `<div class="core-spark-row"><span class="core-spark-label">近${m.sparkline.length}期</span>${renderSparkline(m.sparkline, m, false)}</div>`
+        : "";
+
+      const displayName = CORE_SHORT_NAMES[id] || m.name;
       return `
-        <article class="core-card">
+        <article class="core-card" data-metric-id="${esc(m.id)}">
           <div class="core-top">
-            <span class="core-name">${esc(m.name)}</span>
-            <span class="tier-dot" title="${esc(m.tier_label)}">${icon}</span>
+            <span class="core-name" title="${esc(m.name)}">${esc(displayName)}</span>
+            ${renderTierBadge(m.tier, m.cross_check?.detail || m.tier_label)}
           </div>
           <div class="core-val-row">
-            <div><span class="core-val">${fmtNum(m.value, m.decimals)}</span><span class="core-unit">${esc(m.unit === "点" || m.unit === "美元/盎司" ? "" : m.unit)}</span></div>
+            <div class="core-val-wrap"><span class="core-val">${fmtNum(m.value, m.decimals)}</span><span class="core-unit">${esc(unitShort)}</span></div>
             ${fmtDelta(m)}
           </div>
+          ${sparkHtml}
           <div class="core-foot">
             <span class="mono">${esc(dateShort)}</span>
             ${srcHtml}
@@ -78,26 +155,64 @@
       `;
     }).join("");
 
-    // Collapsible full 27-metric table
     document.getElementById("allCount").textContent = `共 ${metrics.length} 项`;
-    document.getElementById("allTableWrap").innerHTML = `
+  }
+
+  function renderAllMetricsTable() {
+    const metrics = state.data?.metrics || [];
+    const tabsEl = document.getElementById("metricCatTabs");
+
+    if (tabsEl) {
+      tabsEl.innerHTML = METRIC_CATS.map((c) => {
+        const cnt = c.key === "all" ? metrics.length : metrics.filter((m) => m.category === c.key).length;
+        const active = state.metricCat === c.key ? " active" : "";
+        return `<button class="mini-tab${active}" data-mcat="${c.key}" type="button" role="tab" aria-selected="${state.metricCat === c.key}">${esc(c.label)} ${cnt}</button>`;
+      }).join("");
+    }
+
+    const q = state.metricQuery.trim().toLowerCase();
+    const filtered = metrics.filter((m) => {
+      if (state.metricCat !== "all" && m.category !== state.metricCat) return false;
+      if (!q) return true;
+      return (
+        (m.name || "").toLowerCase().includes(q) ||
+        (m.id || "").toLowerCase().includes(q) ||
+        (m.note || "").toLowerCase().includes(q)
+      );
+    });
+
+    const wrap = document.getElementById("allTableWrap");
+    if (!filtered.length) {
+      wrap.innerHTML = `<div class="table-empty">未匹配到符合 “${esc(state.metricQuery)}” 的指标</div>`;
+      return;
+    }
+
+    wrap.innerHTML = `
       <table class="compact-table">
         <thead>
-          <tr><th>指标</th><th style="text-align:right">最新值</th><th>变动</th><th>验证</th><th>口径</th><th>来源入口</th></tr>
+          <tr>
+            <th>指标</th>
+            <th style="text-align:right">最新值</th>
+            <th>变动</th>
+            <th>近20期走势</th>
+            <th>验证</th>
+            <th>口径</th>
+            <th>来源入口</th>
+          </tr>
         </thead>
         <tbody>
-          ${metrics
+          ${filtered
             .map((m) => {
-              const icon = TIER_ICONS[m.tier] || "";
               const links = (m.sources || [])
                 .map((s) => `<a class="src-link" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name.split("（")[0])} ↗</a>`)
                 .join(" · ");
               return `
                 <tr>
-                  <td>${esc(m.name)}</td>
+                  <td title="${esc(m.note || m.name)}">${esc(m.name)}</td>
                   <td class="num">${fmtNum(m.value, m.decimals)} <span class="core-unit">${esc(m.unit)}</span></td>
                   <td>${fmtDelta(m)}</td>
-                  <td title="${esc(m.cross_check?.detail || m.tier_label)}">${icon} ${esc(m.tier_label)}</td>
+                  <td>${renderSparkline(m.sparkline, m, true)}</td>
+                  <td>${renderTierBadge(m.tier, m.cross_check?.detail || m.tier_label)}</td>
                   <td class="mono dim">${esc(m.as_of || "--")}</td>
                   <td>${links || "--"}</td>
                 </tr>
@@ -116,23 +231,32 @@
       panel?.classList.add("hidden");
       return;
     }
+    const totalYi = Number(etf.total_amount_yi || 0);
     document.getElementById("etfSummary").textContent =
-      `合计成交 ${etf.total_amount_yi.toFixed(2)} 亿元 · ${etf.up_count}/${etf.total_count} 上涨`;
+      `合计成交 ${totalYi.toFixed(2)} 亿元 · ${etf.up_count}/${etf.total_count} 上涨`;
 
     document.getElementById("etfGrid").innerHTML = etf.items
       .map((item) => {
         const pct = item.pct;
         const cls = pct > 0 ? "delta-up" : pct < 0 ? "delta-down" : "delta-flat";
         const sign = pct > 0 ? "+" : "";
+        const sharePct = totalYi > 0 ? (Number(item.amount_yi || 0) / totalYi) * 100 : 0;
+        const barW = Math.min(100, Math.max(2, sharePct)).toFixed(1);
         return `
-          <a class="etf-cell" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" title="点击查看 ${esc(item.name)} 行情">
-            <div class="etf-left">
-              <span class="etf-name">${esc(item.name)}</span>
-              <span class="etf-code">${esc(item.code)} · ${fmtNum(item.price, 3)}</span>
+          <a class="etf-cell" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" title="点击查看 ${esc(item.name)} 行情（占 6 只合计成交 ${sharePct.toFixed(1)}%）">
+            <div class="etf-main">
+              <div class="etf-left">
+                <span class="etf-name">${esc(item.name)}</span>
+                <span class="etf-code">${esc(item.code)} · ${fmtNum(item.price, 3)}</span>
+              </div>
+              <div class="etf-right">
+                <span class="etf-amt">${Number(item.amount_yi).toFixed(2)} 亿</span>
+                <span class="delta ${cls}">${pct != null ? `${sign}${pct.toFixed(2)}%` : "--"}</span>
+              </div>
             </div>
-            <div class="etf-right">
-              <span class="etf-amt">${item.amount_yi.toFixed(2)} 亿</span>
-              <span class="delta ${cls}">${pct != null ? `${sign}${pct.toFixed(2)}%` : "--"}</span>
+            <div class="etf-share-row">
+              <div class="etf-bar-track"><div class="etf-bar-fill" style="width:${barW}%"></div></div>
+              <span class="etf-share-pct">${sharePct.toFixed(1)}%</span>
             </div>
           </a>
         `;
@@ -145,18 +269,28 @@
     if (!dl || !dl.catalog?.length) return;
     const total = dl.catalog.length;
     const idx = ((state.lessonIdx % total) + total) % total;
+    state.lessonIdx = idx;
     const L = dl.catalog[idx];
 
     document.getElementById("lessonCategory").textContent = `${L.category} · ${idx + 1}/${total}`;
 
+    // Show "★ 今日" button when browsing other lessons
+    const todayBtn = document.getElementById("lessonTodayBtn");
+    if (todayBtn) {
+      if (idx !== dl.today_index) todayBtn.classList.remove("hidden");
+      else todayBtn.classList.add("hidden");
+    }
+
+    // Build category groups once
+    const groups = new Map();
+    dl.catalog.forEach((item, i) => {
+      const c = item.category || "综合";
+      if (!groups.has(c)) groups.set(c, []);
+      groups.get(c).push({ item, i });
+    });
+
     const sel = document.getElementById("lessonSelect");
     if (sel.options.length !== total) {
-      const groups = new Map();
-      dl.catalog.forEach((item, i) => {
-        const c = item.category || "综合";
-        if (!groups.has(c)) groups.set(c, []);
-        groups.get(c).push({ item, i });
-      });
       sel.innerHTML = Array.from(groups.entries())
         .map(([c, list]) => {
           const opts = list
@@ -171,19 +305,59 @@
     }
     sel.value = String(idx);
 
+    // Render 6 Category Quick-Jump Pills
+    const catBar = document.getElementById("lessonCatBar");
+    if (catBar) {
+      catBar.innerHTML = Array.from(groups.entries())
+        .map(([c, list]) => {
+          const active = c === L.category ? " active" : "";
+          const firstIdx = list[0].i;
+          return `<button class="cat-pill${active}" type="button" role="tab" aria-selected="${c === L.category}" data-cat-idx="${firstIdx}">${esc(c)}<span class="cat-cnt">${list.length}</span></button>`;
+        })
+        .join("");
+    }
+
+    // Live Related Metrics Chips
+    const byId = Object.fromEntries((state.data?.metrics || []).map((m) => [m.id, m]));
+    const relatedChips = (L.related_metrics || [])
+      .map((mid) => byId[mid])
+      .filter(Boolean)
+      .map((m) => {
+        const unitShort = m.unit === "点" || m.unit === "美元/盎司" ? "" : m.unit;
+        let deltaHtml = "";
+        if (m.pct != null) {
+          const dc = m.pct > 0 ? "up" : m.pct < 0 ? "down" : "flat";
+          const s = m.pct > 0 ? "+" : "";
+          deltaHtml = `<span class="metric-chip-delta ${dc}">${s}${m.pct.toFixed(2)}%</span>`;
+        } else if (m.change != null) {
+          const dc = m.change > 0 ? "up" : m.change < 0 ? "down" : "flat";
+          const s = m.change > 0 ? "+" : "";
+          deltaHtml = `<span class="metric-chip-delta ${dc}">${s}${m.change}</span>`;
+        }
+        return `
+          <a class="metric-chip" href="#corePanel" data-jump-metric="${esc(m.id)}" title="定位关联指标：${esc(m.name)}">
+            <span class="metric-chip-name">${esc(m.name)}</span>
+            <span class="metric-chip-val">${fmtNum(m.value, m.decimals)}${esc(unitShort)}</span>
+            ${deltaHtml}
+          </a>
+        `;
+      })
+      .join("");
+    const chipsHtml = relatedChips ? `<div class="lesson-metrics-strip" aria-label="本课关联实时指标">${relatedChips}</div>` : "";
+
     const firstNews = (L.related_news || [])[0];
     const newsHtml = firstNews
       ? `<div>📎 关联动态：<a class="src-link" href="${esc(firstNews.url)}" target="_blank" rel="noopener noreferrer">[${esc(firstNews.agency)}] ${esc(firstNews.title)} ↗</a></div>`
       : "";
 
     const hasCapital = Boolean(L.capital_source || L.operator || L.playbook);
-    const capitalRows = [
-      L.capital_source ? `<div class="cap-row"><span class="cap-label">资金来源</span><span class="cap-val">${esc(L.capital_source)}</span></div>` : "",
-      L.operator ? `<div class="cap-row"><span class="cap-label">操作主体</span><span class="cap-val">${esc(L.operator)}</span></div>` : "",
-      L.playbook ? `<div class="cap-row"><span class="cap-label">操作方式</span><span class="cap-val">${esc(L.playbook)}</span></div>` : "",
+    const capitalCols = [
+      L.capital_source ? `<div class="cap-col"><div class="cap-head"><span class="cap-label">资金来源</span><span class="cap-step">01</span></div><div class="cap-val">${esc(L.capital_source)}</div></div>` : "",
+      L.operator ? `<div class="cap-col"><div class="cap-head"><span class="cap-label">操作主体</span><span class="cap-step">02</span></div><div class="cap-val">${esc(L.operator)}</div></div>` : "",
+      L.playbook ? `<div class="cap-col"><div class="cap-head"><span class="cap-label">操作方式</span><span class="cap-step">03</span></div><div class="cap-val">${esc(L.playbook)}</div></div>` : "",
     ].join("");
     const capitalHtml = hasCapital
-      ? `<div class="capital-map" aria-label="市场资金与操作图谱">${capitalRows}</div>`
+      ? `<div class="capital-map" aria-label="市场资金与操作图谱">${capitalCols}</div>`
       : "";
 
     const isPlayerLesson = L.category === "全球资金与操作主体";
@@ -195,6 +369,7 @@
       <h3 class="lesson-title">${esc(L.title)}</h3>
       <p class="lesson-summary">${esc(L.point)}</p>
       <p class="lesson-today"><strong>今日盘面：</strong>${esc(L.today_analysis)}</p>
+      ${chipsHtml}
       ${isPlayerLesson ? capitalHtml : ""}
       <details class="lesson-more">
         <summary>${moreLabel}</summary>
@@ -223,7 +398,8 @@
           <div class="wire-row">
             <a class="wire-title" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">${esc(it.title)} ↗</a>
             <div class="wire-meta">
-              <span>${it.tier === "official" ? "✅" : "🟡"} ${esc(it.agency)}</span>
+              ${renderTierBadge(it.tier === "official" ? "official" : "media", it.tier_label)}
+              <span>${esc(it.agency)}</span>
               <span>${esc(it.published_at || "近期")}</span>
             </div>
           </div>
@@ -242,7 +418,7 @@
   }
 
   function renderCalendar() {
-    const events = (state.data?.calendar || []).slice(0, 4);
+    const events = (state.data?.calendar || []).slice(0, 5);
     const today = new Date();
     today.setHours(0, 0, 0, 0);
 
@@ -252,11 +428,12 @@
             const d = new Date(`${ev.date}T00:00:00`);
             const diff = Math.round((d - today) / 86400000);
             const cd = diff === 0 ? "今天" : diff === 1 ? "明天" : diff > 1 ? `D-${diff}` : "已过";
+            const cdCls = diff === 0 ? " today" : diff === 1 ? " soon" : "";
             return `
               <div class="cal-row">
                 <div class="cal-top">
                   <span class="cal-date">${esc(ev.date)} ${esc(ev.time_bjt)}</span>
-                  <span class="cal-cd">${esc(ev.country)} · ${cd}</span>
+                  <span class="cal-cd${cdCls}">${esc(ev.country)} · ${cd}</span>
                 </div>
                 <a class="cal-name" href="${esc(ev.source_url)}" target="_blank" rel="noopener noreferrer">${esc(ev.title)} ↗</a>
               </div>
@@ -279,7 +456,66 @@
       state.lessonIdx += 1;
       renderLesson();
     });
+    document.getElementById("lessonTodayBtn")?.addEventListener("click", () => {
+      state.lessonIdx = state.data?.daily_lesson?.today_index ?? 0;
+      renderLesson();
+    });
 
+    // Category quick pills
+    document.getElementById("lessonCatBar")?.addEventListener("click", (e) => {
+      const btn = e.target.closest(".cat-pill[data-cat-idx]");
+      if (!btn) return;
+      state.lessonIdx = Number(btn.dataset.catIdx);
+      renderLesson();
+    });
+
+    // Related metric chip click: if not in CORE_IDS, auto-open full table and filter
+    document.getElementById("lessonBody")?.addEventListener("click", (e) => {
+      const chip = e.target.closest(".metric-chip[data-jump-metric]");
+      if (!chip) return;
+      const mid = chip.dataset.jumpMetric;
+      if (!CORE_IDS.includes(mid)) {
+        const det = document.getElementById("allMetricsDetails");
+        if (det) det.open = true;
+        const m = (state.data?.metrics || []).find((x) => x.id === mid);
+        if (m) {
+          state.metricCat = m.category || "all";
+          state.metricQuery = "";
+          const input = document.getElementById("metricSearch");
+          if (input) input.value = "";
+          renderAllMetricsTable();
+        }
+      }
+    });
+
+    // Keyboard ← / → shortcuts for flipping lessons
+    document.addEventListener("keydown", (e) => {
+      const tag = (document.activeElement?.tagName || "").toLowerCase();
+      if (tag === "input" || tag === "textarea" || tag === "select") return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === "ArrowLeft") {
+        state.lessonIdx -= 1;
+        renderLesson();
+      } else if (e.key === "ArrowRight") {
+        state.lessonIdx += 1;
+        renderLesson();
+      }
+    });
+
+    // All-29 table category tabs & search
+    document.getElementById("metricCatTabs")?.addEventListener("click", (e) => {
+      const btn = e.target.closest(".mini-tab[data-mcat]");
+      if (!btn) return;
+      state.metricCat = btn.dataset.mcat;
+      renderAllMetricsTable();
+    });
+
+    document.getElementById("metricSearch")?.addEventListener("input", (e) => {
+      state.metricQuery = e.target.value || "";
+      renderAllMetricsTable();
+    });
+
+    // News filter tabs
     document.querySelectorAll(".mini-tab[data-news]").forEach((btn) => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".mini-tab[data-news]").forEach((b) => b.classList.remove("active"));
@@ -295,6 +531,15 @@
       renderNews();
     });
 
+    // Topbar section active state highlight on click
+    document.querySelectorAll(".top-nav-link").forEach((link) => {
+      link.addEventListener("click", () => {
+        document.querySelectorAll(".top-nav-link").forEach((a) => a.classList.remove("active"));
+        link.classList.add("active");
+      });
+    });
+
+    // Theme toggle
     const toggle = document.getElementById("themeToggle");
     const saved = localStorage.getItem("macro-theme") || "dark";
     document.documentElement.setAttribute("data-theme", saved);
@@ -329,7 +574,8 @@
 
       state.lessonIdx = state.data.daily_lesson?.today_index ?? 0;
       renderLesson();
-      renderCoreAndAll();
+      renderCore();
+      renderAllMetricsTable();
       renderNationalTeamETFs();
       renderNews();
       renderCalendar();
