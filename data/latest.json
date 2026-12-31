@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1",
-  "generated_at_bjt": "2026-12-31 15:49:57 GMT+8",
-  "generated_at_utc": "2026-12-31T07:49:57Z",
-  "duration_sec": 4.22,
+  "generated_at_bjt": "2027-01-01 00:40:05 GMT+8",
+  "generated_at_utc": "2026-12-31T16:40:05Z",
+  "duration_sec": 5.8,
   "audit": {
     "total_metrics": 30,
     "tier_counts": {
@@ -28,7 +28,7 @@
       "value": 3610.97,
       "change": 27.4,
       "pct": 0.76,
-      "as_of": "2026-12-31 15:49",
+      "as_of": "2026-12-31 16:14",
       "sparkline": [
         3618.69,
         3600.62,
@@ -58,7 +58,7 @@
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/sh000001",
           "value": 3610.97,
-          "as_of": "2026-12-31 15:49"
+          "as_of": "2026-12-31 16:14"
         },
         {
           "name": "新浪 A 股行情",
@@ -88,7 +88,7 @@
       "value": 10497.77,
       "change": 173.59,
       "pct": 1.68,
-      "as_of": "2026-12-31 15:49",
+      "as_of": "2026-12-31 16:14",
       "sparkline": [
         10701.06,
         10599.24,
@@ -118,7 +118,7 @@
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/sz399001",
           "value": 10497.77,
-          "as_of": "2026-12-31 15:49"
+          "as_of": "2026-12-31 16:14"
         },
         {
           "name": "新浪 A 股行情",
@@ -148,7 +148,7 @@
       "value": 3985.8,
       "change": 35.28,
       "pct": 0.89,
-      "as_of": "2026-12-31 15:49",
+      "as_of": "2026-12-31 16:14",
       "sparkline": [
         4005.79,
         3994.11,
@@ -178,7 +178,7 @@
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/sh000300",
           "value": 3985.8,
-          "as_of": "2026-12-31 15:49"
+          "as_of": "2026-12-31 16:14"
         },
         {
           "name": "新浪 A 股行情",
@@ -208,7 +208,7 @@
       "value": 2227.2,
       "change": 31.86,
       "pct": 1.45,
-      "as_of": "2026-12-31 15:49",
+      "as_of": "2026-12-31 16:14",
       "sparkline": [
         2354.09,
         2301.07,
@@ -238,7 +238,7 @@
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/sz399006",
           "value": 2227.2,
-          "as_of": "2026-12-31 15:49"
+          "as_of": "2026-12-31 16:14"
         },
         {
           "name": "新浪 A 股行情",
@@ -268,7 +268,7 @@
       "value": 1238.45,
       "change": 20.54,
       "pct": 1.69,
-      "as_of": "2026-12-31 15:49",
+      "as_of": "2026-12-31 16:14",
       "sparkline": [
         1361.08,
         1328.37,
@@ -298,7 +298,7 @@
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/sh000688",
           "value": 1238.45,
-          "as_of": "2026-12-31 15:49"
+          "as_of": "2026-12-31 16:14"
         },
         {
           "name": "新浪 A 股行情",
@@ -328,7 +328,7 @@
       "value": 22773.48,
       "change": 49.67,
       "pct": 0.22,
-      "as_of": "2026-12-31 15:34:29",
+      "as_of": "2026-12-31 18:31:29",
       "sparkline": [
         22536.62,
         22272.52,
@@ -358,7 +358,7 @@
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/hkHSI",
           "value": 22773.48,
-          "as_of": "2026-12-31 15:34:29"
+          "as_of": "2026-12-31 18:31:29"
         },
         {
           "name": "新浪港股行情",
@@ -437,12 +437,11 @@
       "category": "equities",
       "unit": "点",
       "decimals": 2,
-      "value": 7331.44,
-      "change": -61.96,
-      "pct": -0.84,
-      "as_of": "2026-12-30 16:31:57",
+      "value": 7244.37,
+      "change": -87.07,
+      "pct": -1.19,
+      "as_of": "2026-12-31 11:39:40",
       "sparkline": [
-        7401.26,
         7405.98,
         7297.07,
         7222.54,
@@ -461,7 +460,8 @@
         7430.93,
         7418.97,
         7393.4,
-        7331.44
+        7331.44,
+        7244.36
       ],
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -469,14 +469,14 @@
         {
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/usINX",
-          "value": 7331.44,
-          "as_of": "2026-12-30 16:31:57"
+          "value": 7244.37,
+          "as_of": "2026-12-31 11:39:40"
         },
         {
           "name": "新浪美股行情",
           "url": "https://finance.sina.com.cn/stock/usstock/",
-          "value": 7331.4399,
-          "as_of": "2026-12-31 05:32:05"
+          "value": 7244.3701,
+          "as_of": "2027-01-01 00:39:46"
         }
       ],
       "cross_check": {
@@ -489,7 +489,7 @@
       "ytd_year": 2026,
       "ytd_base_date": "2025-12-31",
       "ytd_base_value": 6845.5,
-      "ytd_pct": 7.1
+      "ytd_pct": 5.83
     },
     {
       "id": "usIXIC",
@@ -497,12 +497,11 @@
       "category": "equities",
       "unit": "点",
       "decimals": 2,
-      "value": 24729.82,
-      "change": -206.51,
-      "pct": -0.83,
-      "as_of": "2026-12-30 17:15:59",
+      "value": 24372.15,
+      "change": -357.67,
+      "pct": -1.45,
+      "as_of": "2026-12-31 11:39:40",
       "sparkline": [
-        24689.01,
         24773.02,
         24186.78,
         23826.04,
@@ -521,7 +520,8 @@
         25187.15,
         25090.63,
         24936.33,
-        24729.82
+        24729.82,
+        24372.15
       ],
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -529,14 +529,14 @@
         {
           "name": "腾讯财经行情",
           "url": "https://gu.qq.com/usIXIC",
-          "value": 24729.82,
-          "as_of": "2026-12-30 17:15:59"
+          "value": 24372.15,
+          "as_of": "2026-12-31 11:39:40"
         },
         {
           "name": "新浪美股行情",
           "url": "https://finance.sina.com.cn/stock/usstock/",
-          "value": 24729.8185,
-          "as_of": "2026-12-31 09:19:07"
+          "value": 24372.1863,
+          "as_of": "2027-01-01 00:39:56"
         }
       ],
       "cross_check": {
@@ -549,7 +549,7 @@
       "ytd_year": 2026,
       "ytd_base_date": "2025-12-31",
       "ytd_base_value": 23241.99,
-      "ytd_pct": 6.4
+      "ytd_pct": 4.86
     },
     {
       "id": "vix",
@@ -557,12 +557,11 @@
       "category": "equities",
       "unit": "",
       "decimals": 2,
-      "value": 15.55,
-      "change": 0.12,
-      "pct": 0.78,
-      "as_of": "2026-12-29",
+      "value": 16.82,
+      "change": 1.27,
+      "pct": 8.17,
+      "as_of": "2026-12-30",
       "sparkline": [
-        19.08,
         18.21,
         18.46,
         21.67,
@@ -581,7 +580,8 @@
         15.68,
         14.82,
         15.43,
-        15.55
+        15.55,
+        16.82
       ],
       "tier": "official",
       "tier_label": "官方一手",
@@ -589,8 +589,8 @@
         {
           "name": "FRED (美联储圣路易斯分行)",
           "url": "https://fred.stlouisfed.org/series/VIXCLS",
-          "value": 15.55,
-          "as_of": "2026-12-29"
+          "value": 16.82,
+          "as_of": "2026-12-30"
         }
       ],
       "cross_check": {
@@ -601,7 +601,7 @@
       "ytd_year": 2026,
       "ytd_base_date": "2025-12-31",
       "ytd_base_value": 14.95,
-      "ytd_pct": 4.01
+      "ytd_pct": 12.51
     },
     {
       "id": "usdcnh",
@@ -609,10 +609,10 @@
       "category": "fx",
       "unit": "",
       "decimals": 4,
-      "value": 6.6686,
-      "change": 0.007,
+      "value": 6.669,
+      "change": 0.0074,
       "pct": 0.11,
-      "as_of": "2026-12-31 15:49:44",
+      "as_of": "2027-01-01 00:39:49",
       "sparkline": [
         6.6595,
         6.665,
@@ -641,8 +641,8 @@
         {
           "name": "新浪外汇行情",
           "url": "https://finance.sina.com.cn/forex/",
-          "value": 6.6686,
-          "as_of": "2026-12-31 15:49:44"
+          "value": 6.669,
+          "as_of": "2027-01-01 00:39:49"
         }
       ],
       "cross_check": {
@@ -650,10 +650,10 @@
         "detail": "单一来源"
       },
       "note": "中美贸易摩擦与资本流动敏感指标",
-      "ytd_year": 2026,
-      "ytd_base_date": "2025-12-31",
-      "ytd_base_value": 6.9756,
-      "ytd_pct": -4.4
+      "ytd_year": 2027,
+      "ytd_base_date": "2026-12-30",
+      "ytd_base_value": 6.6616,
+      "ytd_pct": 0.11
     },
     {
       "id": "dxy",
@@ -661,10 +661,10 @@
       "category": "fx",
       "unit": "",
       "decimals": 2,
-      "value": 107.1507,
-      "change": 0.1715,
-      "pct": 0.16,
-      "as_of": "2026-12-31 15:49:51",
+      "value": 107.3392,
+      "change": 0.36,
+      "pct": 0.34,
+      "as_of": "2027-01-01 00:39:57",
       "sparkline": [
         105.04,
         104.9,
@@ -685,7 +685,7 @@
         106.4,
         106.81,
         107.0,
-        107.112
+        107.31
       ],
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -693,8 +693,8 @@
         {
           "name": "新浪外汇行情",
           "url": "https://finance.sina.com.cn/forex/",
-          "value": 107.1507,
-          "as_of": "2026-12-31 15:49:51"
+          "value": 107.3392,
+          "as_of": "2027-01-01 00:39:57"
         }
       ],
       "cross_check": {
@@ -702,10 +702,10 @@
         "detail": "单一来源"
       },
       "note": "美元对一篮子主要货币",
-      "ytd_year": 2026,
-      "ytd_base_date": "2025-12-31",
-      "ytd_base_value": 98.28,
-      "ytd_pct": 9.03
+      "ytd_year": 2027,
+      "ytd_base_date": "2026-12-31",
+      "ytd_base_value": 107.31,
+      "ytd_pct": 0.03
     },
     {
       "id": "xau",
@@ -713,10 +713,10 @@
       "category": "commodities",
       "unit": "美元/盎司",
       "decimals": 2,
-      "value": 3561.24,
-      "change": 34.84,
-      "pct": 0.99,
-      "as_of": "2026-12-31 15:49:00",
+      "value": 3575.15,
+      "change": 48.75,
+      "pct": 1.38,
+      "as_of": "2027-01-01 00:39:00",
       "sparkline": [
         3733.27,
         3794.92,
@@ -737,7 +737,7 @@
         3594.452,
         3543.092,
         3526.396,
-        3560.644
+        3570.967
       ],
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -745,8 +745,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/XAU.shtml",
-          "value": 3561.24,
-          "as_of": "2026-12-31 15:49:00"
+          "value": 3575.15,
+          "as_of": "2027-01-01 00:39:00"
         }
       ],
       "cross_check": {
@@ -754,10 +754,10 @@
         "detail": "单一来源"
       },
       "note": "国际现货金价",
-      "ytd_year": 2026,
-      "ytd_base_date": "2025-12-31",
-      "ytd_base_value": 4318.85,
-      "ytd_pct": -17.54
+      "ytd_year": 2027,
+      "ytd_base_date": "2026-12-31",
+      "ytd_base_value": 3570.967,
+      "ytd_pct": 0.12
     },
     {
       "id": "gc",
@@ -765,10 +765,10 @@
       "category": "commodities",
       "unit": "美元/盎司",
       "decimals": 2,
-      "value": 3573.98,
-      "change": 40.38,
-      "pct": 1.14,
-      "as_of": "2026-12-31 15:49:50",
+      "value": 3588.36,
+      "change": 54.76,
+      "pct": 1.55,
+      "as_of": "2027-01-01 00:39:59",
       "sparkline": [
         3770.9,
         3783.3,
@@ -789,7 +789,7 @@
         3603.1,
         3564.2,
         3533.6,
-        3581.4
+        3581.8
       ],
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -797,8 +797,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/GC.shtml",
-          "value": 3573.98,
-          "as_of": "2026-12-31 15:49:50"
+          "value": 3588.36,
+          "as_of": "2027-01-01 00:39:59"
         }
       ],
       "cross_check": {
@@ -806,10 +806,10 @@
         "detail": "单一来源"
       },
       "note": "纽约期金主力",
-      "ytd_year": 2026,
-      "ytd_base_date": "2025-12-31",
-      "ytd_base_value": 4341.1001,
-      "ytd_pct": -17.67
+      "ytd_year": 2027,
+      "ytd_base_date": "2026-12-31",
+      "ytd_base_value": 3581.8,
+      "ytd_pct": 0.18
     },
     {
       "id": "wti",
@@ -817,10 +817,10 @@
       "category": "commodities",
       "unit": "美元/桶",
       "decimals": 2,
-      "value": 79.719,
-      "change": 3.359,
-      "pct": 4.4,
-      "as_of": "2026-12-31 15:49:53",
+      "value": 80.974,
+      "change": 4.614,
+      "pct": 6.04,
+      "as_of": "2027-01-01 00:40:00",
       "sparkline": [
         86.72,
         87.39,
@@ -849,8 +849,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/CL.shtml",
-          "value": 79.719,
-          "as_of": "2026-12-31 15:49:53"
+          "value": 80.974,
+          "as_of": "2027-01-01 00:40:00"
         },
         {
           "name": "FRED (美联储圣路易斯分行)",
@@ -861,15 +861,15 @@
       ],
       "cross_check": {
         "status": "matched",
-        "diff_pct": 1.481,
+        "diff_pct": 0.091,
         "tolerance_pct": 4.0,
-        "detail": "双源偏差 1.48%（阈值 ≤ 4.0%）"
+        "detail": "双源偏差 0.09%（阈值 ≤ 4.0%）"
       },
       "note": "新浪实时期货 vs FRED 官方现货收盘对照（容差 4%）",
-      "ytd_year": 2026,
-      "ytd_base_date": "2025-12-31",
-      "ytd_base_value": 57.42,
-      "ytd_pct": 38.83
+      "ytd_year": 2027,
+      "ytd_base_date": "2026-12-31",
+      "ytd_base_value": 81.16,
+      "ytd_pct": -0.23
     },
     {
       "id": "brent",
@@ -877,10 +877,10 @@
       "category": "commodities",
       "unit": "美元/桶",
       "decimals": 2,
-      "value": 87.762,
-      "change": 3.442,
-      "pct": 4.08,
-      "as_of": "2026-12-31 15:49:47",
+      "value": 89.98,
+      "change": 5.66,
+      "pct": 6.71,
+      "as_of": "2027-01-01 00:39:59",
       "sparkline": [
         99.13,
         98.28,
@@ -909,8 +909,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/OIL.shtml",
-          "value": 87.762,
-          "as_of": "2026-12-31 15:49:47"
+          "value": 89.98,
+          "as_of": "2027-01-01 00:39:59"
         },
         {
           "name": "FRED (美联储圣路易斯分行)",
@@ -921,15 +921,15 @@
       ],
       "cross_check": {
         "status": "matched",
-        "diff_pct": 0.374,
+        "diff_pct": 2.1,
         "tolerance_pct": 4.0,
-        "detail": "双源偏差 0.37%（阈值 ≤ 4.0%）"
+        "detail": "双源偏差 2.10%（阈值 ≤ 4.0%）"
       },
       "note": "新浪实时期货 vs FRED 官方现货收盘对照（容差 4%）",
-      "ytd_year": 2026,
-      "ytd_base_date": "2025-12-31",
-      "ytd_base_value": 60.85,
-      "ytd_pct": 44.23
+      "ytd_year": 2027,
+      "ytd_base_date": "2026-12-31",
+      "ytd_base_value": 89.95,
+      "ytd_pct": 0.03
     },
     {
       "id": "copper",
@@ -937,10 +937,10 @@
       "category": "commodities",
       "unit": "美分/磅",
       "decimals": 2,
-      "value": 619.41,
-      "change": 71.46,
-      "pct": 13.04,
-      "as_of": "2026-12-31 15:49:52",
+      "value": 607.199,
+      "change": 59.249,
+      "pct": 10.81,
+      "as_of": "2027-01-01 00:39:57",
       "sparkline": [
         561.8,
         557.8,
@@ -961,7 +961,7 @@
         539.5,
         537.8,
         543.25,
-        627.2
+        606.75
       ],
       "tier": "single_source",
       "tier_label": "单源待核实",
@@ -969,8 +969,8 @@
         {
           "name": "新浪财经外盘",
           "url": "https://finance.sina.com.cn/futures/quotes/HG.shtml",
-          "value": 619.41,
-          "as_of": "2026-12-31 15:49:52"
+          "value": 607.199,
+          "as_of": "2027-01-01 00:39:57"
         }
       ],
       "cross_check": {
@@ -978,10 +978,10 @@
         "detail": "单一来源"
       },
       "note": "全球工业需求晴雨表",
-      "ytd_year": 2026,
-      "ytd_base_date": "2025-12-31",
-      "ytd_base_value": 563.0,
-      "ytd_pct": 10.02
+      "ytd_year": 2027,
+      "ytd_base_date": "2026-12-31",
+      "ytd_base_value": 606.75,
+      "ytd_pct": 0.07
     },
     {
       "id": "btc",
@@ -989,10 +989,10 @@
       "category": "commodities",
       "unit": "美元",
       "decimals": 0,
-      "value": 51251.4,
-      "change": 1303.9,
-      "pct": 2.61,
-      "as_of": "2026-12-31 15:49",
+      "value": 49192.6,
+      "change": -754.9,
+      "pct": -1.51,
+      "as_of": "2027-01-01 00:39",
       "sparkline": [
         47602.1,
         47570.5,
@@ -1013,7 +1013,7 @@
         48968.4,
         48023.0,
         49944.1,
-        51251.5
+        49182.9
       ],
       "tier": "cross_checked",
       "tier_label": "多源一致",
@@ -1021,27 +1021,27 @@
         {
           "name": "Kraken 现货交易所",
           "url": "https://www.kraken.com/prices/bitcoin",
-          "value": 51251.4,
-          "as_of": "2026-12-31 15:49"
+          "value": 49192.6,
+          "as_of": "2027-01-01 00:39"
         },
         {
           "name": "CoinGecko 聚合行情",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "value": 51227.0,
-          "as_of": "2026-12-31 15:49"
+          "value": 49238.0,
+          "as_of": "2027-01-01 00:39"
         }
       ],
       "cross_check": {
         "status": "matched",
-        "diff_pct": 0.048,
+        "diff_pct": 0.092,
         "tolerance_pct": 1.5,
-        "detail": "双源偏差 0.05%（阈值 ≤ 1.5%）"
+        "detail": "双源偏差 0.09%（阈值 ≤ 1.5%）"
       },
       "note": "Kraken 交易所 + CoinGecko 双源交叉验证",
-      "ytd_year": 2026,
-      "ytd_base_date": "2025-12-31",
-      "ytd_base_value": 87500.1,
-      "ytd_pct": -41.43
+      "ytd_year": 2027,
+      "ytd_base_date": "2026-12-31",
+      "ytd_base_value": 49182.9,
+      "ytd_pct": 0.02
     },
     {
       "id": "us10y",
@@ -1620,7 +1620,7 @@
     "total_amount_yi": 353.07,
     "up_count": 6,
     "total_count": 6,
-    "as_of": "2026-12-31 15:49",
+    "as_of": "2026-12-31 16:14",
     "note": "中央汇金常用核心宽基 ETF 成交额汇总（交易所行情直连，大额放量常对应护盘/调仓窗口）",
     "items": [
       {
@@ -1629,7 +1629,7 @@
         "price": 4.067,
         "pct": 0.87,
         "amount_yi": 206.29,
-        "as_of": "2026-12-31 15:49",
+        "as_of": "2026-12-31 16:14",
         "url": "https://gu.qq.com/sh510300",
         "ytd_year": 2026,
         "ytd_base_date": "2025-12-31",
@@ -1642,7 +1642,7 @@
         "price": 3.949,
         "pct": 0.82,
         "amount_yi": 26.71,
-        "as_of": "2026-12-31 15:49",
+        "as_of": "2026-12-31 16:14",
         "url": "https://gu.qq.com/sh510310",
         "ytd_year": 2026,
         "ytd_base_date": "2025-12-31",
@@ -1655,7 +1655,7 @@
         "price": 4.189,
         "pct": 0.92,
         "amount_yi": 28.51,
-        "as_of": "2026-12-31 15:49",
+        "as_of": "2026-12-31 16:14",
         "url": "https://gu.qq.com/sz159919",
         "ytd_year": 2026,
         "ytd_base_date": "2025-12-31",
@@ -1668,7 +1668,7 @@
         "price": 2.893,
         "pct": 0.59,
         "amount_yi": 24.95,
-        "as_of": "2026-12-31 15:49",
+        "as_of": "2026-12-31 16:14",
         "url": "https://gu.qq.com/sh510050",
         "ytd_year": 2026,
         "ytd_base_date": "2025-12-31",
@@ -1681,7 +1681,7 @@
         "price": 6.491,
         "pct": 2.06,
         "amount_yi": 34.46,
-        "as_of": "2026-12-31 15:49",
+        "as_of": "2026-12-31 16:14",
         "url": "https://gu.qq.com/sh510500",
         "ytd_year": 2026,
         "ytd_base_date": "2025-12-31",
@@ -1694,7 +1694,7 @@
         "price": 2.452,
         "pct": 2.12,
         "amount_yi": 32.15,
-        "as_of": "2026-12-31 15:49",
+        "as_of": "2026-12-31 16:14",
         "url": "https://gu.qq.com/sh512100",
         "ytd_year": 2026,
         "ytd_base_date": "2025-12-31",
@@ -1704,6 +1704,54 @@
     ]
   },
   "announcements": [
+    {
+      "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
+      "agency": "中国人民银行 (PBOC)",
+      "country": "CN",
+      "tier": "official",
+      "tier_label": "官方一手",
+      "published_at": "2026-12-31 22:13",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
+      "tags": [
+        "金融监管"
+      ]
+    },
+    {
+      "title": "夯实中央银行法律基础 加快建设金融强国",
+      "agency": "中国人民银行 (PBOC)",
+      "country": "CN",
+      "tier": "official",
+      "tier_label": "官方一手",
+      "published_at": "2026-12-31 19:33",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
+      "tags": [
+        "金融监管"
+      ]
+    },
+    {
+      "title": "中国人民银行行长潘功胜看望慰问外汇储备经营管理人员",
+      "agency": "中国人民银行 (PBOC)",
+      "country": "CN",
+      "tier": "official",
+      "tier_label": "官方一手",
+      "published_at": "2026-12-31 19:13",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119135556504/index.html",
+      "tags": [
+        "金融监管"
+      ]
+    },
+    {
+      "title": "中国人民银行行长潘功胜看望慰问年终决算干部职工",
+      "agency": "中国人民银行 (PBOC)",
+      "country": "CN",
+      "tier": "official",
+      "tier_label": "官方一手",
+      "published_at": "2026-12-31 19:08",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119082214341/index.html",
+      "tags": [
+        "金融监管"
+      ]
+    },
     {
       "title": "China's factory activity contracts for a third straight month",
       "agency": "CNBC 全球宏观",
@@ -1874,54 +1922,6 @@
       ]
     },
     {
-      "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
-      "agency": "中国人民银行 (PBOC)",
-      "country": "CN",
-      "tier": "official",
-      "tier_label": "官方一手",
-      "published_at": "2026-12-24 17:50",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122417500040909/index.html",
-      "tags": [
-        "金融监管"
-      ]
-    },
-    {
-      "title": "中国人民银行行长潘功胜会见香港金融管理局总裁余伟文",
-      "agency": "中国人民银行 (PBOC)",
-      "country": "CN",
-      "tier": "official",
-      "tier_label": "官方一手",
-      "published_at": "2026-12-24 17:17",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122417171214638/index.html",
-      "tags": [
-        "金融监管"
-      ]
-    },
-    {
-      "title": "2027年贵金属纪念币项目发行计划",
-      "agency": "中国人民银行 (PBOC)",
-      "country": "CN",
-      "tier": "official",
-      "tier_label": "官方一手",
-      "published_at": "2026-12-24 14:25",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122414251591598/index.html",
-      "tags": [
-        "综合要情"
-      ]
-    },
-    {
-      "title": "2027年普通纪念币发行计划",
-      "agency": "中国人民银行 (PBOC)",
-      "country": "CN",
-      "tier": "official",
-      "tier_label": "官方一手",
-      "published_at": "2026-12-24 14:21",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122414215459814/index.html",
-      "tags": [
-        "综合要情"
-      ]
-    },
-    {
       "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
       "agency": "CNBC 全球宏观",
       "country": "GLOBAL",
@@ -2055,26 +2055,26 @@
     }
   ],
   "daily_lesson": {
-    "today_index": 21,
-    "date": "2026-12-31",
+    "today_index": 22,
+    "date": "2027-01-01",
     "total_lessons": 40,
     "today": {
-      "id": "pmi_inventory_cycle",
-      "title": "采购经理人指数（PMI）与库存周期：50 荣枯线背后的扩张与收缩",
+      "id": "cpi_phillips_curve",
+      "title": "CPI、核心通胀与菲利普斯曲线：为什么央行最怕“通胀预期脱锚”？",
       "category": "宏观周期与商品",
-      "formula": "PMI > 50 表示环比扩张；PMI < 50 表示环比收缩（注意是“环比”而非同比）",
-      "point": "PMI 调研企业采购经理的订单、生产、库存和用工情况，是每月最早发布的宏观先行指标。相比综合值，看“新订单 − 产成品库存”更能提前预判企业何时开始补库。",
-      "line": "PMI 连续站稳 50 上方且新订单回升 → 制造业进入主动补库 → 工业金属（铜）、顺周期股票与企业盈利弹性放大；反之低于 50 则偏防守与政策博弈。",
-      "capital_source": "大宗商品贸易商营运资金、周期风格公私募股票资金以及 CTA 商品期货资金。",
-      "operator": "实体制造业采购总监（形成真实订单数据）；大宗贸易巨头（嘉能可/托克等）与周期行业基金经理主导市场定价。",
-      "playbook": "当“新订单−产成品库存”转正拐头时，产业端率先在期货市场买入铜、钢材等原料锁定成本，股票基金同步从防御板块切向有色、化工与机械等顺周期资产。",
-      "today_analysis": "最新官方数据：中国制造业 PMI 为 49.5，非制造业 PMI 为 50.0（口径 2026年12月份），COMEX 铜报 619.41 美分/磅，沪深 300 报 3,985.80。",
-      "watch_signal": "每月末 09:30 国家统计局准时公布官方 PMI，重点拆解新订单与新出口订单分项。",
+      "formula": "菲利普斯曲线：短期内失业率越低，工资与服务通胀压力往往越大",
+      "point": "CPI 衡量居民一篮子消费品价格，剔除波动剧烈的食品和能源后称为“核心 CPI”。央行更看重核心服务通胀，因为工资一旦进入“涨薪→涨价”螺旋就极难压回。",
+      "line": "通胀过高（美国）→ 倒逼央行维持高利率压需求；通胀过低（中国）→ 居民推迟消费、企业实际债务负担加重，需要财政与货币协同托举内需。",
+      "capital_source": "全球固收配置资金、利率期权短线交易资金及通胀敏感型股票/商品 ETF 资金。",
+      "operator": "美欧央行决策层盯紧核心服务通胀；全球宏观利率台与程序化数据交易系统在 CPI 发布秒级反应。",
+      "playbook": "CPI 发布日，机构会提前拆解房租、核心服务等细项预测；一旦核心环比超预期，资金第一时间抛售 2Y 美债与成长股、买入美元与短端利率看涨波动率。",
+      "today_analysis": "今日对照：中国最新 CPI 同比 0.6%（口径 2026年11月份），美国 10Y 市场通胀预期 2.16%，国际油价 WTI 报 80.97 美元/桶。中美当前处于截然不同的通胀象限，这正是两国货币政策分化的根源。",
+      "watch_signal": "每月 9–10 日盯中国统计局 CPI/PPI，月中盯美国 BLS 核心 CPI 环比增速。",
       "related_metrics": [
-        "cn_pmi_make_index",
-        "cn_pmi_nmake_index",
-        "copper",
-        "sh000300"
+        "cn_cpi_national_same",
+        "t10yie",
+        "wti",
+        "us10y"
       ],
       "related_news": [
         {
@@ -2104,7 +2104,7 @@
         "capital_source": "欧美黄金 ETF（GLD/IAU）个人与机构申购资金、宏观对冲基金杠杆保证金、新兴市场央行外汇储备。",
         "operator": "伦敦 LBMA 黄金做市银行、COMEX 期货宏观/CTA 基金、全球资管配置盘与各国央行外储部门。",
         "playbook": "实际利率上行时，欧美配置盘减持黄金 ETF 换入高息 TIPS，CTA 同步在 COMEX 削减期金多头；而央行外储则忽略短期利率波动，逢低在伦敦场外现货市场持续分批吸筹。",
-        "today_analysis": "今日 FRED 官方数据：美国 10Y 名义国债收益率 5.07%，10Y TIPS 实际利率 2.89%，10Y 通胀预期 2.16%。同期伦敦现货黄金报 3,561.24 美元/盎司，美元指数 DXY 报 107.15。观察金价在当前实际利率水平下的韧性，是判断“情绪反弹”还是“趋势定价切换”的关键。",
+        "today_analysis": "今日 FRED 官方数据：美国 10Y 名义国债收益率 5.07%，10Y TIPS 实际利率 2.89%，10Y 通胀预期 2.16%。同期伦敦现货黄金报 3,575.15 美元/盎司，美元指数 DXY 报 107.34。观察金价在当前实际利率水平下的韧性，是判断“情绪反弹”还是“趋势定价切换”的关键。",
         "watch_signal": "重点跟踪未来 1–2 周 10Y TIPS 能否回落，以及美联储货币政策声明对利率路径的措辞变化。",
         "related_metrics": [
           "tips10y",
@@ -2140,7 +2140,7 @@
         "capital_source": "商业银行存款配置盘、全球险资/养老金长钱、宏观对冲基金的期货保证金与 Repo 杠杆资金。",
         "operator": "债券巨头（如 PIMCO/BlackRock）利率团队、华尔街一级交易商利率台、全球宏观对冲基金。",
         "playbook": "通过“做陡/做平”久期中性组合交易（例如买 2Y 美债期货同时卖 10Y 美债期货，或利用利率互换 IRS），在不赌单边涨跌的情况下专门博弈 2Y 与 10Y 利差变化。",
-        "today_analysis": "今日 FRED 官方数据：美国 10Y 为 5.07%，2Y 为 4.85%，10Y–2Y 利差为 0.23%（口径 2026-12-30），标普 500 报 7,331.44。结合长短端各自的变动方向，可迅速分辨当前曲线是在交易“增长放缓”还是“通胀/赤字溢价”。",
+        "today_analysis": "今日 FRED 官方数据：美国 10Y 为 5.07%，2Y 为 4.85%，10Y–2Y 利差为 0.23%（口径 2026-12-30），标普 500 报 7,244.37。结合长短端各自的变动方向，可迅速分辨当前曲线是在交易“增长放缓”还是“通胀/赤字溢价”。",
         "watch_signal": "观察利差变动由 2Y 还是 10Y 主导：2Y 急跌利好成长股，10Y 急升往往压制估值。",
         "related_metrics": [
           "us10y",
@@ -2175,7 +2175,7 @@
         "capital_source": "需要对抗通胀负债的养老金/捐赠基金、通胀挂钩债券基金（TIPS ETF）以及宏观相对价值基金资金。",
         "operator": "大型资管固收通胀交易台、投行通胀衍生品做市商与宏观对冲基金。",
         "playbook": "当油价或关税推升通胀风险时，交易台买入 TIPS 并同步做空同期限名义美债（或直接买入通胀互换 CPI Swap），把 Breakeven 价差直接推高。",
-        "today_analysis": "今日 FRED 官方序列显示，美国 10Y 通胀预期（T10YIE）为 2.16%，对比 10Y 名义 5.07% 与 TIPS 2.89%，同期 WTI 原油报 79.72 美元/桶。这一指标比民意调查更及时，能直接检验市场对通胀黏性的真实定价。",
+        "today_analysis": "今日 FRED 官方序列显示，美国 10Y 通胀预期（T10YIE）为 2.16%，对比 10Y 名义 5.07% 与 TIPS 2.89%，同期 WTI 原油报 80.97 美元/桶。这一指标比民意调查更及时，能直接检验市场对通胀黏性的真实定价。",
         "watch_signal": "若 T10YIE 突破 2.4%–2.5% 区间，往往意味着市场开始担忧二次通胀。",
         "related_metrics": [
           "t10yie",
@@ -2210,7 +2210,7 @@
         "capital_source": "货币市场基金（MMF）巨量短期资金、商业银行司库资金及短期利率期货（SOFR/Fed Funds）杠杆盘。",
         "operator": "美联储 FOMC 制定基准利率；芝商所（CME）短端利率交易员与量化新闻算法在数据公布毫秒内重定价。",
         "playbook": "非农或 CPI 公布的瞬间，算法与宏观台立刻交易 CME 联邦基金期货和 SOFR 期货，把未来 6–12 次会议的加减息概率重新定价，并同步传导至 2Y 美债和美元。",
-        "today_analysis": "当前美国 2Y 国债收益率报 4.85%，10Y 通胀预期 2.16%，美元指数 DXY 报 107.15。2Y 国债是市场对未来两年联邦基金利率路径最灵敏的投票器。",
+        "today_analysis": "当前美国 2Y 国债收益率报 4.85%，10Y 通胀预期 2.16%，美元指数 DXY 报 107.34。2Y 国债是市场对未来两年联邦基金利率路径最灵敏的投票器。",
         "watch_signal": "每月首个周五的 BLS 非农就业数据与月度 CPI 是触发 2Y 美债重定价的两大核心锚。",
         "related_metrics": [
           "us2y",
@@ -2245,7 +2245,7 @@
         "capital_source": "美联储凭信用创造的基础货币（银行准备金）与隔夜逆回购池（ON RRP）中的货币基金闲置现金。",
         "operator": "纽约联储公开市场操作台（SOMA Desk）、一级交易商及大型货币市场基金。",
         "playbook": "QE 期间纽约联储直接从一级交易商手中买走长债与 MBS、注入银行准备金，逼迫私营资金向风险资产外溢；QT 期间设置月度到期不续上限，让私人市场重新吸收国债供给。",
-        "today_analysis": "观察高流动性敏感资产的今日快照：纳斯达克综合报 24,729.82，比特币 BTC 报 51,251 美元，VIX 报 15.55，美国 10Y 收益率报 5.07%。",
+        "today_analysis": "观察高流动性敏感资产的今日快照：纳斯达克综合报 24,372.15，比特币 BTC 报 49,193 美元，VIX 报 16.82，美国 10Y 收益率报 5.07%。",
         "watch_signal": "关注美联储 FOMC 声明中关于“资产负债表缩减节奏（Balance Sheet Runoff）”的任何措辞调整。",
         "related_metrics": [
           "us10y",
@@ -2280,7 +2280,7 @@
         "capital_source": "全球跨资产多策略基金、投行自营/做市资本以及事件驱动型期权买方资金。",
         "operator": "FOMC 主席与票委释放口径；全球利率期权台、事件交易算法与跨资产宏观团队即时交易。",
         "playbook": "会议前通过买入短期跨式期权或缩减净敞口对冲不确定性；声明与点阵图落地后，按“中位数较上季偏移 bp 数”快速调仓利率曲线、美元与股指期货，往往在 30 分钟内完成首轮定价。",
-        "today_analysis": "今日 2Y 美债 4.85%、10Y 美债 5.07% 与 VIX 15.55 共同刻画了市场当前的利率预期与不确定性溢价。",
+        "today_analysis": "今日 2Y 美债 4.85%、10Y 美债 5.07% 与 VIX 16.82 共同刻画了市场当前的利率预期与不确定性溢价。",
         "watch_signal": "留意美联储官网最新发布的货币政策声明与贴现率会议纪要，分辨措辞边际偏鹰还是偏鸽。",
         "related_metrics": [
           "us2y",
@@ -2350,7 +2350,7 @@
         "capital_source": "全球成长型共同基金、科技主题 ETF（QQQ/恒生科技 ETF）以及跨市场长短仓科技对冲基金资金。",
         "operator": "欧美多头资管成长风格基金经理、香港离岸外资投行研究/交易台及量化风格轮动模型。",
         "playbook": "当 10Y 美债收益率急升时，跨资产模型自动下调高 PE/长久期科技股权重、切往高现金流价值股或短债；港股因联系汇率与离岸外资定价，分母端收缩往往反应更剧烈。",
-        "today_analysis": "今日美国 10Y 收益率报 5.07%，纳斯达克综合报 24,729.82，恒生科技报 3,528.55，标普 500 报 7,331.44。港股因联系汇率制，受美债分母端传导尤为直接。",
+        "today_analysis": "今日美国 10Y 收益率报 5.07%，纳斯达克综合报 24,372.15，恒生科技报 3,528.55，标普 500 报 7,244.37。港股因联系汇率制，受美债分母端传导尤为直接。",
         "watch_signal": "当 10Y 美债单周波动超过 15–20bp 时，重点观察纳指与恒生科技的估值弹性反应。",
         "related_metrics": [
           "us10y",
@@ -2395,17 +2395,17 @@
         ],
         "related_news": [
           {
-            "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
+            "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 18:03",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+            "published_at": "2026-12-31 22:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "中国人民银行有关部门负责人就《储值账户运营Ⅱ类（预付卡发行与受理）业务...",
+            "title": "夯实中央银行法律基础 加快建设金融强国",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 16:11",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122516115374145/index.html",
+            "published_at": "2026-12-31 19:33",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -2430,17 +2430,17 @@
         ],
         "related_news": [
           {
-            "title": "2025年全国专利密集型产业增加值数据公告",
-            "agency": "国家统计局 (NBS)",
-            "published_at": "2026-12-31",
-            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
+            "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-31 22:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "2025年全国体育产业总规模与增加值数据公告",
-            "agency": "国家统计局 (NBS)",
-            "published_at": "2026-12-31",
-            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
+            "title": "夯实中央银行法律基础 加快建设金融强国",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-31 19:33",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -2465,17 +2465,17 @@
         ],
         "related_news": [
           {
-            "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
+            "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 18:03",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+            "published_at": "2026-12-31 22:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "中国人民银行有关部门负责人就《储值账户运营Ⅱ类（预付卡发行与受理）业务...",
+            "title": "夯实中央银行法律基础 加快建设金融强国",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 16:11",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122516115374145/index.html",
+            "published_at": "2026-12-31 19:33",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -2490,7 +2490,7 @@
         "capital_source": "央行基础货币短期投放，以及大行作为“一级出钱方”向中小银行和非银机构传导的银行间质押式回购资金。",
         "operator": "央行公开市场业务操作室、公开市场一级交易商（主要国有大行与头部券商）及非银固收交易员。",
         "playbook": "每个交易日早间通过固定利率数量招标精准对冲缴税、发债缴款与跨季缺口；若资金利率偏离走廊，央行用临时正/逆回购或买断式逆回购削峰填谷，防止债市过度加杠杆空转。",
-        "today_analysis": "国内 1Y LPR 当前报 3.00%，5Y LPR 报 3.50%，离岸人民币 USDCNH 报 6.6686。央行在调节短期流动性时，也需兼顾汇率平稳与防资金空转。",
+        "today_analysis": "国内 1Y LPR 当前报 3.00%，5Y LPR 报 3.50%，离岸人民币 USDCNH 报 6.6690。央行在调节短期流动性时，也需兼顾汇率平稳与防资金空转。",
         "watch_signal": "每个交易日 09:00 央行官网公开市场业务交易公告是观察国内资金面松紧的第一窗口。",
         "related_metrics": [
           "cn_lpr_lpr1y",
@@ -2499,17 +2499,17 @@
         ],
         "related_news": [
           {
-            "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
+            "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 18:03",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+            "published_at": "2026-12-31 22:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "中国人民银行有关部门负责人就《储值账户运营Ⅱ类（预付卡发行与受理）业务...",
+            "title": "夯实中央银行法律基础 加快建设金融强国",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 16:11",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122516115374145/index.html",
+            "published_at": "2026-12-31 19:33",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -2534,17 +2534,17 @@
         ],
         "related_news": [
           {
-            "title": "2025年全国专利密集型产业增加值数据公告",
-            "agency": "国家统计局 (NBS)",
-            "published_at": "2026-12-31",
-            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
+            "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-31 22:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "2025年全国体育产业总规模与增加值数据公告",
-            "agency": "国家统计局 (NBS)",
-            "published_at": "2026-12-31",
-            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
+            "title": "夯实中央银行法律基础 加快建设金融强国",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-31 19:33",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -2568,17 +2568,17 @@
         ],
         "related_news": [
           {
-            "title": "2025年全国专利密集型产业增加值数据公告",
-            "agency": "国家统计局 (NBS)",
-            "published_at": "2026-12-31",
-            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
+            "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-31 22:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "2025年全国体育产业总规模与增加值数据公告",
-            "agency": "国家统计局 (NBS)",
-            "published_at": "2026-12-31",
-            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
+            "title": "夯实中央银行法律基础 加快建设金融强国",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-31 19:33",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -2593,7 +2593,7 @@
         "capital_source": "央行紧急再贷款/贴现窗口资金、存款保险基金、财政注资以及美联储 BTFP/贴现窗口等危机流动性池。",
         "operator": "各国央行金融稳定部门、财政部、存款保险机构（如 FDIC）与系统重要性银行接管团队。",
         "playbook": "出现机构挤兑时，监管通常在周末快速宣布全额兜底存款、定向提供抵押流动性工具并由大行承接资产，第一时间切断跨机构信用传染链，安抚周一开盘的金融市场。",
-        "today_analysis": "今日 VIX 报 15.55，上证指数 3,610.97，恒生指数 22,773.48。判断金融体系健康度应直接查阅央行《中国金融稳定报告》及美联储监管公告，而非轻信市场传闻。",
+        "today_analysis": "今日 VIX 报 16.82，上证指数 3,610.97，恒生指数 22,773.48。判断金融体系健康度应直接查阅央行《中国金融稳定报告》及美联储监管公告，而非轻信市场传闻。",
         "watch_signal": "留意中国人民银行与美联储关于银行资本充足率、存款保险及金融稳定的官方发布。",
         "related_metrics": [
           "vix",
@@ -2627,7 +2627,7 @@
         "capital_source": "外贸企业结售汇头寸、离岸人民币资金池（香港 CNH 存款）、跨国热钱及商业银行外汇自营头寸。",
         "operator": "央行与外汇交易中心（定中间价、发离岸央票）、国有大行离岸分支行、海外宏观对冲基金外汇台。",
         "playbook": "当做空人民币力量升温时，央行通过偏强中间价锚定预期，配合发行香港离岸央票收紧 CNH 流动性、抬高空头隔夜拆借成本，同时大行在关键整数关口提供美元流动性平滑波动。",
-        "today_analysis": "今日离岸人民币 USDCNH 报 6.6686，美元指数 DXY 报 107.15，美国 10Y 国债收益率报 5.07%，恒生科技报 3,528.55。",
+        "today_analysis": "今日离岸人民币 USDCNH 报 6.6690，美元指数 DXY 报 107.34，美国 10Y 国债收益率报 5.07%，恒生科技报 3,528.55。",
         "watch_signal": "同时盯住 DXY 强弱、每日 09:15 人民币中间价偏离度以及美方贸易公告。",
         "related_metrics": [
           "usdcnh",
@@ -2637,17 +2637,17 @@
         ],
         "related_news": [
           {
-            "title": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives, Extension of Comment Period",
-            "agency": "美国商务部 BIS (联邦公报)",
-            "published_at": "2026-12-29",
-            "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26454/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+            "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-31 22:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "Determination Regarding Price-Based Beef Safeguard Under the U.S.-Australia Free Trade Agreement",
-            "agency": "美国贸易代表 USTR (联邦公报)",
-            "published_at": "2026-12-28",
-            "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26229/determination-regarding-price-based-beef-safeguard-under-the-us-australia-free-trade-agreement",
+            "title": "夯实中央银行法律基础 加快建设金融强国",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-31 19:33",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -2662,7 +2662,7 @@
         "capital_source": "全球离岸美元债务主体、跨国企业美元现金储备、新兴市场外资配置基金以及美元货币市场基金。",
         "operator": "跨国银行外汇做市台（伦敦/纽约）、全球宏观基金及跨国企业财资中心。",
         "playbook": "恐慌期（微笑左端）海外机构急于回补美元债务与囤积美债现金，被动推升美元；繁荣期（微笑右端）全球资本涌入美股与高息美债；只有全球共振复苏时资金才外溢至非美资产压低美元。",
-        "today_analysis": "今日美元指数 DXY 报 107.15，VIX 报 15.55，伦敦现货金报 3,561.24 美元/盎司，离岸人民币 USDCNH 报 6.6686。",
+        "today_analysis": "今日美元指数 DXY 报 107.34，VIX 报 16.82，伦敦现货金报 3,575.15 美元/盎司，离岸人民币 USDCNH 报 6.6690。",
         "watch_signal": "结合 VIX 与美债收益率，判断当前 DXY 变动属于微笑曲线的“避险端”还是“增长/利差端”。",
         "related_metrics": [
           "dxy",
@@ -2697,7 +2697,7 @@
         "capital_source": "跨国商业银行美元/人民币同业资金、海外主权/资管机构（通过债券通）以及跨国企业外汇套保资金。",
         "operator": "外资大行外汇掉期（FX Swap）交易台、跨国套利基金与离岸债券投资者。",
         "playbook": "当离岸外汇掉期点偏离理论利差时，外资用美元做掉期换成人民币买入国内同业存单或短债并锁死远期汇率，赚取无汇率风险的综合美元超额收益。",
-        "today_analysis": "今日美国 10Y 收益率 5.07%、2Y 收益率 4.85%，对比中国 1Y LPR 3.00%，离岸人民币 USDCNH 报 6.6686。",
+        "today_analysis": "今日美国 10Y 收益率 5.07%、2Y 收益率 4.85%，对比中国 1Y LPR 3.00%，离岸人民币 USDCNH 报 6.6690。",
         "watch_signal": "关注美债 2Y 收益率是否见顶回落——一旦美债短端下行，中美利差压力将率先缓解。",
         "related_metrics": [
           "us2y",
@@ -2707,17 +2707,17 @@
         ],
         "related_news": [
           {
-            "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-            "agency": "美联储 (Federal Reserve)",
-            "published_at": "2026-12-31 03:00",
-            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+            "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-31 22:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
+            "title": "夯实中央银行法律基础 加快建设金融强国",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 18:03",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+            "published_at": "2026-12-31 19:33",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -2732,7 +2732,7 @@
         "capital_source": "通过投行主经纪商（PB）或外汇衍生品融入的低息货币杠杆资金（日元/瑞郎拆借）及日本本土渡边太太保证金。",
         "operator": "全球宏观对冲基金、系统化外汇 CTA 基金及跨国银行自营套息台。",
         "playbook": "平时滚动借入短期日元、买入高息新兴市场债或美股科技股；一旦日央行转鹰或 VIX 跳升突破风控阈值，止损单集中卖出风险资产并抢购日元还债，形成“日元暴涨↔风险资产暴跌”负反馈。",
-        "today_analysis": "今日 VIX 报 15.55，纳斯达克 24,729.82，比特币 51,251 美元，DXY 报 107.15。高杠杆套息交易最怕的不是慢跌，而是波动率突然跳升。",
+        "today_analysis": "今日 VIX 报 16.82，纳斯达克 24,372.15，比特币 49,193 美元，DXY 报 107.34。高杠杆套息交易最怕的不是慢跌，而是波动率突然跳升。",
         "watch_signal": "当 VIX 快速拉升至 25 以上且 DXY 与风险资产剧烈联动时，警惕套息盘集中去杠杆。",
         "related_metrics": [
           "vix",
@@ -2767,7 +2767,7 @@
         "capital_source": "出口制造业赚取的贸易外汇收入（经常项）与跨国直接投资（FDI）/证券投资资金（资本项）。",
         "operator": "外贸企业财务部门（决定何时结汇）、跨国银行代客结售汇台与跨境组合投资机构。",
         "playbook": "高美元利率下，出口商把货款留在美元定存或短期美债里“延迟结汇”；一旦美元见顶回落或年底发薪刚需临近，企业集中通过远期结汇或即期抛售美元，引发汇率脉冲式升值。",
-        "today_analysis": "今日离岸人民币 USDCNH 报 6.6686，美元指数 DXY 报 107.15，恒生指数报 22,773.48，上证指数报 3,610.97。",
+        "today_analysis": "今日离岸人民币 USDCNH 报 6.6690，美元指数 DXY 报 107.34，恒生指数报 22,773.48，上证指数报 3,610.97。",
         "watch_signal": "关注国家外汇管理局月度银行结售汇顺逆差数据及外贸出口同比增速。",
         "related_metrics": [
           "usdcnh",
@@ -2777,17 +2777,17 @@
         ],
         "related_news": [
           {
-            "title": "Determination Regarding Price-Based Beef Safeguard Under the U.S.-Australia Free Trade Agreement",
-            "agency": "美国贸易代表 USTR (联邦公报)",
-            "published_at": "2026-12-28",
-            "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26229/determination-regarding-price-based-beef-safeguard-under-the-us-australia-free-trade-agreement",
+            "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-31 22:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
+            "title": "夯实中央银行法律基础 加快建设金融强国",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 18:03",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+            "published_at": "2026-12-31 19:33",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -2802,7 +2802,7 @@
         "capital_source": "全球事件驱动对冲基金、进出口供应链企业外汇套保资金以及主题/行业 ETF 资金。",
         "operator": "政府贸易部门（USTR/BIS）发布规则；外资投行宏观策略台、跨国供应链财务部与行业长短仓基金迅速定价。",
         "playbook": "政策落地前，进口商提前“抢出口”补库存，交易员买入受影响货币的看跌期权与通胀对冲头寸；公告落地后，资金按“实际税率 vs 市场预期”差额迅速对出口链、汇率与商品重定价。",
-        "today_analysis": "今日 USDCNH 报 6.6686，COMEX 铜报 619.41 美分/磅，美国 10Y 通胀预期 2.16%。追踪贸易政策最可靠的方式是直接看美国联邦公报（BIS/USTR）一手原文。",
+        "today_analysis": "今日 USDCNH 报 6.6690，COMEX 铜报 607.20 美分/磅，美国 10Y 通胀预期 2.16%。追踪贸易政策最可靠的方式是直接看美国联邦公报（BIS/USTR）一手原文。",
         "watch_signal": "重点核对页面下方美国联邦公报（BIS / USTR）官方原文，不轻信未经证实的“关税小作文”。",
         "related_metrics": [
           "usdcnh",
@@ -2837,7 +2837,7 @@
         "capital_source": "大宗商品贸易商营运资金、周期风格公私募股票资金以及 CTA 商品期货资金。",
         "operator": "实体制造业采购总监（形成真实订单数据）；大宗贸易巨头（嘉能可/托克等）与周期行业基金经理主导市场定价。",
         "playbook": "当“新订单−产成品库存”转正拐头时，产业端率先在期货市场买入铜、钢材等原料锁定成本，股票基金同步从防御板块切向有色、化工与机械等顺周期资产。",
-        "today_analysis": "最新官方数据：中国制造业 PMI 为 49.5，非制造业 PMI 为 50.0（口径 2026年12月份），COMEX 铜报 619.41 美分/磅，沪深 300 报 3,985.80。",
+        "today_analysis": "最新官方数据：中国制造业 PMI 为 49.5，非制造业 PMI 为 50.0（口径 2026年12月份），COMEX 铜报 607.20 美分/磅，沪深 300 报 3,985.80。",
         "watch_signal": "每月末 09:30 国家统计局准时公布官方 PMI，重点拆解新订单与新出口订单分项。",
         "related_metrics": [
           "cn_pmi_make_index",
@@ -2872,7 +2872,7 @@
         "capital_source": "全球固收配置资金、利率期权短线交易资金及通胀敏感型股票/商品 ETF 资金。",
         "operator": "美欧央行决策层盯紧核心服务通胀；全球宏观利率台与程序化数据交易系统在 CPI 发布秒级反应。",
         "playbook": "CPI 发布日，机构会提前拆解房租、核心服务等细项预测；一旦核心环比超预期，资金第一时间抛售 2Y 美债与成长股、买入美元与短端利率看涨波动率。",
-        "today_analysis": "今日对照：中国最新 CPI 同比 0.6%（口径 2026年11月份），美国 10Y 市场通胀预期 2.16%，国际油价 WTI 报 79.72 美元/桶。中美当前处于截然不同的通胀象限，这正是两国货币政策分化的根源。",
+        "today_analysis": "今日对照：中国最新 CPI 同比 0.6%（口径 2026年11月份），美国 10Y 市场通胀预期 2.16%，国际油价 WTI 报 80.97 美元/桶。中美当前处于截然不同的通胀象限，这正是两国货币政策分化的根源。",
         "watch_signal": "每月 9–10 日盯中国统计局 CPI/PPI，月中盯美国 BLS 核心 CPI 环比增速。",
         "related_metrics": [
           "cn_cpi_national_same",
@@ -2907,7 +2907,7 @@
         "capital_source": "全球多资产配置基金（60/40 股债组合）、主权基金、养老金与宏观 FOF 的跨资产配置池。",
         "operator": "大型资管多资产投资委员会（CIO Office）、全天候/风险平价基金与宏观对冲基金。",
         "playbook": "按月/季评估增长与通胀象限切换，在股、债、商品、现金四大类资产间系统性再平衡；当进入滞胀象限时，传统 60/40 股债组合同时亏损，资金被迫涌向短债现金、能源与黄金。",
-        "today_analysis": "今日跨资产快照：标普 500 7,331.44、美债 10Y 5.07%、WTI 原油 79.72 美元/桶、伦敦金 3,561.24 美元/盎司。把股、债、油、金四者的同向/背离关系放在一起，就能反推市场正在交易哪个象限。",
+        "today_analysis": "今日跨资产快照：标普 500 7,244.37、美债 10Y 5.07%、WTI 原油 80.97 美元/桶、伦敦金 3,575.15 美元/盎司。把股、债、油、金四者的同向/背离关系放在一起，就能反推市场正在交易哪个象限。",
         "watch_signal": "若出现“油价涨 + 美债收益率涨 + 股市跌”组合，说明市场正在定价滞胀担忧。",
         "related_metrics": [
           "usSP500",
@@ -2942,7 +2942,7 @@
         "capital_source": "能源与矿业产业链套保保证金、商品指数基金（GSCI/BCOM）配置资金与 CTA/宏观商品对冲基金资金。",
         "operator": "OPEC+ 与大型油企/矿企（供给端）、大宗商品贸易商（实物套利）、期货 CTA 与投行大宗商品做市台。",
         "playbook": "现货紧缺时期货呈“近高远低”（Backwardation），吸引 CTA 滚仓做多赚取展期收益；地缘突发冲突时，算法与期权买盘快速推高原油隐含波动率并挤空空头。",
-        "today_analysis": "今日大宗快照：WTI 原油 79.72 美元/桶，布伦特原油 87.76 美元/桶，COMEX 铜 619.41 美分/磅，中国制造业 PMI 49.5。",
+        "today_analysis": "今日大宗快照：WTI 原油 80.97 美元/桶，布伦特原油 89.98 美元/桶，COMEX 铜 607.20 美分/磅，中国制造业 PMI 49.5。",
         "watch_signal": "重点观察铜强油弱（良性复苏）还是油强铜弱（滞胀压力），以及布伦特与 WTI 的价差变化。",
         "related_metrics": [
           "wti",
@@ -3012,7 +3012,7 @@
         "capital_source": "机构期权对冲预算、波动率目标基金（Vol-Control Funds，管理数千亿美元）以及 VIX 衍生品套利资金。",
         "operator": "CBOE 期权做市商、系统化波动率控制基金与大型机构尾部风险对冲台。",
         "playbook": "市场大跌时，机构抢购标普看跌期权保护组合，推高 VIX；随后波动率控制基金按“波动率越高、股票仓位越低”的机械规则卖出股票，放大下跌；波动率见顶回落后又机械回补仓位。",
-        "today_analysis": "FRED 官方最新 VIX 报 15.55（口径 2026-12-29），标普 500 报 7,331.44，纳斯达克 24,729.82，恒生科技 3,528.55。",
+        "today_analysis": "FRED 官方最新 VIX 报 16.82（口径 2026-12-30），标普 500 报 7,244.37，纳斯达克 24,372.15，恒生科技 3,528.55。",
         "watch_signal": "当 VIX 处在 18–25 敏感带时，任何超预期的非农、CPI 或政策公告都可能放大跨资产联动。",
         "related_metrics": [
           "vix",
@@ -3047,7 +3047,7 @@
         "capital_source": "企业债/高收益债基金（HYG/LQD）、险资信用配置盘、CLO 贷款抵押凭证与私募信贷（Private Credit）资金。",
         "operator": "信用债基金经理、投行信用交易与 CDS 做市台、不良资产/困境债对冲基金。",
         "playbook": "当企业现金流恶化或再融资墙临近，信用买方率先买入信用违约互换（CDS）保护或减持垃圾债换入国债，利差走阔直接推高企业发债门槛，提前触发衰退预警。",
-        "today_analysis": "今日美国 10Y 无风险基准报 5.07%，2Y 报 4.85%，VIX 报 15.55，标普 500 报 7,331.44。高基准利率环境下，需格外留意企业再融资压力。",
+        "today_analysis": "今日美国 10Y 无风险基准报 5.07%，2Y 报 4.85%，VIX 报 16.82，标普 500 报 7,244.37。高基准利率环境下，需格外留意企业再融资压力。",
         "watch_signal": "若股市小跌而 VIX 温和，多为正常回调；若 VIX 飙升伴随企业债信用利差急扩，才是系统性风险信号。",
         "related_metrics": [
           "us10y",
@@ -3082,7 +3082,7 @@
         "capital_source": "对冲基金与期货账户的保证金杠杆池、券商/投行主经纪商（PB）融资额度以及交易所清算保证金。",
         "operator": "交易所清算所（CME/ICE）风控系统、投行 PB 追保部门以及被迫被动减仓的杠杆多资产基金。",
         "playbook": "当资产波动超出保证金覆盖，PB 与清算所发出日内追加保证金通知（Margin Call）；基金无法按时卖出缺乏流动性的资产，只能先抛售深度最好的黄金、美债、大盘股换取现金保命。",
-        "today_analysis": "对照今日避险与风险资产快照：伦敦金 3,561.24 美元/盎司，COMEX 黄金 3,573.98 美元/盎司，DXY 107.15，VIX 15.55，比特币 51,251 美元。",
+        "today_analysis": "对照今日避险与风险资产快照：伦敦金 3,575.15 美元/盎司，COMEX 黄金 3,588.36 美元/盎司，DXY 107.34，VIX 16.82，比特币 49,193 美元。",
         "watch_signal": "区分“现金为王的流动性踩踏（金股同跌+DXY飙升）”与“普通避险（股跌金涨）”，避免在流动性冲击中误判逻辑。",
         "related_metrics": [
           "xau",
@@ -3118,7 +3118,7 @@
         "capital_source": "美国现货比特币 ETF（IBIT 等）申赎资金、稳定币（USDT/USDC）离岸流动性、加密永续合约高杠杆资金与上市公司财资配置。",
         "operator": "传统资管 ETF 授权参与商（AP）、加密原生做市商（Wintermute 等）、CME 期货基差套利基金与全球 24/7 散户。",
         "playbook": "工作日跟随美股现货 ETF 净申赎与 CME 期货基差定价；周末休市期间传统市场关闭，BTC 成为唯一连续交易的宏观风险释放阀，永续合约高杠杆爆仓常放大短线振幅。",
-        "today_analysis": "今日 BTC/USD（Kraken + CoinGecko 双源交叉验证）报 51,251 美元，同期纳斯达克报 24,729.82，伦敦金报 3,561.24 美元/盎司，美国 10Y TIPS 报 2.89%。",
+        "today_analysis": "今日 BTC/USD（Kraken + CoinGecko 双源交叉验证）报 49,193 美元，同期纳斯达克报 24,372.15，伦敦金报 3,575.15 美元/盎司，美国 10Y TIPS 报 2.89%。",
         "watch_signal": "对比 BTC 与纳指、黄金的相关性切换：与黄金同涨偏“法币信用对冲”，与纳指同跌偏“流动性收紧”。",
         "related_metrics": [
           "btc",
@@ -3153,7 +3153,7 @@
         "capital_source": "中央汇金自有长期股权收益与发债融资、国有金融资本、以及中国人民银行创设的证券基金保险公司互换便利（SFISF）等流动性支持。",
         "operator": "中央汇金投资有限责任公司及委托的头部公募/券商执行席位（具体进出不预设公开点位，季报/中报披露持仓份额）。",
         "playbook": "偏好高流动性、低个股道德风险的头部宽基 ETF（如华泰柏瑞/易方达/嘉实沪深300ETF、华夏上证50ETF、南方中证500/1000ETF）；常在关键支撑位或尾盘通过大额买单托底，放量往往对应护盘或阶段性调仓窗口。",
-        "today_analysis": "今日交易所直连监控：6 只核心宽基 ETF 合计成交 353.07 亿元（6/6 上涨，口径 2026-12-31 15:49），其中成交最活跃为 沪深300ETF（华泰柏瑞）(510300) 206.29 亿元（+0.87%）。同期上证指数报 3,610.97，沪深 300 报 3,985.80，创业板指报 2,227.20，科创 50 报 1,238.45。将宽基 ETF 合计成交额与大盘日内波动结合观察，可直观辨别当前是存量自然博弈还是护盘资金显著放量。",
+        "today_analysis": "今日交易所直连监控：6 只核心宽基 ETF 合计成交 353.07 亿元（6/6 上涨，口径 2026-12-31 16:14），其中成交最活跃为 沪深300ETF（华泰柏瑞）(510300) 206.29 亿元（+0.87%）。同期上证指数报 3,610.97，沪深 300 报 3,985.80，创业板指报 2,227.20，科创 50 报 1,238.45。将宽基 ETF 合计成交额与大盘日内波动结合观察，可直观辨别当前是存量自然博弈还是护盘资金显著放量。",
         "watch_signal": "盯紧页面「国家队宽基 ETF」模块：若单日 6 只 ETF 合计成交额较常态骤增数倍且伴随指数下影线拉起，往往是强信号。",
         "related_metrics": [
           "sh000001",
@@ -3163,17 +3163,17 @@
         ],
         "related_news": [
           {
-            "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
+            "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 18:03",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+            "published_at": "2026-12-31 22:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "中国人民银行有关部门负责人就《储值账户运营Ⅱ类（预付卡发行与受理）业务...",
+            "title": "夯实中央银行法律基础 加快建设金融强国",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 16:11",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122516115374145/index.html",
+            "published_at": "2026-12-31 19:33",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -3188,7 +3188,7 @@
         "capital_source": "石油/天然气出口财政盈余（中东、挪威）、长期经常账户贸易顺差积累的外汇储备（亚洲等新兴经济体）。",
         "operator": "各国央行外汇储备管理局（保守稳健，重流动性）与独立主权财富基金投资团队（配置全球股债、基建与 AI 股权）。",
         "playbook": "央行外储主要通过美联储托管账户买短/中期美债，并在伦敦场外现货市场分批增持实物黄金；主权基金则按全球市值权重做长期被动底仓，同时在一级/二级市场逆周期抄底核心战略资产。",
-        "today_analysis": "对照主权资金最核心的两大锚：伦敦现货黄金报 3,561.24 美元/盎司，美国 10Y 国债收益率报 5.07%，布伦特原油报 87.76 美元/桶，美元指数 DXY 报 107.15。当油价坚挺或实际利率偏高（10Y TIPS 2.89%）而金价依然强势时，主权与央行买盘往往是背后的隐形推手。",
+        "today_analysis": "对照主权资金最核心的两大锚：伦敦现货黄金报 3,575.15 美元/盎司，美国 10Y 国债收益率报 5.07%，布伦特原油报 89.98 美元/桶，美元指数 DXY 报 107.34。当油价坚挺或实际利率偏高（10Y TIPS 2.89%）而金价依然强势时，主权与央行买盘往往是背后的隐形推手。",
         "watch_signal": "定期跟踪 IMF COFER 全球外储货币占比、美国财政部 TIC 外国持美债月报以及世界黄金协会季度央行购金数据。",
         "related_metrics": [
           "xau",
@@ -3198,17 +3198,17 @@
         ],
         "related_news": [
           {
-            "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
+            "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 18:03",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+            "published_at": "2026-12-31 22:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "中国人民银行有关部门负责人就《储值账户运营Ⅱ类（预付卡发行与受理）业务...",
+            "title": "夯实中央银行法律基础 加快建设金融强国",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 16:11",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122516115374145/index.html",
+            "published_at": "2026-12-31 19:33",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -3223,7 +3223,7 @@
         "capital_source": "商业银行存款、货币市场基金（MMF）隔夜回购出借资金、以及美联储常备回购便利（SRF）后备额度。",
         "operator": "摩根大通、高盛、美银、花旗等一级交易商固定收益自营/做市台，以及商业银行资产负债管理部（ALM）。",
         "playbook": "一级交易商必须参与每一场美债拍卖并兜底未认购份额，拿到债券后通过 Repo 市场向货基质押借入美元融资，再逐步分销给保险、养老金与对冲基金；一旦资产负债表满载，就会提高做市点差甚至引发债市剧烈波动。",
-        "today_analysis": "今日全球债市核心定价锚：美国 10Y 收益率 5.07%，2Y 收益率 4.85%，10Y–2Y 利差 0.23%，VIX 15.55。银行与一级交易商的资产负债表松紧，决定了美债拍卖能否平稳消化以及风险资产的融资成本。",
+        "today_analysis": "今日全球债市核心定价锚：美国 10Y 收益率 5.07%，2Y 收益率 4.85%，10Y–2Y 利差 0.23%，VIX 16.82。银行与一级交易商的资产负债表松紧，决定了美债拍卖能否平稳消化以及风险资产的融资成本。",
         "watch_signal": "留意每季末/年末回购利率是否异动、美债拍卖尾部利差（Tail），以及美联储是否提及放宽 SLR 银行杠杆率监管。",
         "related_metrics": [
           "us10y",
@@ -3258,7 +3258,7 @@
         "capital_source": "美国居民 401(k)/IRA 退休金自动扣款、全球个人与机构低费率 ETF 定投申购资金。",
         "operator": "大型被动资管指数复制团队、标普/MSCI/富时指数编制委员会，以及负责一二级市场套利的授权参与商（AP）。",
         "playbook": "只要有资金申购 SPY/VOO/QQQ，AP 就在二级市场按精确权重买齐一篮子成分股换取 ETF 份额，不判断贵贱；每逢 3/6/9/12 月指数再平衡生效日尾盘，被动基金必须在收盘竞价（MOC）完成调仓，常引发个股尾盘放量异动。",
-        "today_analysis": "今日全球核心被动指数锚：标普 500 报 7,331.44，纳斯达克综合报 24,729.82，沪深 300 报 3,985.80，恒生指数报 22,773.48。美股与 A 股宽基 ETF 占比持续攀升，意味着指数权重结构本身已经成为核心定价变量。",
+        "today_analysis": "今日全球核心被动指数锚：标普 500 报 7,244.37，纳斯达克综合报 24,372.15，沪深 300 报 3,985.80，恒生指数报 22,773.48。美股与 A 股宽基 ETF 占比持续攀升，意味着指数权重结构本身已经成为核心定价变量。",
         "watch_signal": "重点留意每季 MSCI、标普 500 及沪深 300 样本股调整生效日尾盘，以及美股宽基 ETF 周度资金净流入/流出转向。",
         "related_metrics": [
           "usSP500",
@@ -3293,7 +3293,7 @@
         "capital_source": "机构 LP（大学捐赠基金、养老金、家族办公室）出资 + 投行主经纪商（PB）提供的多倍保证金期货杠杆。",
         "operator": "桥水/都铎等宏观对冲基金经理，以及 AHL、Winton 等系统化 CTA 量化趋势模型团队。",
         "playbook": "主要使用流动性极佳的股指期货、美债期货、外汇远期和商品期货建仓（资本效率极高）；CTA 严格按价格动量（如 20/50/200 日趋势信号）和波动率倒数定仓位，不预测顶底，只在趋势确立后顺势推波助澜。",
-        "today_analysis": "观察 CTA 最活跃的跨资产战场的今日快照：标普 500 7,331.44、美国 10Y 5.07%、美元指数 DXY 107.15、WTI 原油 79.72 美元/桶、伦敦金 3,561.24 美元/盎司。当多个市场同时出现单边急涨急跌而缺乏新消息时，往往是 CTA 触发了关键均线的机械调仓点位。",
+        "today_analysis": "观察 CTA 最活跃的跨资产战场的今日快照：标普 500 7,244.37、美国 10Y 5.07%、美元指数 DXY 107.34、WTI 原油 80.97 美元/桶、伦敦金 3,575.15 美元/盎司。当多个市场同时出现单边急涨急跌而缺乏新消息时，往往是 CTA 触发了关键均线的机械调仓点位。",
         "watch_signal": "盯紧主要指数与美债收益率的 50 日/200 日关键技术位，以及 CFTC 每周持仓报告（COT）中投机净头寸拥挤度。",
         "related_metrics": [
           "usSP500",
@@ -3329,7 +3329,7 @@
         "capital_source": "全球主权/养老金锁定期资金（常带多年赎回限制）叠加投行 PB 提供的 5–10 倍多空总杠杆额度。",
         "operator": "多策略平台中央风控委员会（CRO）与各细分行业 PM（Pod），以及风险平价自动再平衡系统。",
         "playbook": "平时维持市场中性（做多强势股、做空弱势股）或低波高杠杆套利（如美债现货/期货基差交易）；一旦市场剧烈震荡，中央风控立即强令“降总敞口”——同时卖出多头、买回空头，导致好股暴跌、垃圾股暴涨的“量化踩踏”异象。",
-        "today_analysis": "今日系统性风控晴雨表：VIX 报 15.55，纳斯达克报 24,729.82，美国 10Y 收益率 5.07%，比特币报 51,251 美元。当 VIX 从低位突然跳升且股债同跌时，高杠杆 Pod 与风险平价资金往往是最先被动减仓的边际卖盘。",
+        "today_analysis": "今日系统性风控晴雨表：VIX 报 16.82，纳斯达克报 24,372.15，美国 10Y 收益率 5.07%，比特币报 49,193 美元。当 VIX 从低位突然跳升且股债同跌时，高杠杆 Pod 与风险平价资金往往是最先被动减仓的边际卖盘。",
         "watch_signal": "观察高动量拥挤股与弱势空头股是否出现剧烈反向剧震（Factor Rotation），这是多策略平台集体降杠杆的典型指纹。",
         "related_metrics": [
           "vix",
@@ -3364,7 +3364,7 @@
         "capital_source": "顶尖高频做市商自有净资本、清算会员信用额度及证券借贷融资池。",
         "operator": "Citadel Securities、Jane Street、Optiver、Susquehanna（SIG）等全球期权做市巨头的高频对冲引擎。",
         "playbook": "散户与机构买入大量 0DTE 看涨/看跌期权时，做市商作为对手方接单，并按实时 Delta/Gamma 变化在标普期货（ES）与个股现货中毫秒级动态对冲；大额期权到期行权价附近常形成“磁吸钉住效应（Pinning）”。",
-        "today_analysis": "今日美股波动与期权定价窗口：标普 500 报 7,331.44，纳斯达克报 24,729.82，VIX 波动率指数报 15.55。当 VIX 处于低位（正 Gamma 居多）时大盘往往窄幅磨蹭；一旦跌破关键期权集中行权价进入负 Gamma 区，尾盘常出现急加速。",
+        "today_analysis": "今日美股波动与期权定价窗口：标普 500 报 7,244.37，纳斯达克报 24,372.15，VIX 波动率指数报 16.82。当 VIX 处于低位（正 Gamma 居多）时大盘往往窄幅磨蹭；一旦跌破关键期权集中行权价进入负 Gamma 区，尾盘常出现急加速。",
         "watch_signal": "留意每逢月度期权到期日（OPEX）及季度“四巫日”前后的盘中振幅放大与尾盘反转现象。",
         "related_metrics": [
           "usSP500",
@@ -3398,7 +3398,7 @@
         "capital_source": "居民持续缴纳的寿险/年金保费、企业年金与主权养老保险（如社保基金、CalPERS、日本 GPIF）。",
         "operator": "大型保险资管投资决策委员会（如平安/国寿资管）、全球养老金理事会及其委外管理人。",
         "playbook": "以“配置盘”为主、极少追涨杀跌：债市逢收益率冲高就买入 10Y–30Y 超长国债锁息；权益端在新会计准则（IFRS9）下偏好计入 FVOCI 的高股息蓝筹（靠分红入利润表、免受股价波动冲击）。",
-        "today_analysis": "对照中美长钱定价锚：中国 5Y LPR 3.50%、沪深 300 3,985.80、恒生指数 22,773.48；美国 10Y 国债收益率 5.07%、标普 500 7,331.44。国内低利率与海外高利率的差异，决定了中国险资积极抢筹高股息资产，而欧美养老金则能用高息长债轻松满足精算回报目标。",
+        "today_analysis": "对照中美长钱定价锚：中国 5Y LPR 3.50%、沪深 300 3,985.80、恒生指数 22,773.48；美国 10Y 国债收益率 5.07%、标普 500 7,244.37。国内低利率与海外高利率的差异，决定了中国险资积极抢筹高股息资产，而欧美养老金则能用高息长债轻松满足精算回报目标。",
         "watch_signal": "关注金融监管总局对险资权益投资比例/长周期考核的政策变化，以及季末全球养老金股债再平衡方向。",
         "related_metrics": [
           "cn_lpr_lpr5y",
@@ -3408,17 +3408,17 @@
         ],
         "related_news": [
           {
-            "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
+            "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 18:03",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+            "published_at": "2026-12-31 22:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "中国人民银行有关部门负责人就《储值账户运营Ⅱ类（预付卡发行与受理）业务...",
+            "title": "夯实中央银行法律基础 加快建设金融强国",
             "agency": "中国人民银行 (PBOC)",
-            "published_at": "2026-12-25 16:11",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122516115374145/index.html",
+            "published_at": "2026-12-31 19:33",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -3433,7 +3433,7 @@
         "capital_source": "居民银行存款搬家（公募申购）、高净值个人与券商融资融券授信（两融杠杆）、短线游资自有资金及量化私募指增资金。",
         "operator": "主动权益公募基金经理（受相对排名与申赎约束）、券商营业部大户/游资席位，以及 A 股量化私募算法。",
         "playbook": "公募在业绩排名驱动下容易形成景气赛道抱团，面对大额赎回只能被动降仓；游资专注涨停板情绪接力与政策题材博弈；量化私募则在中小盘高换手区间通过 T+0 统计套利提供并消耗日内流动性。",
-        "today_analysis": "今日 A 股高弹性与大盘对照：创业板指报 2,227.20，科创 50 报 1,238.45，上证指数报 3,610.97；同日国家队风向标方面，6 只核心宽基 ETF 合计成交 353.07 亿元（6/6 上涨，口径 2026-12-31 15:49），其中成交最活跃为 沪深300ETF（华泰柏瑞）(510300) 206.29 亿元（+0.87%）。对比“双创（成长/游资/两融活跃区）”与“宽基 ETF（机构/国家队主阵地）”的强弱，可迅速判断当下是谁在掌握盘面定价权。",
+        "today_analysis": "今日 A 股高弹性与大盘对照：创业板指报 2,227.20，科创 50 报 1,238.45，上证指数报 3,610.97；同日国家队风向标方面，6 只核心宽基 ETF 合计成交 353.07 亿元（6/6 上涨，口径 2026-12-31 16:14），其中成交最活跃为 沪深300ETF（华泰柏瑞）(510300) 206.29 亿元（+0.87%）。对比“双创（成长/游资/两融活跃区）”与“宽基 ETF（机构/国家队主阵地）”的强弱，可迅速判断当下是谁在掌握盘面定价权。",
         "watch_signal": "重点跟踪 A 股全市场成交额能否维持活跃、融资余额净增减，以及创业板/科创 50 与上证 50/沪深 300 的风格剪刀差。",
         "related_metrics": [
           "sz399006",
@@ -3443,17 +3443,17 @@
         ],
         "related_news": [
           {
-            "title": "2025年全国专利密集型产业增加值数据公告",
-            "agency": "国家统计局 (NBS)",
-            "published_at": "2026-12-31",
-            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
+            "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决...",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-31 22:13",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123122133821635/index.html",
             "tier_label": "官方一手"
           },
           {
-            "title": "2025年全国体育产业总规模与增加值数据公告",
-            "agency": "国家统计局 (NBS)",
-            "published_at": "2026-12-31",
-            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
+            "title": "夯实中央银行法律基础 加快建设金融强国",
+            "agency": "中国人民银行 (PBOC)",
+            "published_at": "2026-12-31 19:33",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026123119335154592/index.html",
             "tier_label": "官方一手"
           }
         ]
@@ -3468,7 +3468,7 @@
         "capital_source": "上市公司巨额自由现金流（或低息发债融资），以及实体矿企、油企、冶炼厂与航空公司的经营现金流与授信保证金。",
         "operator": "上市公司 CFO/财资部（委托投行按 SEC 10b-18 规则执行回购）、实体产业企业风险管理与套保交易台。",
         "playbook": "回购执行台按 VWAP（成交量加权均价）每日稳定买入自家股票、逢回调加大买入力度；产业套保台则反向操作——油价/铜价暴涨超过成本线时在期货端做空锁利，跌破行业成本线时减少套保甚至锁价囤货。",
-        "today_analysis": "今日权益回购核心锚与大宗套保战场：标普 500 报 7,331.44，纳斯达克报 24,729.82；大宗端 WTI 原油报 79.72 美元/桶，COMEX 铜报 619.41 美分/磅，COMEX 期金报 3,573.98 美元/盎司。理解产业资本的“逆向套保”与龙头的“回购节奏”，才能看懂许多看似违背情绪的筑底与滞涨。",
+        "today_analysis": "今日权益回购核心锚与大宗套保战场：标普 500 报 7,244.37，纳斯达克报 24,372.15；大宗端 WTI 原油报 80.97 美元/桶，COMEX 铜报 607.20 美分/磅，COMEX 期金报 3,588.36 美元/盎司。理解产业资本的“逆向套保”与龙头的“回购节奏”，才能看懂许多看似违背情绪的筑底与滞涨。",
         "watch_signal": "留意每季度美股财报季前后的“回购静默期窗口”，以及原油/铜价触及行业边际成本线时的期货远近月结构变化。",
         "related_metrics": [
           "usSP500",
@@ -3497,16 +3497,6 @@
     ]
   },
   "calendar": [
-    {
-      "date": "2026-12-31",
-      "time_bjt": "09:30",
-      "country": "CN",
-      "title": "中国官方制造业 / 非制造业 PMI（国家统计局）",
-      "importance": "high",
-      "agency": "国家统计局 (NBS)",
-      "source_url": "https://www.stats.gov.cn/sj/zxfb/",
-      "note": "每月末 09:30 公布"
-    },
     {
       "date": "2027-01-01",
       "time_bjt": "21:30",
