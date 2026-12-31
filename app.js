@@ -1,7 +1,8 @@
 (() => {
   const CORE_IDS = [
-    "sh000001", "sz399006", "sh000688", "hkHSI", "usdcnh",
-    "usSP500", "usIXIC", "xau", "dxy", "us10y",
+    "sh000001", "sz399001", "sz399006", "sh000688",
+    "hkHSI", "hkHSTECH", "usSP500", "usIXIC",
+    "usdcnh", "dxy", "xau", "us10y",
   ];
 
   const CORE_SHORT_NAMES = {
@@ -66,6 +67,23 @@
     return `<span class="delta delta-flat">--</span>`;
   }
 
+  function fmtYtd(m) {
+    const baseTip = m.ytd_base_date
+      ? `${m.ytd_year || ""} 年内变动（基准 ${m.ytd_base_date} 收盘 ${m.ytd_base_value}）`
+      : "年初至今变动";
+    if (m.ytd_pct !== null && m.ytd_pct !== undefined) {
+      const cls = m.ytd_pct > 0 ? "up" : m.ytd_pct < 0 ? "down" : "flat";
+      const s = m.ytd_pct > 0 ? "+" : "";
+      return `<span class="ytd-val ${cls}" title="${esc(baseTip)}">${s}${Number(m.ytd_pct).toFixed(2)}%</span>`;
+    }
+    if (m.ytd_bp !== null && m.ytd_bp !== undefined) {
+      const cls = m.ytd_bp > 0 ? "up" : m.ytd_bp < 0 ? "down" : "flat";
+      const s = m.ytd_bp > 0 ? "+" : "";
+      return `<span class="ytd-val ${cls}" title="${esc(baseTip)}">${s}${m.ytd_bp}bp</span>`;
+    }
+    return `<span class="dim">--</span>`;
+  }
+
   function renderTierBadge(tier, titleText) {
     const meta = TIER_META[tier] || TIER_META.unavailable;
     return `<span class="tier-badge ${meta.cls}" title="${esc(titleText || meta.short)}"><i class="t-dot"></i>${meta.short}</span>`;
@@ -94,7 +112,7 @@
 
     const lineD = pts.map(([x, y], i) => `${i === 0 ? "M" : "L"}${x},${y}`).join(" ");
     const areaD = `${lineD} L${pts[pts.length - 1][0]},${h} L${pts[0][0]},${h} Z`;
-    const trend = (m?.pct ?? m?.change ?? (nums[nums.length - 1] - nums[0]));
+    const trend = nums[nums.length - 1] - nums[0];
     const color = trend > 0 ? "var(--up)" : trend < 0 ? "var(--down)" : "var(--text-muted)";
     const [lx, ly] = pts[pts.length - 1];
 
@@ -131,8 +149,13 @@
         : "<span>--</span>";
       const dateShort = (m.as_of || "").slice(5, 16) || "--";
       const unitShort = m.unit === "点" || m.unit === "美元/盎司" ? "" : m.unit;
-      const sparkHtml = m.sparkline?.length >= 2
-        ? `<div class="core-spark-row"><span class="core-spark-label">近${m.sparkline.length}期</span>${renderSparkline(m.sparkline, m, false)}</div>`
+      const hasYtd = m.ytd_pct != null || m.ytd_bp != null;
+      const ytdHtml = hasYtd
+        ? `<span class="core-ytd"><span class="core-ytd-lbl">年内</span>${fmtYtd(m)}</span>`
+        : `<span class="core-ytd"><span class="core-ytd-lbl">近${m.sparkline?.length || 0}期</span></span>`;
+      const sparkSvg = m.sparkline?.length >= 2 ? renderSparkline(m.sparkline, m, false) : "";
+      const sparkHtml = hasYtd || sparkSvg
+        ? `<div class="core-spark-row">${ytdHtml}${sparkSvg}</div>`
         : "";
 
       const displayName = CORE_SHORT_NAMES[id] || m.name;
@@ -193,7 +216,8 @@
           <tr>
             <th>指标</th>
             <th style="text-align:right">最新值</th>
-            <th>变动</th>
+            <th>日变动</th>
+            <th>年内 YTD</th>
             <th>近20期走势</th>
             <th>验证</th>
             <th>口径</th>
@@ -211,6 +235,7 @@
                   <td title="${esc(m.note || m.name)}">${esc(m.name)}</td>
                   <td class="num">${fmtNum(m.value, m.decimals)} <span class="core-unit">${esc(m.unit)}</span></td>
                   <td>${fmtDelta(m)}</td>
+                  <td>${fmtYtd(m)}</td>
                   <td>${renderSparkline(m.sparkline, m, true)}</td>
                   <td>${renderTierBadge(m.tier, m.cross_check?.detail || m.tier_label)}</td>
                   <td class="mono dim">${esc(m.as_of || "--")}</td>
@@ -242,6 +267,12 @@
         const sign = pct > 0 ? "+" : "";
         const sharePct = totalYi > 0 ? (Number(item.amount_yi || 0) / totalYi) * 100 : 0;
         const barW = Math.min(100, Math.max(2, sharePct)).toFixed(1);
+        const etfYtdCls = item.ytd_pct > 0 ? "up" : item.ytd_pct < 0 ? "down" : "flat";
+        const etfYtdSign = item.ytd_pct > 0 ? "+" : "";
+        const etfYtdTip = item.ytd_base_date ? `前复权基准 ${item.ytd_base_date} 收盘 ${item.ytd_base_value}` : "";
+        const etfYtdHtml = item.ytd_pct != null
+          ? `<span class="etf-ytd ${etfYtdCls}" title="${esc(etfYtdTip)}">年内 ${etfYtdSign}${Number(item.ytd_pct).toFixed(1)}%</span>`
+          : "";
         return `
           <a class="etf-cell" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" title="点击查看 ${esc(item.name)} 行情（占 6 只合计成交 ${sharePct.toFixed(1)}%）">
             <div class="etf-main">
@@ -255,6 +286,7 @@
               </div>
             </div>
             <div class="etf-share-row">
+              ${etfYtdHtml}
               <div class="etf-bar-track"><div class="etf-bar-fill" style="width:${barW}%"></div></div>
               <span class="etf-share-pct">${sharePct.toFixed(1)}%</span>
             </div>

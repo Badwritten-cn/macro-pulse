@@ -68,7 +68,7 @@ def http_get(url: str, headers: dict[str, str] | None = None, timeout: int = 12)
 
 def fetch_fred_series(series_id: str) -> dict[str, Any]:
     """Fetch a FRED series CSV via curl (official Federal Reserve Bank of St. Louis)."""
-    since = (dt.date.today() - dt.timedelta(days=120)).isoformat()
+    since = f"{dt.date.today().year - 1}-12-10"
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={since}"
     source_page = f"https://fred.stlouisfed.org/series/{series_id}"
     cmd = ["curl", "-sS", "-L", "--max-time", "15", url]
@@ -103,6 +103,7 @@ def fetch_fred_series(series_id: str) -> dict[str, Any]:
             "pct": pct,
             "as_of": latest_date,
             "sparkline": spark,
+            "history_rows": rows,
             "source_name": "FRED (美联储圣路易斯分行)",
             "source_url": source_page,
             "is_official": True,
@@ -114,7 +115,7 @@ def fetch_fred_series(series_id: str) -> dict[str, Any]:
 def fetch_tencent_quotes() -> dict[str, dict[str, Any]]:
     """Fetch A-share, HK, US indices, and National Team broad-based ETFs from Tencent Finance."""
     codes = [
-        "sh000001", "sh000300", "sz399006", "sh000688",
+        "sh000001", "sz399001", "sh000300", "sz399006", "sh000688",
         "hkHSI", "hkHSTECH", "usINX", "usIXIC",
         "sh510300", "sh510310", "sz159919", "sh510050", "sh510500", "sh512100",
     ]
@@ -166,7 +167,7 @@ def fetch_sina_quotes() -> dict[str, dict[str, Any]]:
     codes = [
         "hf_XAU", "hf_GC", "hf_CL", "hf_OIL", "hf_HG",
         "fx_susdcnh", "DINIW", "gb_inx", "gb_ixic",
-        "sh000001", "sh000300", "sz399006", "sh000688", "rt_hkHSI",
+        "sh000001", "sz399001", "sh000300", "sz399006", "sh000688", "rt_hkHSI",
     ]
     url = f"https://hq.sinajs.cn/list={','.join(codes)}"
     status, body, err = http_get(url, headers={"Referer": "https://finance.sina.com.cn/"})
@@ -239,7 +240,7 @@ def fetch_sina_quotes() -> dict[str, dict[str, Any]]:
                     "source_url": "https://finance.sina.com.cn/stock/usstock/",
                     "is_official": False,
                 }
-            elif code in ("sh000001", "sh000300", "sz399006", "sh000688"):
+            elif code in ("sh000001", "sz399001", "sh000300", "sz399006", "sh000688"):
                 # [0]=name, [1]=open, [2]=prev_close, [3]=price, ..., [30]=date, [31]=time
                 price = float(vals[3])
                 prev = float(vals[2]) if len(vals) > 2 and vals[2] else None
@@ -291,9 +292,10 @@ def fetch_eastmoney_macro() -> dict[str, dict[str, Any]]:
     ]
     out: dict[str, dict[str, Any]] = {}
     for key, rpt, sort_col in specs:
+        page_size = 24 if key == "lpr" else 12
         url = (
             f"https://datacenter-web.eastmoney.com/api/data/v1/get?"
-            f"reportName={rpt}&columns=ALL&pageSize=6&sortColumns={sort_col}&sortTypes=-1"
+            f"reportName={rpt}&columns=ALL&pageSize={page_size}&sortColumns={sort_col}&sortTypes=-1"
         )
         status, body, err = http_get(url)
         if status != 200:
@@ -365,6 +367,151 @@ def fetch_crypto() -> dict[str, dict[str, Any]]:
     else:
         out["coingecko"] = {"ok": False, "error": err or f"HTTP {st}"}
 
+    return out
+
+
+def fetch_tencent_kline(code: str, qfq: bool = False) -> list[tuple[str, float]]:
+    """Fetch daily closing kline history from Tencent Finance for YTD & 20-day sparkline."""
+    adj = "qfq" if qfq else ""
+    url = f"https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param={code},day,,,300,{adj}"
+    st, body, _ = http_get(url, timeout=12)
+    if st != 200:
+        return []
+    try:
+        j = json.loads(body.decode("utf-8", "ignore"))
+        d = (j.get("data") or {}).get(code) or {}
+        raw_rows = d.get("qfqday") if qfq else (d.get("day") or d.get("qfqday"))
+        rows: list[tuple[str, float]] = []
+        for r in raw_rows or []:
+            if len(r) >= 3 and r[0] and r[2]:
+                rows.append((str(r[0])[:10], float(r[2])))
+        return rows
+    except Exception:
+        return []
+
+
+def fetch_sina_futures_kline(symbol: str) -> list[tuple[str, float]]:
+    """Fetch daily closing history for global futures/spot (e.g. XAU) from Sina Finance."""
+    url = f"https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var/GlobalFuturesService.getGlobalFuturesDailyKLine?symbol={symbol}"
+    st, body, _ = http_get(url, headers={"Referer": "https://finance.sina.com.cn/"}, timeout=15)
+    if st != 200:
+        return []
+    try:
+        txt = body.decode("utf-8", "ignore")
+        s_idx = txt.find("[")
+        e_idx = txt.rfind("]")
+        if s_idx == -1 or e_idx == -1:
+            return []
+        arr = json.loads(txt[s_idx : e_idx + 1])
+        rows: list[tuple[str, float]] = []
+        for r in arr[-400:]:
+            d_str = str(r.get("date") or "")[:10]
+            c_val = r.get("close")
+            if d_str and c_val not in (None, ""):
+                rows.append((d_str, float(c_val)))
+        return rows
+    except Exception:
+        return []
+
+
+def fetch_sina_forex_kline(symbol: str) -> list[tuple[str, float]]:
+    """Fetch daily closing history for FX (e.g. fx_susdcnh) from Sina Finance."""
+    url = f"https://vip.stock.finance.sina.com.cn/forex/api/jsonp.php/var/NewForexService.getDayKLine?symbol={symbol}"
+    st, body, _ = http_get(url, headers={"Referer": "https://finance.sina.com.cn/"}, timeout=15)
+    if st != 200:
+        return []
+    try:
+        txt = body.decode("utf-8", "ignore")
+        q1 = txt.find('"')
+        q2 = txt.rfind('"')
+        if q1 == -1 or q2 <= q1:
+            return []
+        payload = txt[q1 + 1 : q2]
+        rows: list[tuple[str, float]] = []
+        for item in payload.split("|")[-400:]:
+            parts = [p.strip() for p in item.split(",") if p.strip()]
+            # format: date,open,low,high,close
+            if len(parts) >= 5 and len(parts[0]) == 10:
+                rows.append((parts[0], float(parts[4])))
+        return rows
+    except Exception:
+        return []
+
+
+def fetch_yahoo_kline(symbol: str, scale: float = 1.0) -> list[tuple[str, float]]:
+    """Fetch daily closing history from Yahoo Finance chart API."""
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=2y&interval=1d"
+    st, body, _ = http_get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=12)
+    if st != 200:
+        return []
+    try:
+        j = json.loads(body.decode("utf-8", "ignore"))
+        res = (j.get("chart") or {}).get("result") or []
+        if not res:
+            return []
+        ts_list = res[0].get("timestamp") or []
+        closes = ((res[0].get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
+        rows: list[tuple[str, float]] = []
+        for ts, c in zip(ts_list, closes):
+            if c is None:
+                continue
+            d_str = dt.datetime.fromtimestamp(ts, dt.timezone.utc).strftime("%Y-%m-%d")
+            rows.append((d_str, round(float(c) * scale, 6)))
+        return rows
+    except Exception:
+        return []
+
+
+def fetch_kraken_daily_ohlc() -> list[tuple[str, float]]:
+    """Fetch daily BTC/USD closing history from Kraken exchange."""
+    since_ts = int(dt.datetime(dt.date.today().year - 1, 12, 10, tzinfo=dt.timezone.utc).timestamp())
+    url = f"https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since={since_ts}"
+    st, body, _ = http_get(url, timeout=12)
+    if st != 200:
+        return []
+    try:
+        j = json.loads(body.decode("utf-8", "ignore"))
+        raw = (j.get("result") or {}).get("XXBTZUSD") or []
+        rows: list[tuple[str, float]] = []
+        for r in raw:
+            d_str = dt.datetime.fromtimestamp(int(r[0]), dt.timezone.utc).strftime("%Y-%m-%d")
+            rows.append((d_str, float(r[4])))
+        return rows
+    except Exception:
+        return []
+
+
+def compute_ytd(
+    current_val: float | None,
+    as_of: str | None,
+    rows: list[tuple[str, float]],
+    mode: str = "pct",
+) -> dict[str, Any]:
+    """Compute YTD change (% or bp) using the last trading day close of (ref_year - 1)."""
+    if current_val is None or not rows:
+        return {}
+    ref_year = None
+    if as_of and len(as_of) >= 4 and as_of[:4].isdigit():
+        ref_year = int(as_of[:4])
+    if ref_year is None:
+        ref_year = int(rows[-1][0][:4])
+    prev_year = ref_year - 1
+    prev_prefix = f"{prev_year}-"
+    prev_rows = [r for r in rows if r[0].startswith(prev_prefix)]
+    if not prev_rows:
+        return {}
+    base_date, base_val = prev_rows[-1]
+    if base_val == 0:
+        return {}
+    out: dict[str, Any] = {
+        "ytd_year": ref_year,
+        "ytd_base_date": base_date,
+        "ytd_base_value": round(base_val, 4),
+    }
+    if mode == "bp":
+        out["ytd_bp"] = int(round((float(current_val) - base_val) * 100.0))
+    else:
+        out["ytd_pct"] = round((float(current_val) - base_val) / abs(base_val) * 100.0, 2)
     return out
 
 
@@ -550,13 +697,42 @@ def main() -> None:
     fred_ids = ["SP500", "NASDAQCOM", "DGS10", "DGS2", "DFII10", "T10Y2Y", "T10YIE", "VIXCLS", "DCOILWTICO", "DCOILBRENTEU"]
     fred_data: dict[str, dict[str, Any]] = {}
 
-    with ThreadPoolExecutor(max_workers=9) as ex:
+    tc_kline_specs: list[tuple[str, str, bool]] = [
+        ("sh000001", "sh000001", False),
+        ("sz399001", "sz399001", False),
+        ("sh000300", "sh000300", False),
+        ("sz399006", "sz399006", False),
+        ("sh000688", "sh000688", False),
+        ("hkHSI", "hkHSI", False),
+        ("hkHSTECH", "hkHSTECH", False),
+        ("usSP500", "us.INX", False),
+        ("usIXIC", "us.IXIC", False),
+        ("etf_sh510300", "sh510300", True),
+        ("etf_sh510310", "sh510310", True),
+        ("etf_sz159919", "sz159919", True),
+        ("etf_sh510050", "sh510050", True),
+        ("etf_sh510500", "sh510500", True),
+        ("etf_sh512100", "sh512100", True),
+    ]
+    hist_map: dict[str, list[tuple[str, float]]] = {}
+
+    with ThreadPoolExecutor(max_workers=16) as ex:
         fut_tencent = ex.submit(fetch_tencent_quotes)
         fut_sina = ex.submit(fetch_sina_quotes)
         fut_em = ex.submit(fetch_eastmoney_macro)
         fut_crypto = ex.submit(fetch_crypto)
         fut_news = ex.submit(fetch_all_announcements)
         fut_fred = {sid: ex.submit(fetch_fred_series, sid) for sid in fred_ids}
+        fut_tc_kl = {key: ex.submit(fetch_tencent_kline, sym, qfq) for key, sym, qfq in tc_kline_specs}
+        fut_xau_kl = ex.submit(fetch_sina_futures_kline, "XAU")
+        fut_cnh_kl = ex.submit(fetch_sina_forex_kline, "fx_susdcnh")
+        fut_cny_fb = ex.submit(fetch_yahoo_kline, "CNY=X", 1.0)
+        fut_dxy_kl = ex.submit(fetch_yahoo_kline, "DX-Y.NYB", 1.0)
+        fut_gc_kl = ex.submit(fetch_yahoo_kline, "GC=F", 1.0)
+        fut_hg_kl = ex.submit(fetch_yahoo_kline, "HG=F", 100.0)
+        fut_cl_kl = ex.submit(fetch_yahoo_kline, "CL=F", 1.0)
+        fut_bz_kl = ex.submit(fetch_yahoo_kline, "BZ=F", 1.0)
+        fut_btc_kl = ex.submit(fetch_kraken_daily_ohlc)
 
         tencent = fut_tencent.result()
         sina = fut_sina.result()
@@ -565,6 +741,22 @@ def main() -> None:
         announcements = fut_news.result()
         for sid, fut in fut_fred.items():
             fred_data[sid] = fut.result()
+        for key, fut in fut_tc_kl.items():
+            hist_map[key] = fut.result()
+        hist_map["xau"] = fut_xau_kl.result()
+        hist_map["usdcnh"] = fut_cnh_kl.result() or fut_cny_fb.result()
+        hist_map["dxy"] = fut_dxy_kl.result()
+        hist_map["gc"] = fut_gc_kl.result()
+        hist_map["copper"] = fut_hg_kl.result()
+        hist_map["wti"] = fut_cl_kl.result() or (fred_data.get("DCOILWTICO") or {}).get("history_rows") or []
+        hist_map["brent"] = fut_bz_kl.result() or (fred_data.get("DCOILBRENTEU") or {}).get("history_rows") or []
+        hist_map["btc"] = fut_btc_kl.result()
+        hist_map["vix"] = (fred_data.get("VIXCLS") or {}).get("history_rows") or []
+        hist_map["us10y"] = (fred_data.get("DGS10") or {}).get("history_rows") or []
+        hist_map["us2y"] = (fred_data.get("DGS2") or {}).get("history_rows") or []
+        hist_map["tips10y"] = (fred_data.get("DFII10") or {}).get("history_rows") or []
+        hist_map["t10y2y"] = (fred_data.get("T10Y2Y") or {}).get("history_rows") or []
+        hist_map["t10yie"] = (fred_data.get("T10YIE") or {}).get("history_rows") or []
 
     metrics: list[dict[str, Any]] = []
 
@@ -572,6 +764,11 @@ def main() -> None:
     metrics.append(build_metric(
         "sh000001", "上证指数", "equities", "点", 2,
         tencent.get("sh000001"), sina.get("sh000001"), tolerance_pct=0.2,
+        note="腾讯 + 新浪双源交叉验证"
+    ))
+    metrics.append(build_metric(
+        "sz399001", "深证成指", "equities", "点", 2,
+        tencent.get("sz399001"), sina.get("sz399001"), tolerance_pct=0.2,
         note="腾讯 + 新浪双源交叉验证"
     ))
     metrics.append(build_metric(
@@ -679,6 +876,34 @@ def main() -> None:
     metrics.append(em_item("m2", "BASIC_CURRENCY_SAME", None, "中国 M2 同比", "cn_macro", "%", 1, "http://www.pbc.gov.cn/", "广义货币供应量增速"))
     metrics.append(em_item("gdp", "SUM_SAME", None, "中国 GDP 累计同比", "cn_macro", "%", 1, "https://data.stats.gov.cn/", "国内生产总值实际增速"))
 
+    # Attach China LPR history rows for YTD bp computation
+    lpr_rows = (em.get("lpr") or {}).get("rows") or []
+    if lpr_rows:
+        hist_map["cn_lpr_lpr1y"] = [
+            ((r.get("TRADE_DATE") or "")[:10], float(r["LPR1Y"]))
+            for r in reversed(lpr_rows)
+            if r.get("TRADE_DATE") and r.get("LPR1Y") is not None
+        ]
+        hist_map["cn_lpr_lpr5y"] = [
+            ((r.get("TRADE_DATE") or "")[:10], float(r["LPR5Y"]))
+            for r in reversed(lpr_rows)
+            if r.get("TRADE_DATE") and r.get("LPR5Y") is not None
+        ]
+
+    # Attach YTD (% for prices/indices/FX/commodities/VIX; bp for interest rates) & 20-day sparklines
+    bp_ids = {"us10y", "us2y", "tips10y", "t10y2y", "t10yie", "cn_lpr_lpr1y", "cn_lpr_lpr5y"}
+    for m in metrics:
+        rows = hist_map.get(m["id"]) or []
+        if not rows:
+            continue
+        mode = "bp" if m["id"] in bp_ids else "pct"
+        ytd_info = compute_ytd(m.get("value"), m.get("as_of"), rows, mode=mode)
+        if ytd_info:
+            m.update(ytd_info)
+        if not m.get("sparkline"):
+            dec = int(m.get("decimals", 2))
+            m["sparkline"] = [round(v, dec + 1) for _, v in rows[-20:]]
+
     # Audit summary
     tier_counts = {"official": 0, "cross_checked": 0, "single_source": 0, "conflict": 0, "unavailable": 0}
     for m in metrics:
@@ -697,7 +922,8 @@ def main() -> None:
     for code, label, short_code in etf_specs:
         q = tencent.get(code)
         if q and q.get("ok"):
-            etf_items.append({
+            etf_ytd = compute_ytd(q["value"], q["as_of"], hist_map.get(f"etf_{code}") or [], mode="pct")
+            item = {
                 "code": short_code,
                 "name": label,
                 "price": q["value"],
@@ -705,7 +931,10 @@ def main() -> None:
                 "amount_yi": q["amount_yi"],
                 "as_of": q["as_of"],
                 "url": q["source_url"],
-            })
+            }
+            if etf_ytd:
+                item.update(etf_ytd)
+            etf_items.append(item)
     total_etf_yi = round(sum(e["amount_yi"] for e in etf_items), 2)
     up_etf = sum(1 for e in etf_items if (e.get("pct") or 0) > 0)
     national_team_etfs = {
