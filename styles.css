@@ -321,7 +321,12 @@ a.src-link:hover { color: var(--amber); text-decoration: underline; }
   border-radius: 3px;
   padding: 3px 8px;
   font-size: 12px;
-  max-width: 240px;
+  max-width: 280px;
+  height: 26px;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   outline: none;
 }
 
@@ -369,6 +374,41 @@ a.src-link:hover { color: var(--amber); text-decoration: underline; }
   font-family: var(--mono);
   font-size: 12px;
   color: var(--amber);
+}
+
+/* Capital Flow / Market Microstructure 3-Row Card */
+.capital-map {
+  margin-top: 8px;
+  border: 1px solid var(--border);
+  border-left: 2px solid var(--cyan);
+  background: var(--surface-2);
+  display: flex;
+  flex-direction: column;
+}
+.lesson-more-body .capital-map {
+  margin-top: 0;
+  margin-bottom: 2px;
+}
+.cap-row {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr);
+  gap: 8px;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.cap-row:last-child { border-bottom: none; }
+.cap-label {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--cyan);
+  padding-top: 1px;
+}
+.cap-val { color: var(--text); }
+@media (max-width: 520px) {
+  .cap-row { grid-template-columns: 1fr; gap: 2px; }
 }
 
 /* Two-Column Wire & Calendar */

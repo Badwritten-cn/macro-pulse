@@ -176,13 +176,30 @@
       ? `<div>📎 关联动态：<a class="src-link" href="${esc(firstNews.url)}" target="_blank" rel="noopener noreferrer">[${esc(firstNews.agency)}] ${esc(firstNews.title)} ↗</a></div>`
       : "";
 
+    const hasCapital = Boolean(L.capital_source || L.operator || L.playbook);
+    const capitalRows = [
+      L.capital_source ? `<div class="cap-row"><span class="cap-label">资金来源</span><span class="cap-val">${esc(L.capital_source)}</span></div>` : "",
+      L.operator ? `<div class="cap-row"><span class="cap-label">操作主体</span><span class="cap-val">${esc(L.operator)}</span></div>` : "",
+      L.playbook ? `<div class="cap-row"><span class="cap-label">操作方式</span><span class="cap-val">${esc(L.playbook)}</span></div>` : "",
+    ].join("");
+    const capitalHtml = hasCapital
+      ? `<div class="capital-map" aria-label="市场资金与操作图谱">${capitalRows}</div>`
+      : "";
+
+    const isPlayerLesson = L.category === "全球资金与操作主体";
+    const moreLabel = isPlayerLesson || !hasCapital
+      ? "展开公式、传导链与观察信号"
+      : "展开资金图谱、公式与传导链";
+
     document.getElementById("lessonBody").innerHTML = `
       <h3 class="lesson-title">${esc(L.title)}</h3>
       <p class="lesson-summary">${esc(L.point)}</p>
       <p class="lesson-today"><strong>今日盘面：</strong>${esc(L.today_analysis)}</p>
+      ${isPlayerLesson ? capitalHtml : ""}
       <details class="lesson-more">
-        <summary>展开公式、传导链与观察信号</summary>
+        <summary>${moreLabel}</summary>
         <div class="lesson-more-body">
+          ${!isPlayerLesson ? capitalHtml : ""}
           ${L.formula ? `<div class="lesson-formula">公式：${esc(L.formula)}</div>` : ""}
           <div><strong>传导链：</strong>${esc(L.line)}</div>
           <div><strong>观察信号：</strong>${esc(L.watch_signal)}</div>

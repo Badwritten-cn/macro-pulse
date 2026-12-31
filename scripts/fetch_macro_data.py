@@ -718,7 +718,12 @@ def main() -> None:
     }
 
     now = now_bjt()
-    daily_lesson = build_lessons(metrics, announcements, now.date())
+    daily_lesson = build_lessons(
+        metrics,
+        announcements,
+        now.date(),
+        national_team_etfs=national_team_etfs,
+    )
     ann_official = sum(1 for a in announcements if a.get("tier") == "official")
     ann_media = sum(1 for a in announcements if a.get("tier") == "media")
 
